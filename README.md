@@ -146,8 +146,8 @@ All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(Full hashes ins
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-RC1-Engine-win64.zip`** | Windows x64 Engine | `77.0 MB` | `6a6f23976ab32a79…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-Engine-win64.zip) |
-| **`EmperorImperium-RC1-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `5.5 MB` | `b834407b13b108bb…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-RC1-Engine-win64.zip`** | Windows x64 Engine | `77.0 MB` | `e0430c88c13e3a1e…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-Engine-win64.zip) |
+| **`EmperorImperium-RC1-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `5.5 MB` | `801b8e4965e32014…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-Engine-linux-x86_64.tar.gz) |
 | **`EmperorImperium-RC1-HD-Pack-1-Models.zip`** | Optional HD 3D Models | `131.7 MB` | `9c3a90dfb44d2e13…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-HD-Pack-1-Models.zip) |
 | **`EmperorImperium-RC1-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (1/3) | `1.07 GB` | `9e5c0b3a2d43c7a1…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-HD-Pack-2-Textures-Part1.zip) |
 | **`EmperorImperium-RC1-HD-Pack-2-Textures-Part2.zip`** | Optional HD Textures (2/3) | `1.27 GB` | `325c7ddca54bc110…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-HD-Pack-2-Textures-Part2.zip) |
