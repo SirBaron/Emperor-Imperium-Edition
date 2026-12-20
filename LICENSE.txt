@@ -1,0 +1,47 @@
+Emperor: Imperium Edition — Freeware End-User License Agreement
+================================================================
+
+Copyright (c) 2026 SirBaron. All Rights Reserved.
+
+1. GRANT OF LICENSE
+   This software ("Emperor: Imperium Edition") is released as free,
+   closed-source freeware for personal, non-commercial use only. You are
+   granted a non-exclusive, non-transferable, revocable license to download,
+   install, and run unmodified copies of Emperor: Imperium Edition alongside
+   your legally owned copy of Emperor: Battle for Dune (2001).
+
+2. RESTRICTIONS
+   Unless expressly authorized in writing by SirBaron, you may NOT:
+   - Redistribute modified versions, repacked bundles, or mirrors of this
+     software for commercial gain or behind paywalls.
+   - Reverse-engineer, decompile, disassemble, or extract proprietary engine
+     code or packaged runtime modules, except to the extent expressly
+     permitted by applicable law or by the licenses of the third-party
+     open-source libraries listed in THIRD-PARTY-NOTICES.txt.
+   - Claim authorship or imply official endorsement.
+
+3. NO GAME ASSETS & ORIGINAL GAME REQUIREMENT
+   Emperor: Imperium Edition contains ZERO copyrighted assets, models,
+   textures, sound effects, music, or movies from Emperor: Battle for Dune.
+   A legal, original v1.09 PC installation of Emperor: Battle for Dune (2001)
+   is strictly required to run this software.
+
+4. TRADEMARKS & NON-AFFILIATION
+   Emperor: Imperium Edition is an independent, non-commercial fan project.
+   It is NOT affiliated with, endorsed by, or sponsored by Westwood Studios,
+   Electronic Arts, or Herbert Properties LLC / the Dune estate.
+   "Emperor: Battle for Dune" and "Dune" are trademarks of their respective
+   owners.
+
+5. THIRD-PARTY LIBRARIES
+   Open-source third-party components distributed alongside this software
+   remain licensed under their own respective terms. See
+   THIRD-PARTY-NOTICES.txt for full attributions and license details.
+
+6. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+   THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+   FROM, OUT OF OR IN CONNECTION WITH, THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.

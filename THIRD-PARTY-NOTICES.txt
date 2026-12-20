@@ -1,0 +1,91 @@
+Emperor: Imperium Edition — Third-Party Open-Source Notices
+===========================================================
+
+Emperor: Imperium Edition itself is proprietary freeware (see LICENSE.txt).
+The following unmodified third-party open-source libraries are distributed
+with or linked by this release under their own licenses:
+
+--------------------------------------------------------------------------------
+1. Simple DirectMedia Layer (SDL2)
+   License: zlib License
+   https://www.libsdl.org/
+   Copyright (C) 1997-2026 Sam Lantinga <slouken@libsdl.org>
+
+   This software is provided 'as-is', without any express or implied warranty.
+   Permission is granted to anyone to use this software for any purpose,
+   including commercial applications, and to alter it and redistribute it freely,
+   subject to the origin not being misrepresented, altered source versions being
+   plainly marked, and this notice not being removed or altered.
+
+--------------------------------------------------------------------------------
+2. FFmpeg (Shared LGPL Libraries)
+   Shipped on Windows as replaceable dynamic libraries:
+     avcodec-63.dll, avformat-63.dll, avutil-61.dll,
+     swresample-7.dll, swscale-10.dll
+   License: GNU Lesser General Public License v2.1 or later (LGPL-2.1+)
+   https://ffmpeg.org/
+   Windows LGPL shared build: https://github.com/BtbN/FFmpeg-Builds
+
+   Emperor: Imperium Edition dynamically links against unmodified LGPL builds
+   of FFmpeg (no GPL/nonfree components enabled). End users may replace these
+   shared libraries with ABI-compatible FFmpeg LGPL builds. Complete FFmpeg
+   source code corresponding to the LGPL build is available from the URLs above.
+
+--------------------------------------------------------------------------------
+3. libmpg123
+   License: GNU Lesser General Public License v2.1 (LGPL-2.1)
+   https://www.mpg123.de/
+   Copyright (c) 1995-2026 by the mpg123 project.
+   Used for MP3 soundtrack playback (including custom Overrides/Music/ tracks).
+
+--------------------------------------------------------------------------------
+4. zlib
+   License: zlib License
+   https://zlib.net/
+   Copyright (C) 1995-2026 Jean-loup Gailly and Mark Adler.
+
+--------------------------------------------------------------------------------
+5. Vulkan Headers
+   License: Apache License 2.0
+   https://github.com/KhronosGroup/Vulkan-Headers
+   Copyright (c) 2015-2026 The Khronos Group Inc.
+
+--------------------------------------------------------------------------------
+6. Python 3.12 Embeddable Runtime (Windows package only)
+   License: Python Software Foundation License Version 2 (PSF-2.0)
+   https://www.python.org/
+   Full license text is included inside python/LICENSE.txt.
+
+--------------------------------------------------------------------------------
+7. Pillow (PIL Fork) (Windows package only)
+   License: Historical Permission Notice and Disclaimer (MIT-CMU / HPND)
+   https://python-pillow.org/
+   Copyright (c) 1997-2011 Secret Labs AB, Fredrik Lundh, and contributors.
+   Included in python/Lib/site-packages/ with its package license metadata.
+
+--------------------------------------------------------------------------------
+8. unshield
+   License: MIT License
+   https://github.com/twogood/unshield
+   Copyright (c) 2003-2023 David Eriksson.
+   Bundled as bin/unshield (Linux) and bin/unshield.exe (Windows) to extract
+   InstallShield 6 cabinet files from a user's own legal Emperor: Battle for
+   Dune retail CD 1 / ISO without running the legacy 2001 installer.
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
