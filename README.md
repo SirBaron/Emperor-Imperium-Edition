@@ -6,29 +6,34 @@
 
 <p align="center">
   <strong>A native 64-bit C++ &amp; Vulkan 1.2 engine remaster for <em>Emperor: Battle for Dune</em> (2001)</strong><br>
-  True widescreen HD &bull; Optional 8X HD overhaul &bull; Built-in 4-CD / ISO extractor &bull; Zero retail assets included
+  True widescreen HD &bull; Optional 8X HD overhaul &bull; Built-in 4-CD / ISO extractor &bull; Built-in GitHub auto-updater &bull; Zero retail assets included
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.1_EARLY_ALPHA-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.1 Early Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.2_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.2 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
   <img src="https://img.shields.io/badge/ASSETS-ZERO_RETAIL_FILES-8f7a52?style=for-the-badge&amp;labelColor=120d08" alt="Zero Retail Files">
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (GitHub)</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.2 Alpha)</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="#quick-start--installation"><strong>Quick Start</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="#v01-early-alpha-release-packages--checksums"><strong>Checksums</strong></a>
+  <a href="#v02-release-packages--checksums"><strong>Checksums</strong></a>
 </p>
 
 <p align="center">
   <img src="media/eie_hero_loop.gif" alt="Emperor: Imperium Edition Live Gameplay Loop" width="90%">
 </p>
 
-> **Early Alpha Notice (GitHub Only):** Version **0.1** is an **early alpha** engine preview. **Skirmish** and **Battle for Arrakis** are the primary focus while Story Campaign and full unit animations are actively being rebuilt for **v0.2**. Windows Defender / SmartScreen warnings on unsigned indie `.exe` builds are false positives. This repository is the sole official distribution channel (compiled release packages, checksums, and media — source code is not published here).
+> **Distribution Repository (Binaries Only):** This public repository is the **official home** for *Emperor: Imperium Edition* &mdash; compiled release packages, documentation, checksums, media, auto-updates, and bug reports via **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**. Source code is not published here.
+>
+> **Alpha Notice:** *Emperor: Imperium Edition* **v0.2 (Alpha)** is under active development. The **Story Campaign** is re-enabled with an in-game Early Alpha notice because converting the full campaign into a new engine is ongoing work; please report any issues on **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**.
 
 ---
 
@@ -44,7 +49,7 @@
     <td width="50%" align="center" valign="top">
       <img src="media/eie_card_conquest.jpg" alt="Battle for Arrakis Conquest Mode" width="100%"><br>
       <strong>BATTLE FOR ARRAKIS CONQUEST</strong><br>
-      <sub>Dynamic planetary conquest with full save/load, AI turn playback, 3D attack arrows, and ending cinematics alongside the 3-House Story Campaign.</sub>
+      <sub>Dynamic planetary conquest with full save/load, AI turn playback, 3D attack arrows, and ending cinematics alongside the 3-House Story Campaign (Early Alpha).</sub>
     </td>
   </tr>
 </table>
@@ -62,8 +67,8 @@
     </td>
     <td width="33%" align="center" valign="top">
       <img src="media/eie_feat_conquest.gif" alt="Dynamic Planetary Conquest" width="100%"><br>
-      <strong>CAMPAIGN &amp; CONQUEST</strong><br>
-      <sub>Full Atreides, Harkonnen &amp; Ordos Story Campaign, Battle for Arrakis Conquest, 8P LAN Skirmish &amp; Co-op, and 39 Imperial Honours achievements.</sub>
+      <strong>CONQUEST, SKIRMISH &amp; CAMPAIGN</strong><br>
+      <sub>Battle for Arrakis Conquest, Skirmish, 4P LAN Multiplayer &amp; Co-op, 39 Imperial Honours achievements, and the 3-House Story Campaign (Early Alpha).</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <img src="media/eie_feat_worm_radial.gif" alt="Shai-Hulud and Gamepad-Friendly Radial Menu" width="100%"><br>
@@ -73,10 +78,11 @@
   </tr>
 </table>
 
-- **Native 64-bit C++17 &amp; Vulkan 1.2 Engine** &mdash; No Wine, no `Game.exe`, no SafeDisc driver workarounds on Windows 10/11 or Linux x86\_64.
-- **Built-In One-Click 4-CD / ISO Extractor** &mdash; Unpacks genuine physical CDs 1&ndash;4 or `.iso`/`.bin` images directly (powered by bundled MIT-licensed `unshield`) with a live progress bar and physical disc swap prompts &mdash; zero legacy 2001 `Setup.exe` needed.
+- **Native 64-bit C++17 &amp; Vulkan 1.2 Engine** &mdash; No Wine, no `Game.exe`, no SafeDisc driver workarounds on Windows 10/11 or Linux x86\_64. Runs cleanly on baseline x86-64 CPUs (`glibc >= 2.34`) and Mesa/Intel Vulkan drivers (including SteamOS &amp; Bazzite).
+- **Built-In GitHub Auto-Updater** &mdash; Checks GitHub Releases directly from the main menu (**Update Available** dialog with live progress) or from the command line (`--check-updates`, `--update`, `--install-art`). Never downgrades newer builds and falls back cleanly to the `RC1` HD Art Packs when unchanged.
+- **Built-In One-Click 4-CD / ISO Extractor** &mdash; Unpacks genuine physical CDs 1&ndash;4 or `.iso`/`.bin` images directly (powered by bundled MIT-licensed `unshield` and `libmspack`/`mscab`) with a live progress bar and physical disc swap prompts &mdash; zero legacy 2001 `Setup.exe` needed.
 - **v1.00 &amp; v1.09 Retail Support** &mdash; Runs cleanly from base v1.00 retail discs out of the box; v1.09 patch archives load automatically as an optional overlay if present.
-- **8-Player LAN Skirmish &amp; Team Co-op** &mdash; Built-in lobby, in-game chat, multi-core simulation, modern save/load, and custom MP3 soundtrack support (`Overrides/Music/`).
+- **4-Player LAN Skirmish &amp; Team Co-op** &mdash; Built-in lobby, drop-in reconnection, in-game chat, multi-core simulation, atomic save/load, and custom MP3 soundtrack support (`Overrides/Music/`).
 - **Self-Contained Drop-In Release** &mdash; Windows archive bundles Python 3.12, Pillow, SDL2, and replaceable LGPL FFmpeg DLLs. Zero external runtime installs required.
 
 ---
@@ -120,7 +126,7 @@
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-RC1-Engine-win64.zip`** (Windows) or **`EmperorImperium-RC1-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.2-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.2-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -131,24 +137,23 @@ Extract the **`Emperor Imperium Edition/`** folder directly inside (or alongside
 - **Linux:** `Emperor Imperium Edition.sh`
 
 ### Option 3 &mdash; Optional 8X HD Art Pack
-Download the optional cross-platform HD Art Pack archives below and extract their **`Overrides-HD/`** folder inside your **`Emperor Imperium Edition/`** folder. Works identically on Windows and Linux.
+Install all 4 optional HD Art Packs automatically via the in-game **Update** dialog (or run with `--install-art`), or download them directly below and extract their **`Overrides-HD/`** folder inside your **`Emperor Imperium Edition/`** folder. Works identically on Windows and Linux.
 
 ---
 
-## v0.1 (Early Alpha) Release Packages &amp; Checksums
+## v0.2 Release Packages &amp; Checksums
 
-All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(Original uploaded filenames retained for checksum integrity.)*
+All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(Full hashes inside the release asset. The 4 HD Art Packs from `RC1` are unchanged and remain compatible with `v0.2`.)*
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-RC1-Engine-win64.zip`** | Windows x64 Engine | `77.1 MB` | `1de4aebd08e6abcb…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-Engine-win64.zip) |
-| **`EmperorImperium-RC1-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `7.1 MB` | `efd09974effc0e9d…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.2-Engine-win64.zip`** | Windows x64 Engine | `78 MB` | `61f58c6372cd3dfb…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.2/EmperorImperium-v0.2-Engine-win64.zip) |
+| **`EmperorImperium-v0.2-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `7.2 MB` | `df791c5867547491…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.2/EmperorImperium-v0.2-Engine-linux-x86_64.tar.gz) |
 | **`EmperorImperium-RC1-HD-Pack-1-Models.zip`** | Optional HD 3D Models | `131.7 MB` | `9c3a90dfb44d2e13…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-HD-Pack-1-Models.zip) |
 | **`EmperorImperium-RC1-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (1/3) | `1.07 GB` | `9e5c0b3a2d43c7a1…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-HD-Pack-2-Textures-Part1.zip) |
 | **`EmperorImperium-RC1-HD-Pack-2-Textures-Part2.zip`** | Optional HD Textures (2/3) | `1.27 GB` | `325c7ddca54bc110…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-HD-Pack-2-Textures-Part2.zip) |
 | **`EmperorImperium-RC1-HD-Pack-2-Textures-Part3.zip`** | Optional HD Textures (3/3) | `1.12 GB` | `42607b62e4bc6533…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-HD-Pack-2-Textures-Part3.zip) |
-| **`SHA256SUMS.txt`** | Checksums Manifest | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/SHA256SUMS.txt) |
-
+| **`SHA256SUMS.txt`** | Checksums Manifest | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.2/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
@@ -162,6 +167,7 @@ All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(Original upload
 
 - Proprietary Freeware License: [`LICENSE.txt`](LICENSE.txt)
 - Open-Source Components (SDL2, FFmpeg LGPL, libmpg123, zlib, Vulkan Headers, Python 3.12, Pillow, unshield, libmspack): [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt)
+- Bug Reports &amp; Releases: **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)** &bull; **[GitHub Releases](https://github.com/SirBaron/Emperor-Imperium-Edition/releases)**
 
 ### Development Note
 
