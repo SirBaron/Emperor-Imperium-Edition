@@ -22,9 +22,13 @@ with or linked by this release under their own licenses:
    Shipped on Windows as replaceable dynamic libraries:
      avcodec-63.dll, avformat-63.dll, avutil-61.dll,
      swresample-7.dll, swscale-10.dll
+   Shipped on Linux as replaceable LGPL Bink-only dynamic libraries (renderer/):
+     libavcodec.so.61, libavformat.so.61, libavutil.so.59,
+     libswresample.so.5, libswscale.so.8
    License: GNU Lesser General Public License v2.1 or later (LGPL-2.1+)
    https://ffmpeg.org/
    Windows LGPL shared build: https://github.com/BtbN/FFmpeg-Builds
+   Linux LGPL source: https://ffmpeg.org/releases/ffmpeg-7.1.1.tar.xz
 
    Emperor: Imperium Edition dynamically links against unmodified LGPL builds
    of FFmpeg (no GPL/nonfree components enabled). End users may replace these
@@ -33,8 +37,10 @@ with or linked by this release under their own licenses:
 
 --------------------------------------------------------------------------------
 3. libmpg123
+   Shipped on Linux as a replaceable dynamic library: renderer/libmpg123.so.0
    License: GNU Lesser General Public License v2.1 (LGPL-2.1)
    https://www.mpg123.de/
+   Linux LGPL source: https://www.mpg123.de/download/mpg123-1.32.10.tar.bz2
    Copyright (c) 1995-2026 by the mpg123 project.
    Used for MP3 soundtrack playback (including custom Overrides/Music/ tracks).
 

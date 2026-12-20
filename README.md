@@ -158,7 +158,7 @@ All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(Full hashes ins
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
-- **Linux:** Modern 64-bit distro (Arch, CachyOS, SteamOS, etc.) with Vulkan 1.2, `python3`, `python-pillow`, `SDL2 >= 2.0.18`, `libvulkan`, `zlib`, `mpg123`, and FFmpeg 8 (`libavcodec.so.63`).
+- **Linux:** 64-bit distro with `glibc >= 2.34` (Ubuntu 22.04+/24.04, Linux Mint 21/22+, Debian 12+, Fedora 35+, SteamOS, Bazzite, Arch, CachyOS) with Vulkan 1.2, `python3`, `python-pillow`, `SDL2 >= 2.0.18`, `libvulkan`, and `zlib`. Replaceable LGPL Bink-only FFmpeg 7.1.1 &amp; `libmpg123` 1.32.10 libraries are bundled in `renderer/`.
 
 ---
 
@@ -169,3 +169,7 @@ All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(Full hashes ins
 - Proprietary Freeware License: [`LICENSE.txt`](LICENSE.txt)
 - Open-Source Components (SDL2, FFmpeg LGPL, libmpg123, zlib, Vulkan Headers, Python 3.12, Pillow, unshield, libmspack): [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt)
 - Community, News &amp; Comments: **[ModDB &mdash; Emperor: Imperium Edition](https://www.moddb.com/mods/emperor-imperium-edition)**
+
+### Development Note
+
+*Emperor: Imperium Edition* is directed, designed, curated, and tested by **SirBaron**, built with the assistance of modern AI coding and asset-upscaling tools — without which a solo fan project of this scale would not have been possible. Every feature, visual pass, and build is personally reviewed and tested before release.
