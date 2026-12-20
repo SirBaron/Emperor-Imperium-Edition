@@ -10,30 +10,25 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-RC1-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release RC1"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.1_EARLY_ALPHA-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.1 Early Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
-  <a href="https://www.moddb.com/mods/emperor-imperium-edition"><img src="https://img.shields.io/badge/MODDB-PROJECT_PAGE-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="ModDB Project Page"></a>
   <img src="https://img.shields.io/badge/ASSETS-ZERO_RETAIL_FILES-8f7a52?style=for-the-badge&amp;labelColor=120d08" alt="Zero Retail Files">
 </p>
 
 <p align="center">
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (GitHub)</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="https://www.moddb.com/mods/emperor-imperium-edition"><strong>ModDB Project Page</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://www.moddb.com/mods/emperor-imperium-edition/downloads"><strong>ModDB Downloads</strong></a>
-  &nbsp;&middot;&nbsp;
   <a href="#quick-start--installation"><strong>Quick Start</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="#rc1-release-packages--checksums"><strong>Checksums</strong></a>
+  <a href="#v01-early-alpha-release-packages--checksums"><strong>Checksums</strong></a>
 </p>
 
 <p align="center">
   <img src="media/eie_hero_loop.gif" alt="Emperor: Imperium Edition Live Gameplay Loop" width="90%">
 </p>
 
-> **Distribution Repository (Binaries Only):** This public repository hosts **compiled release packages, documentation, checksums, and media** for *Emperor: Imperium Edition*. Source code is not published here. For news, community comments, media galleries, and the single-file Complete HD Art Pack mirror, visit the **[ModDB Project Page](https://www.moddb.com/mods/emperor-imperium-edition)**.
+> **Early Alpha Notice (GitHub Only):** Version **0.1** is an **early alpha** engine preview. **Skirmish** and **Battle for Arrakis** are the primary focus while Story Campaign and full unit animations are actively being rebuilt for **v0.2**. Windows Defender / SmartScreen warnings on unsigned indie `.exe` builds are false positives. This repository is the sole official distribution channel (compiled release packages, checksums, and media — source code is not published here).
 
 ---
 
@@ -136,13 +131,13 @@ Extract the **`Emperor Imperium Edition/`** folder directly inside (or alongside
 - **Linux:** `Emperor Imperium Edition.sh`
 
 ### Option 3 &mdash; Optional 8X HD Art Pack
-Download the optional cross-platform HD Art Pack archives below (or the single-file Complete pack on **[ModDB](https://www.moddb.com/mods/emperor-imperium-edition/downloads)**) and extract their **`Overrides-HD/`** folder inside your **`Emperor Imperium Edition/`** folder. Works identically on Windows and Linux.
+Download the optional cross-platform HD Art Pack archives below and extract their **`Overrides-HD/`** folder inside your **`Emperor Imperium Edition/`** folder. Works identically on Windows and Linux.
 
 ---
 
-## RC1 Release Packages &amp; Checksums
+## v0.1 (Early Alpha) Release Packages &amp; Checksums
 
-All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(Full hashes inside the release asset.)*
+All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(Original uploaded filenames retained for checksum integrity.)*
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
@@ -154,7 +149,6 @@ All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(Full hashes ins
 | **`EmperorImperium-RC1-HD-Pack-2-Textures-Part3.zip`** | Optional HD Textures (3/3) | `1.12 GB` | `42607b62e4bc6533…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-HD-Pack-2-Textures-Part3.zip) |
 | **`SHA256SUMS.txt`** | Checksums Manifest | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/SHA256SUMS.txt) |
 
-> **Prefer a single-file HD Art Pack?** Because GitHub Releases enforces a 2 GiB per-file limit, the combined 3.59 GB **`EmperorImperium-RC1-HD-Art-Pack-Complete.zip`** is hosted on **[ModDB Downloads](https://www.moddb.com/mods/emperor-imperium-edition/downloads)** (SHA-256: `2b5c660957baaee2…`). The 4 split packs above contain the exact same content and also work with the built-in `--install-art` updater.
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
@@ -168,7 +162,6 @@ All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(Full hashes ins
 
 - Proprietary Freeware License: [`LICENSE.txt`](LICENSE.txt)
 - Open-Source Components (SDL2, FFmpeg LGPL, libmpg123, zlib, Vulkan Headers, Python 3.12, Pillow, unshield, libmspack): [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt)
-- Community, News &amp; Comments: **[ModDB &mdash; Emperor: Imperium Edition](https://www.moddb.com/mods/emperor-imperium-edition)**
 
 ### Development Note
 
