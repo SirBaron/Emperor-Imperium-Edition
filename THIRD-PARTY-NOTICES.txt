@@ -89,3 +89,17 @@ with or linked by this release under their own licenses:
    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
    SOFTWARE.
+
+--------------------------------------------------------------------------------
+9. libmspack (Linux package only)
+   Shipped on Linux as a replaceable dynamic library: bin/libmspack.so
+   License: GNU Lesser General Public License v2.1 (LGPL-2.1)
+   https://www.cabextract.org.uk/libmspack/
+   https://github.com/kyz/libmspack (tag v1.9.1)
+   Copyright (C) 2003-2018 Stuart Caie.
+
+   Used dynamically by bin/mscab to extract Microsoft Cabinet (MSCF) archives
+   (such as INSTALL/Game1.cab) from a user's own legal Emperor: Battle for Dune
+   retail CD 1 / ISO without running the legacy 2001 installer. End users may
+   replace bin/libmspack.so with any ABI-compatible build of libmspack.
+   On Windows, bin/mscab.exe uses Microsoft's built-in CABINET.dll instead.

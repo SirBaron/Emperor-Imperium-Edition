@@ -146,8 +146,8 @@ All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(Full hashes ins
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-RC1-Engine-win64.zip`** | Windows x64 Engine | `77.0 MB` | `e0430c88c13e3a1e…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-Engine-win64.zip) |
-| **`EmperorImperium-RC1-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `5.5 MB` | `801b8e4965e32014…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-RC1-Engine-win64.zip`** | Windows x64 Engine | `77.0 MB` | `59002ff05cf492a7…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-Engine-win64.zip) |
+| **`EmperorImperium-RC1-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `5.5 MB` | `342e5cec90b552ce…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-Engine-linux-x86_64.tar.gz) |
 | **`EmperorImperium-RC1-HD-Pack-1-Models.zip`** | Optional HD 3D Models | `131.7 MB` | `9c3a90dfb44d2e13…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-HD-Pack-1-Models.zip) |
 | **`EmperorImperium-RC1-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (1/3) | `1.07 GB` | `9e5c0b3a2d43c7a1…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-HD-Pack-2-Textures-Part1.zip) |
 | **`EmperorImperium-RC1-HD-Pack-2-Textures-Part2.zip`** | Optional HD Textures (2/3) | `1.27 GB` | `325c7ddca54bc110…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/RC1/EmperorImperium-RC1-HD-Pack-2-Textures-Part2.zip) |
@@ -167,5 +167,5 @@ All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(Full hashes ins
 *Emperor: Imperium Edition* is an independent, non-commercial fan project by **SirBaron**. It is not affiliated with, endorsed by, or sponsored by Westwood Studios, Electronic Arts, or Herbert Properties LLC / the Dune estate.
 
 - Proprietary Freeware License: [`LICENSE.txt`](LICENSE.txt)
-- Open-Source Components (SDL2, FFmpeg LGPL, libmpg123, zlib, Vulkan Headers, Python 3.12, Pillow, unshield): [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt)
+- Open-Source Components (SDL2, FFmpeg LGPL, libmpg123, zlib, Vulkan Headers, Python 3.12, Pillow, unshield, libmspack): [`THIRD-PARTY-NOTICES.txt`](THIRD-PARTY-NOTICES.txt)
 - Community, News &amp; Comments: **[ModDB &mdash; Emperor: Imperium Edition](https://www.moddb.com/mods/emperor-imperium-edition)**
