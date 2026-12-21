@@ -1,5 +1,5 @@
-7c458cbdc543ca828c31f8256c31ecb158445ca9483698eeeddd447cdedf9fef  EmperorImperium-v0.2.4-Engine-linux-x86_64.tar.gz
-9baf8ec015f329dbcebaf754724dbc3983fbdca877833ec027cecec39dd354b2  EmperorImperium-v0.2.4-Engine-win64.zip
+55835dc383fa7fedbe95526fbbaa55abcd1e842128a39fb08fa80418c3979543  EmperorImperium-v0.2.5-Engine-win64.zip
+8ad167cc60918c939e18b92dc2b38c52d8a277a9b41812f88aac20076195d881  EmperorImperium-v0.2.5-Engine-linux-x86_64.tar.gz
 9c3a90dfb44d2e13ca0a2b9de0fc2dc42d77481a933c15e8829713c36e3e8f56  EmperorImperium-RC1-HD-Pack-1-Models.zip
 9e5c0b3a2d43c7a1e95397f694de2ba685ccbde637d13adf39c94f6a5991299e  EmperorImperium-RC1-HD-Pack-2-Textures-Part1.zip
 325c7ddca54bc1107725011f2bf74dbd076b530a1506b62dbaf6228bd8d4a1ea  EmperorImperium-RC1-HD-Pack-2-Textures-Part2.zip
