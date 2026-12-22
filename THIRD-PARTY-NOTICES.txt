@@ -38,11 +38,13 @@ with or linked by this release under their own licenses:
 --------------------------------------------------------------------------------
 3. libmpg123
    Shipped on Linux as a replaceable dynamic library: renderer/libmpg123.so.0
+   Shipped on Windows as a replaceable dynamic library: renderer/libmpg123-0.dll
    License: GNU Lesser General Public License v2.1 (LGPL-2.1)
    https://www.mpg123.de/
-   Linux LGPL source: https://www.mpg123.de/download/mpg123-1.32.10.tar.bz2
+   LGPL source: https://www.mpg123.de/download/mpg123-1.32.10.tar.bz2
    Copyright (c) 1995-2026 by the mpg123 project.
    Used for MP3 soundtrack playback (including custom Overrides/Music/ tracks).
+   End users may replace these shared libraries with ABI-compatible libmpg123 builds.
 
 --------------------------------------------------------------------------------
 4. zlib

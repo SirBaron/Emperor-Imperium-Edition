@@ -23,7 +23,7 @@ Copyright (c) 2026 SirBaron. All Rights Reserved.
 3. NO GAME ASSETS & ORIGINAL GAME REQUIREMENT
    Emperor: Imperium Edition contains ZERO copyrighted assets, models,
    textures, sound effects, music, or movies from Emperor: Battle for Dune.
-   A legal, original v1.09 PC installation of Emperor: Battle for Dune (2001)
+   A legal, original v1.00 or v1.09 PC installation of Emperor: Battle for Dune (2001)
    is strictly required to run this software.
 
 4. TRADEMARKS & NON-AFFILIATION
