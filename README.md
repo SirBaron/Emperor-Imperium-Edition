@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.3.5_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.3.5 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.3.6_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.3.6 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,13 +18,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.3.5 Alpha)</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.3.6 Alpha)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="#quick-start--installation"><strong>Quick Start</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="#v035-release-packages--checksums"><strong>Checksums</strong></a>
+  <a href="#v036-release-packages--checksums"><strong>Checksums</strong></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 
 > **Distribution Repository (Binaries Only):** This public repository is the **official home** for *Emperor: Imperium Edition* &mdash; compiled release packages, documentation, checksums, media, auto-updates, and bug reports via **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**. Source code is not published here.
 >
-> **Alpha Notice:** *Emperor: Imperium Edition* **v0.3.5 (Alpha)** is under active development. The **Story Campaign** and **experimental 2-Player LAN Co-op Campaign** are enabled for testing; please report any issues on **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**.
+> **Alpha Notice:** *Emperor: Imperium Edition* **v0.3.6 (Alpha)** is under active development. The **Story Campaign** and **experimental 2-Player LAN Co-op Campaign** are enabled for testing; please report any issues on **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**.
 
 ---
 
@@ -126,7 +126,7 @@
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.3.5-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.3.5-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.3.6-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.3.6-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -141,15 +141,23 @@ Install both compact HD Art Pack v2 archives automatically via the in-game **Upd
 
 ---
 
-## v0.3.5 Release Packages &amp; Checksums
+## v0.3.6 Release Packages &amp; Checksums
 
-All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(**v0.3.5** is an engine-only update — existing **v0.3 – v0.3.4** users auto-update directly, and **HD Art Pack v2** from **v0.3** remains unchanged and fully compatible. Terrain caches automatically refresh on next launch. Fresh installs can grab the optional HD packs below.)*
+All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(**v0.3.6** is a major stability, settings, Vulkan, CPU/RAM, AI/gameplay, and LAN/campaign sweep update — existing **v0.3 – v0.3.5** users auto-update directly, and **HD Art Pack v2** from **v0.3** remains unchanged and fully compatible. Fresh installs can grab the optional HD packs below.)*
+
+### What's New in v0.3.6 (Alpha) — Full 6-Track Audit Sweep
+- **Simulation, Sandworm &amp; Gameplay:** Fixed Sandworm killing itself on unit devour (one-shot splash/superweapon/sonic damage, preserved post-kill cooldown, zero-damage warhead fix), fixed building placement Z-flip parity (`canPlaceBuildingInternal` &amp; `scoreFootprint`), restored OG AI scripts/ObjectSets after save/load, fixed Starport tab right-click canceling the Building queue, smooth Harvester docking &amp; perimeter detour routing, Carryall dock reservation &amp; destroyed-refinery handling, OG AI difficulty cost curve &amp; Easy pacing, Hologram Holtzman guard, and Save/Load parity (`kWormEntityId` targets, `dockSlot`, popup state, AI timers).
+- **Settings &amp; Cross-Platform (Windows / Linux):** Fixed `KeyError: 'OE_SIZE'` on `Auto (Native)` resolution, fixed in-game Display/resolution reverting on return to Main Menu, added UTF-16 BOM preservation for retail Windows `Companion.ini`, batched `Observer.ini` writes, live-apply fixes for `OE_SUNLIGHT=3`, `OE_CLOTH`, `OE_CAMERA_ZOOM`, `OE_MENU_WINDOW=0`, HiDPI/Wayland fullscreen drawable sizing, `OE_MOVIES_43` aspect preservation, Main Menu cursor mapping, Settings row click &amp; full keyboard/gamepad navigation, and unified fallback defaults (`MSAA 4x`, `Mailbox`, `Native`).
+- **Vulkan 1.2 &amp; Rendering:** Fixed combined Depth/Stencil framebuffer views (`D24S8`/`D32S8` spec compliance), disabled Alpha-to-Coverage on terrain/sand `cutoutMain`, eliminated 2&times; RAM spike on live graphics rebuild (`FrameRenderer(Scene&)` zero-copy path), fixed team-color cutout blue fringe &amp; distant mip black halos, fixed BC1/BC3 `c0 &lt;= c1` CPU fallback &amp; mipmaps, added temporal upscaler neighborhood clamping, fixed Sandworm procedural normals &amp; FOW shroud leaks, completed Deviator infantry tint/pulse visuals, skipped unused history VRAM at native res, and throttled idle GPU-skinned shadow re-renders.
+- **CPU, Memory &amp; Loading Performance:** Replaced ad-hoc VRAM downscale threads with exception-safe zero-alloc `ThreadPool::parallelFor`, cached spice cells &amp; throttled Carryall scans, dirty-flagged `rebuildHostileLut`, `hasSuperweaponBuilding`, and HUD roster rebuilds, bounded ground hazards, streamed `levels.py` OEV1 output directly to disk (3&times; lower peak RAM), and accelerated `dilate_transparent_rgb` with sparse frontier BFS + downscale-first processing.
+- **Campaign, LAN/Co-op, Audio &amp; FMV:** Synced Sandworm HP/proxy/kill event, `GroundHazard::deviate`, and `.tok` tooltips in `OES6` LAN snapshots; allowed turret worm targeting in LAN; fixed co-op partner disconnect refund/transfer, mid-battle co-op rejoin, and partner ending FMVs; fixed Linux case-insensitive `Sounds/sounds.txt` voiceovers, excluded Harvesters/MCVs from `.tok` attack sweeps, fixed multi-track house music playlist progression &amp; `Overrides/Music` discovery, and fixed FMV `EAGAIN` packet drops.
+- **Launcher, Updater, Extractor &amp; Packaging:** Fixed updater per-pack version tracking, double GitHub API calls, `per_page=100`, `Content-Length` truncation checks, Windows locked-file retries, and tar symlink/hardlink escape rejection; added `OSError` extractor fallbacks, LRU terrain cache pruning, immutable-rootfs Pillow font fallback, Windows `CREATE_NO_WINDOW` console suppression, and extended the hard UTF-8 `activeCodePage` manifest audit gate to all **5/5** Windows EXEs (including `bin/mscab.exe`).
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.3.5-Engine-win64.zip`** | Windows x64 Engine | `77.8 MiB` | `ca0bc784c50def8c…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.5/EmperorImperium-v0.3.5-Engine-win64.zip) |
-| **`EmperorImperium-v0.3.5-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `7.5 MiB` | `8ca4c32870d486eb…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.5/EmperorImperium-v0.3.5-Engine-linux-x86_64.tar.gz) |
-| **`SHA256SUMS.txt`** | v0.3.5 Engine Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.5/SHA256SUMS.txt) |
+| **`EmperorImperium-v0.3.6-Engine-win64.zip`** | Windows x64 Engine | `77.8 MiB` | `17fae4361234acb0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.6/EmperorImperium-v0.3.6-Engine-win64.zip) |
+| **`EmperorImperium-v0.3.6-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `7.6 MiB` | `ac5ca4e84c763a14…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.6/EmperorImperium-v0.3.6-Engine-linux-x86_64.tar.gz) |
+| **`SHA256SUMS.txt`** | v0.3.6 Engine Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.6/SHA256SUMS.txt) |
 | **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2, unchanged) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
 | **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS, unchanged) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
 
