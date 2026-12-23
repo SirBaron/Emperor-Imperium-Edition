@@ -263,7 +263,7 @@ Checked against the original game and all 228 mission scripts, and rebuilt where
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
 | **`EmperorImperium-v0.5.3-Engine-win64.zip`** | Windows x64 Engine | `101.3 MiB` | `adaafa8673e03f25…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.5.3/EmperorImperium-v0.5.3-Engine-win64.zip) |
-| **`EmperorImperium-v0.5.3-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.1 MiB` | `1a6ccd1e214250cd…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.5.3/EmperorImperium-v0.5.3-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.5.3-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `30.9 MiB` | `1f23cfbcbc7f93aa…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.5.3/EmperorImperium-v0.5.3-Engine-linux-x86_64.tar.gz) |
 | **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.5.3/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
 | **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.5.3/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
 | **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.5.3/SHA256SUMS.txt) |
