@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.3.8_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.3.8 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.3.9_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.3.9 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,13 +18,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.3.8 Alpha)</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.3.9 Alpha)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="#quick-start--installation"><strong>Quick Start</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="#v038-release-packages--checksums"><strong>Checksums</strong></a>
+  <a href="#v039-release-packages--checksums"><strong>Checksums</strong></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 
 > **Distribution Repository (Binaries Only):** This public repository is the **official home** for *Emperor: Imperium Edition* &mdash; compiled release packages, documentation, checksums, media, auto-updates, and bug reports via **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**. Source code is not published here.
 >
-> **Alpha Notice:** *Emperor: Imperium Edition* **v0.3.8 (Alpha)** is under active development. The **Story Campaign** and **experimental 2-Player LAN Co-op Campaign** are enabled for testing; please report any issues on **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**.
+> **Alpha Notice:** *Emperor: Imperium Edition* **v0.3.9 (Alpha)** is under active development. The **Story Campaign** and **experimental 2-Player LAN Co-op Campaign** are enabled for testing; please report any issues on **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**.
 
 ---
 
@@ -126,7 +126,7 @@
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.3.8-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.3.8-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.3.9-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.3.9-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -141,24 +141,24 @@ Install both compact HD Art Pack v2 archives automatically via the in-game **Upd
 
 ---
 
-## v0.3.8 Release Packages &amp; Checksums
+## v0.3.9 Release Packages &amp; Checksums
 
-All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(**v0.3.8** delivers smooth 32K Loop-subdivided HD infantry, a dedicated modular **Enhanced** settings tab with live Classic/HD Sandworm and Pathing toggles, a ground-up Pathing AI &amp; Natural Turning overhaul, the Arrakis Tactical Briefing Dune Skirmish Menu redesign, and deep OG 2001 Campaign/Units/`.tok` parity fixes. Existing **v0.3 – v0.3.7** users auto-update directly, and **HD Art Pack v2** from **v0.3** remains unchanged and fully compatible.)*
+All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(**v0.3.9** fixes main menu nebula sky blotches with HD Art Pack v2 enabled, introduces a **native in-game auto-updater with live Dune-styled progress bar &amp; post-update summary**, automatically cleans up legacy loose `.py` files on older installs, and **bundles the optional HD Art Pack v2 archives directly on this release** for first-time installers. Existing **v0.3 – v0.3.8** users keep their already-current `v0.3` HD packs with zero re-download.)*
 
-### What's New in v0.3.8 (Alpha)
-- **32K Smooth Subdivided HD Infantry (All 32 Models):** Added seam-safe, skinning-aware 1-level Loop subdivision with welded smooth normals across all 32 rigged infantry GLBs (`~8K → ~32K` tris — eliminating faceted hoods, sleeves, and armor while preserving UV seams and bone/cloth weights). Toggleable via **Enhanced → Infantry mesh smoothing**.
-- **Dedicated Modular `Enhanced` Settings Tab (19 Options + Scrollbar):** Mix and match every remaster improvement independently in both the Main Menu and In-Game Pause Settings (`Display | Graphics | Enhanced | Audio | Interface | Controls`) — including **Gameplay rules**, live **Pathing &amp; natural turning**, live **Combat recoil &amp; tracer FX**, **HD units**, **Infantry mesh smoothing**, **HD buildings**, **HD terrain &amp; cliffs**, live **Sandworm model (Classic 2001 ↔ HD Re-rigged)**, **HD icons**, lighting/metal style, terrain detail, rock relief, sand-rock seam blending, weather, cloth physics, dynamic lights, contact shadows, and ambient occlusion. Added a proportional gold scrollbar to the in-game Pause Settings list.
-- **Pathing AI &amp; Natural Turning Overhaul:** Added heuristic tie-breaking, static wall-clearance bias, lazy per-tick unit congestion A* costs, and congestion-aware integer supercover-DDA LOS string-pulling (collapsing grid staircases while preserving jam detours). Added pure-pursuit lookahead steering, predictive 3&times;3 spatial-grid avoidance, archetype-specific turning (tracked neutral-steer pivot with zero crab-walking and faster cornering, agile wheeled arcs, silky hover drift, smooth infantry/aircraft turns), narrow 2-cell ramp corridor sharing with active friendly yielding, non-criss-crossing perpendicular formations, O(1) spatial-grid stuck checks, flocking arrival stop, and resilient convoy/chase repathing.
-- **Arrakis Tactical Briefing Dune Skirmish Menu:** Redesigned Skirmish setup in matte basalt &amp; tarnished bronze (`+15%` larger layout, Spacing Guild emblem, commander focus brackets, AI column headers, cleaned map names, `ALL/2P/4P/6P+` filter, explicit `ASSIGN PIN TO` + `CLEAR ALL PINS`, wheel scrolling, always-visible steppers/toggles, full keyboard &amp; gamepad navigation, and corrected Mentat names **Yanich Kobal** &amp; **Roma Atani**).
-- **OG 2001 Campaign, Units, Combat &amp; `.tok` Script Parity:** Fixed Harkonnen Civil War FMV inversion (`Phase 14/15`, `phase13b`, `phasefailed12*`), Phase 11 Tleilaxu &amp; lethal defeat rules, `kOpSideAttackedBy`, distinct `GetUnusedBasePoint`, `EventObjectConstructed`/`Delivered` polling, `CreateSide` house inference &amp; directional diplomacy, Ordos–Fremen/Fremen–Sardaukar unlocks, multi-clip section-aware `sounds.txt` (`ATHWD` 4 clips, skipping `[WasteText]`), multi-line `{...}` mission string tables, aircraft altitude targeting, Engineers curing Leech larvae, Hawk Strike panic flee, Fedaykin WormRider/Thumper, `*AdvCarryall`/`*ADP` AI rosters, `FiresWhileMoving`, staggered salvos, Death Hand 3.5s flight/scatter &amp; building DoT, Chaos Lightning berserk turrets, Starport Frigate countdown/restock &amp; shuttle VFX, Sardaukar Elite auto-knife, global NIAB teleport, Deviator revert, hidden boarded APC passengers, dynamic `&gt;16` faction LUTs, cutscene `ESC`/`SPACE` skip, and GPU-skinned smooth normals in headless `--ppm` captures.
+### What's New in v0.3.9 (Alpha)
+- **Fixed Main Menu Sky Corrupted Blotches (HD Pack v2):** Split `cloud.rgba` (premultiplied deep-space nebula used by the Main Menu `SpacePass` shader) from `planet_cloud.rgba` (straight-alpha HD `dunecloud.dds` used on the 3D Conquest Arrakis globe), completely eliminating black cutout blotches on the main menu background.
+- **Native In-Game Auto-Updater with Progress Bar &amp; Auto-Restart:** Downloading and installing updates now happens **directly inside the Main Menu** with a brass-framed Dune progress bar (live percentage, stage label, byte counter, shimmer sweep, and error/retry view) — then automatically restarts and displays a clear post-update summary in the footer.
+- **Crystal-Clear HD Art Pack Status:** The Update modal now shows exact Engine and HD Art Pack status separately (`[OK] HD Art Packs already up to date (v0.3) - Engine only` when unchanged, accurate `~594 MB` optional download size for new installs), and the Main Menu bottom-left watermark now displays both versions (`Version 0.3.9 (HD v0.3) by SirBaron`).
+- **Always Bundled HD Art Packs for First-Time Installers:** Both **HD Art Pack v2** archives (`EmperorImperium-v0.3-HD-Pack-1-Models.zip` and `EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`) are attached directly to every release, while the updater reads each pack's own filename version so existing users never needlessly re-download unchanged packs.
+- **Automatic Legacy Loose `.py` Cleanup:** Non-dev installs upgrading from pre-`runtime.pyz` builds automatically prune stale loose runtime `.py` files that could shadow `bin/runtime.pyz` (fixing empty `ENHANCED` settings tabs on older installs).
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.3.8-Engine-win64.zip`** | Windows x64 Engine | `77.9 MiB` | `e5965eae538ae94b…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.8/EmperorImperium-v0.3.8-Engine-win64.zip) |
-| **`EmperorImperium-v0.3.8-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `7.6 MiB` | `39188afd86e9e8b7…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.8/EmperorImperium-v0.3.8-Engine-linux-x86_64.tar.gz) |
-| **`SHA256SUMS.txt`** | v0.3.8 Engine Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.8/SHA256SUMS.txt) |
-| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2, unchanged) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
-| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS, unchanged) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
+| **`EmperorImperium-v0.3.9-Engine-win64.zip`** | Windows x64 Engine | `77.9 MiB` | `db2094350d7b0914…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.9/EmperorImperium-v0.3.9-Engine-win64.zip) |
+| **`EmperorImperium-v0.3.9-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `7.6 MiB` | `8762738b78eaad7d…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.9/EmperorImperium-v0.3.9-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.9/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
+| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.9/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
+| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.9/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
