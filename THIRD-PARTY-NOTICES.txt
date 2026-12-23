@@ -111,3 +111,12 @@ with or linked by this release under their own licenses:
    retail CD 1 / ISO without running the legacy 2001 installer. End users may
    replace bin/libmspack.so with any ABI-compatible build of libmspack.
    On Windows, bin/mscab.exe uses Microsoft's built-in CABINET.dll instead.
+
+--------------------------------------------------------------------------------
+10. rtptool
+   License: MIT License
+   https://github.com/bwrsandman/rtptool
+   Copyright (c) 2026 Sandy Carter
+   The importer for the official v1.09 patch (EM109EN.exe) follows this project's
+   description of the RTPatch format. The permission notice printed under
+   "unshield" above applies to it in the same words.
