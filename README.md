@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.3.6_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.3.6 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.3.7_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.3.7 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,13 +18,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.3.6 Alpha)</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.3.7 Alpha)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="#quick-start--installation"><strong>Quick Start</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="#v036-release-packages--checksums"><strong>Checksums</strong></a>
+  <a href="#v037-release-packages--checksums"><strong>Checksums</strong></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 
 > **Distribution Repository (Binaries Only):** This public repository is the **official home** for *Emperor: Imperium Edition* &mdash; compiled release packages, documentation, checksums, media, auto-updates, and bug reports via **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**. Source code is not published here.
 >
-> **Alpha Notice:** *Emperor: Imperium Edition* **v0.3.6 (Alpha)** is under active development. The **Story Campaign** and **experimental 2-Player LAN Co-op Campaign** are enabled for testing; please report any issues on **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**.
+> **Alpha Notice:** *Emperor: Imperium Edition* **v0.3.7 (Alpha)** is under active development. The **Story Campaign** and **experimental 2-Player LAN Co-op Campaign** are enabled for testing; please report any issues on **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**.
 
 ---
 
@@ -126,7 +126,7 @@
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.3.6-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.3.6-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.3.7-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.3.7-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -141,23 +141,22 @@ Install both compact HD Art Pack v2 archives automatically via the in-game **Upd
 
 ---
 
-## v0.3.6 Release Packages &amp; Checksums
+## v0.3.7 Release Packages &amp; Checksums
 
-All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(**v0.3.6** is a major stability, settings, Vulkan, CPU/RAM, AI/gameplay, and LAN/campaign sweep update — existing **v0.3 – v0.3.5** users auto-update directly, and **HD Art Pack v2** from **v0.3** remains unchanged and fully compatible. Fresh installs can grab the optional HD packs below.)*
+All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(**v0.3.7** is a full gameplay-mode audit sweep covering Skirmish, Story Campaign, Conquest, 4P LAN, 2P Co-op Campaign, Save/Load, Audio/FMV, Vulkan live toggles, Updater, and CD/ISO extraction. Existing **v0.3 – v0.3.6** users auto-update directly, and **HD Art Pack v2** from **v0.3** remains unchanged and fully compatible.)*
 
-### What's New in v0.3.6 (Alpha) — Full 6-Track Audit Sweep
-- **Simulation, Sandworm &amp; Gameplay:** Fixed Sandworm killing itself on unit devour (one-shot splash/superweapon/sonic damage, preserved post-kill cooldown, zero-damage warhead fix), fixed building placement Z-flip parity (`canPlaceBuildingInternal` &amp; `scoreFootprint`), restored OG AI scripts/ObjectSets after save/load, fixed Starport tab right-click canceling the Building queue, smooth Harvester docking &amp; perimeter detour routing, Carryall dock reservation &amp; destroyed-refinery handling, OG AI difficulty cost curve &amp; Easy pacing, Hologram Holtzman guard, and Save/Load parity (`kWormEntityId` targets, `dockSlot`, popup state, AI timers).
-- **Settings &amp; Cross-Platform (Windows / Linux):** Fixed `KeyError: 'OE_SIZE'` on `Auto (Native)` resolution, fixed in-game Display/resolution reverting on return to Main Menu, added UTF-16 BOM preservation for retail Windows `Companion.ini`, batched `Observer.ini` writes, live-apply fixes for `OE_SUNLIGHT=3`, `OE_CLOTH`, `OE_CAMERA_ZOOM`, `OE_MENU_WINDOW=0`, HiDPI/Wayland fullscreen drawable sizing, `OE_MOVIES_43` aspect preservation, Main Menu cursor mapping, Settings row click &amp; full keyboard/gamepad navigation, and unified fallback defaults (`MSAA 4x`, `Mailbox`, `Native`).
-- **Vulkan 1.2 &amp; Rendering:** Fixed combined Depth/Stencil framebuffer views (`D24S8`/`D32S8` spec compliance), disabled Alpha-to-Coverage on terrain/sand `cutoutMain`, eliminated 2&times; RAM spike on live graphics rebuild (`FrameRenderer(Scene&)` zero-copy path), fixed team-color cutout blue fringe &amp; distant mip black halos, fixed BC1/BC3 `c0 &lt;= c1` CPU fallback &amp; mipmaps, added temporal upscaler neighborhood clamping, fixed Sandworm procedural normals &amp; FOW shroud leaks, completed Deviator infantry tint/pulse visuals, skipped unused history VRAM at native res, and throttled idle GPU-skinned shadow re-renders.
-- **CPU, Memory &amp; Loading Performance:** Replaced ad-hoc VRAM downscale threads with exception-safe zero-alloc `ThreadPool::parallelFor`, cached spice cells &amp; throttled Carryall scans, dirty-flagged `rebuildHostileLut`, `hasSuperweaponBuilding`, and HUD roster rebuilds, bounded ground hazards, streamed `levels.py` OEV1 output directly to disk (3&times; lower peak RAM), and accelerated `dilate_transparent_rgb` with sparse frontier BFS + downscale-first processing.
-- **Campaign, LAN/Co-op, Audio &amp; FMV:** Synced Sandworm HP/proxy/kill event, `GroundHazard::deviate`, and `.tok` tooltips in `OES6` LAN snapshots; allowed turret worm targeting in LAN; fixed co-op partner disconnect refund/transfer, mid-battle co-op rejoin, and partner ending FMVs; fixed Linux case-insensitive `Sounds/sounds.txt` voiceovers, excluded Harvesters/MCVs from `.tok` attack sweeps, fixed multi-track house music playlist progression &amp; `Overrides/Music` discovery, and fixed FMV `EAGAIN` packet drops.
-- **Launcher, Updater, Extractor &amp; Packaging:** Fixed updater per-pack version tracking, double GitHub API calls, `per_page=100`, `Content-Length` truncation checks, Windows locked-file retries, and tar symlink/hardlink escape rejection; added `OSError` extractor fallbacks, LRU terrain cache pruning, immutable-rootfs Pillow font fallback, Windows `CREATE_NO_WINDOW` console suppression, and extended the hard UTF-8 `activeCodePage` manifest audit gate to all **5/5** Windows EXEs (including `bin/mscab.exe`).
+### What's New in v0.3.7 (Alpha) — Every Gameplay Mode Audit Sweep
+- **Skirmish, Sim &amp; OG AI:** Fixed Carryall + Refinery full-dock deadlock &amp; ground Harvester eviction; fixed Fremen `StealthedWhenStill` cloaking while moving; fixed AI aircraft stranded on Helipads after rearm; fixed unreachable AI AA base-defense branch (ground armies no longer chase Carryalls); fixed Harvester dock perimeter detour wipeout; fixed `findAiBuildSpot` shared budget stalling AI expansion; stopped boarded APC infantry leaving permanent FOW beacons; fixed stale superweapon cache on building transfer/sell; fixed 0-damage Deviate splash &amp; Leech/Contaminator effects; added player Advanced Carryall unit airlift; tightened Engineer capture unlocks &amp; `ORDeviator` targeting; enabled Classic mode Sandworm Carryall rescue; added Tier-2 &amp; cross-house subhouse units to AI rosters; improved Atreides Hawk Strike unit-cluster targeting &amp; flee recovery; lazy `isHostile()` rebuild; hologram crush guard; deviated APC cargo ejection &amp; berserk Contaminator owner fix.
+- **3-House Story Campaign &amp; `.tok` VM:** Fixed scripted `EndGameLose` misreported as Victory when side 1 is non-hostile; fixed APC/Carryall scripted kills/transforms orphaning carried ghost units; fixed `kOpObjectDeploy` MCV deployment &amp; rebind; fixed `kOpSideMoveToPoint` moving MCVs/Harvesters while excluding non-combat units (incl. Carryalls) from combat AI sweeps; added symmetric enemy-wipeout victory fallback for `EndGameLose`-only scripts; fixed delayed `EventObjectDestroyed` polling; fixed `kOpObjectTransform`/`Infect` coordinates, `kOpSideBuildObject` credit check, `kOpSideNearPoint`/`VisibleToSide`, `OECB3` `revealMap`, and full Linux case-insensitive `Sounds/sounds.txt` scanning.
+- **4P LAN Skirmish &amp; 2P Co-op Campaign:** Fixed mid-battle Co-op Campaign rejoin end-to-end (`StartMatch`, load-grace timeout, LAN browser REJOIN click, paused host snapshot); fixed Mission 2+ tick-0 carryover veterans desync; fixed Co-op AAR dismissal, Civil War / Phase 13 / ending FMV sync, and defeat retry re-sync; reset stale Skirmish settings when entering Co-op; filtered completed (`campaignWon`) Co-op saves; added Co-op client `camp_*` achievement unlocks, `sim.sandMask`, `markSuperweaponDirty()`, snapshot event dedup, and `Co-op -&gt; Skirmish` slot reset.
+- **Save/Load, Conquest, HUD, Audio &amp; FMV:** Enabled loading mid-mission Campaign `.oesave` quicksaves from Main Menu; preserved infantry on infantry-only rock ridges across Save/Load; fixed `peekSaveContinueMeta` 64-line cutoff &amp; UTF-8 BOM handling; fixed LAN client battle music stopping after Track 1; fixed `FmvPlayer` `EAGAIN`/`EOF` leak &amp; spin-loop; fixed `ConquestState::resolveBattle` error-prefix check &amp; Skirmish `Start Pos` chip; fixed ping/deploy arming clears, modal `P`/Pause/Gamepad `Back` guards, scripted worm reload, and `kEpicMenu` fallback cursor.
+- **Vulkan Live Toggles, Updater &amp; Extractor:** Fixed live `OE_FXAA`/`OE_TAA` toggling allocating history images on demand (`ensureHistoryImages()`); protected `FrameRenderer(Scene&amp;)` from in-place downscale mutation on throw; added `foot1` far-LOD contact-shadow idle catch-up; gated Sandworm wakes/plumes/3D furrow behind Fog of War; fixed stationary deviated vehicle tint updates &amp; fallback settings sync; fixed manual HD v2 `"missing-part"` false prompts, `_safe_extract_tar` hardlinks/symlink rollback/leaf-symlink replacement, `apply_updates(..., force=True, check_info=...)`, `iso_extract.py` Step A→B fallback, premultiplied `RGBa` resize before dilation, and BC1 RGB565 bit-replication parity.
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.3.6-Engine-win64.zip`** | Windows x64 Engine | `77.8 MiB` | `17fae4361234acb0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.6/EmperorImperium-v0.3.6-Engine-win64.zip) |
-| **`EmperorImperium-v0.3.6-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `7.6 MiB` | `ac5ca4e84c763a14…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.6/EmperorImperium-v0.3.6-Engine-linux-x86_64.tar.gz) |
-| **`SHA256SUMS.txt`** | v0.3.6 Engine Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.6/SHA256SUMS.txt) |
+| **`EmperorImperium-v0.3.7-Engine-win64.zip`** | Windows x64 Engine | `77.8 MiB` | `b396029255254c45…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.7/EmperorImperium-v0.3.7-Engine-win64.zip) |
+| **`EmperorImperium-v0.3.7-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `7.6 MiB` | `18500a93c41dd215…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.7/EmperorImperium-v0.3.7-Engine-linux-x86_64.tar.gz) |
+| **`SHA256SUMS.txt`** | v0.3.7 Engine Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3.7/SHA256SUMS.txt) |
 | **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2, unchanged) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
 | **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS, unchanged) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.3/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
 
