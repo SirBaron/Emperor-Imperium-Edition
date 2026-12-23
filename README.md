@@ -145,13 +145,13 @@ Install both compact HD Art Pack v2 archives automatically via the in-game **Upd
 
 > **Note:** **v0.4.1 will be the last version for a while unless bug reports come in — otherwise things will be quiet for a bit.** If you run into any issues, crashes, or campaign quirks, please open an issue on [GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues).
 
-All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(**v0.4.1** removes the experimental custom 3-petal film sandworm model, keeping the authentic **Original 2001** and **HD Emperor (4K)** sandworms on top of the full **v0.4** 5-round engine audit &amp; fix sweep. **HD Art Pack v2** archives remain at `v0.3` and are bundled directly on this release for first-time installers.)*
+All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(**v0.4.1** wraps up the full 5-round engine audit &amp; fix sweep with the two authentic **Original 2001** and **HD Emperor (4K)** sandworms. **HD Art Pack v2** archives remain at `v0.3` and are bundled directly on this release for first-time installers.)*
 
 ### What's New in v0.4.1 (Alpha)
-- **Sandworm Cleanup:** Removed the custom 3-petal film sandworm model and kept the two authentic *Emperor* sandworm options in **Settings &rarr; Enhanced &rarr; Sandworm model** (any saved `OE_HD_WORM=2` config falls back automatically to **HD Emperor (4K)**):
+- **Sandworm Model Options (Settings &rarr; Enhanced &rarr; Sandworm model):**
   - **Original 2001:** Authentic classic mesh (`526` tris) and retail textures.
   - **HD Emperor (4K):** Smooth Loop-subdivided mesh (`9,184` tris) with **runtime C++ 4K texture synthesis** directly from your own legal retail `DATA/` (horizontally seamless Catmull-Rom upscale, unsharp ridges, alpha-dilated teeth, deterministic procedural micro-detail — zero copyrighted textures bundled).
-- **Includes All v0.4 5-Round Audit Fixes:** Full Story Campaign &amp; `.tok` VM parity (`OECB7` saves, `confirmCivilWar`, Jump Point protection, Atreides-only Fremen alliance, Tleilaxu betrayal), OG `RULES.TXT` timing constants (`HarvReplacementDelay`, `HawkStrikeDuration`, `LightningDuration`, `DeviateDuration`), Carryall/hologram/leech/WormRider/Orni/AI/pathing fixes, Vulkan 1.2 &amp; shader fixes, Audio/FMV tail drain &amp; A/V sync, Shell/Conquest/HUD/Gamepad fixes, atomic `SCRIPTFOG` saves, LAN/Co-op fixes, and updater/Windows manifest (`0.4.1.0`) hardening.
+- **5-Round Full-Engine Audit &amp; Fixes:** Full Story Campaign &amp; `.tok` VM parity (`OECB7` saves, `confirmCivilWar`, Jump Point protection, Atreides-only Fremen alliance, Tleilaxu betrayal), OG `RULES.TXT` timing constants (`HarvReplacementDelay`, `HawkStrikeDuration`, `LightningDuration`, `DeviateDuration`), Carryall/hologram/leech/WormRider/Orni/AI/pathing fixes, Vulkan 1.2 &amp; shader fixes, Audio/FMV tail drain &amp; A/V sync, Shell/Conquest/HUD/Gamepad fixes, atomic `SCRIPTFOG` saves, LAN/Co-op fixes, and updater/Windows manifest (`0.4.1.0`) hardening.
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
