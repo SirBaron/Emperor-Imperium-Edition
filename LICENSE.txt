@@ -14,10 +14,10 @@ Copyright (c) 2026 SirBaron. All Rights Reserved.
    Unless expressly authorized in writing by SirBaron, you may NOT:
    - Redistribute modified versions, repacked bundles, or mirrors of this
      software for commercial gain or behind paywalls.
-   - Reverse-engineer, decompile, disassemble, or extract proprietary engine
-     code or packaged runtime modules, except to the extent expressly
-     permitted by applicable law or by the licenses of the third-party
-     open-source libraries listed in THIRD-PARTY-NOTICES.txt.
+   - Reuse the Imperium Edition engine, or any part of its code, in another
+     project. This covers SirBaron's own code only, not the third-party
+     libraries listed in THIRD-PARTY-NOTICES.txt, which keep their own
+     licenses.
    - Claim authorship or imply official endorsement.
 
 3. NO GAME ASSETS & ORIGINAL GAME REQUIREMENT
