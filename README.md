@@ -85,6 +85,20 @@
 - **4-Player LAN Skirmish &amp; Experimental 2-Player LAN Co-op Campaign** &mdash; Built-in lobby with player color swatches, AI difficulty toggles &amp; two-way Co-op/Skirmish switch, drop-in reconnection, clickable `GIVE TO ALLY (O)` transfer &amp; `F1&ndash;F4` tactical ping bar, shared allied fog/repairs/refineries/helipads/carryalls, clickable strategic map &amp; in-game chat (`Enter`), Co-op campaign saves, multi-core simulation, atomic save/load, and custom MP3 soundtrack support (`Overrides/Music/`).
 - **Self-Contained Drop-In Release** &mdash; Windows archive bundles Python 3.12, Pillow, SDL2, and replaceable LGPL FFmpeg DLLs. Zero external runtime installs required.
 
+### Sandworms &mdash; 3 Models to Choose From
+
+<p align="center">
+  <a href="media/eie_sandworm_film.mp4"><img src="media/eie_feat_worm_film.gif" alt="Film (David Lynch 1984) sandworm swallowing a harvester &mdash; one of three sandworm models" width="80%"></a><br>
+  <strong>SHOWN HERE: 1 OF 3 OPTIONS &mdash; FILM (DAVID LYNCH 1984)</strong><br>
+  <sub>In-game recording at normal speed. Click it to open the full-quality video.</sub>
+</p>
+
+Pick your worm under *Settings &rarr; Enhanced &rarr; Sandworm model*:
+
+1. **Original 2001** &mdash; the worm from the original game.
+2. **Original remastered** &mdash; the original worm in higher detail, generated from your own game files. This is the default.
+3. **Film (David Lynch 1984)** &mdash; a new worm with a three-part mouth, as shown above.
+
 ---
 
 ## HD Gallery
