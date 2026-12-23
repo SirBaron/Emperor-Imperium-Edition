@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.4_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.4 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.4.1_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.4.1 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,13 +18,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.4 Alpha)</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.4.1 Alpha)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="#quick-start--installation"><strong>Quick Start</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="#v04-release-packages--checksums"><strong>Checksums</strong></a>
+  <a href="#v041-release-packages--checksums"><strong>Checksums</strong></a>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 
 > **Distribution Repository (Binaries Only):** This public repository is the **official home** for *Emperor: Imperium Edition* &mdash; compiled release packages, documentation, checksums, media, auto-updates, and bug reports via **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**. Source code is not published here.
 >
-> **Release Note:** **v0.4 (Alpha)** will be the **last version for a while unless bug reports come in** — otherwise things will be quiet for a bit. Please report any bugs or regressions on **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**.
+> **Release Note:** **v0.4.1 (Alpha)** will be the **last version for a while unless bug reports come in** — otherwise things will be quiet for a bit. Please report any bugs or regressions on **[GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues)**.
 
 ---
 
@@ -126,7 +126,7 @@
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.4-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.4-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.4.1-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.4.1-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -141,29 +141,25 @@ Install both compact HD Art Pack v2 archives automatically via the in-game **Upd
 
 ---
 
-## v0.4 Release Packages &amp; Checksums
+## v0.4.1 Release Packages &amp; Checksums
 
-> **Note:** **v0.4 will be the last version for a while unless bug reports come in — otherwise things will be quiet for a bit.** If you run into any issues, crashes, or campaign quirks, please open an issue on [GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues).
+> **Note:** **v0.4.1 will be the last version for a while unless bug reports come in — otherwise things will be quiet for a bit.** If you run into any issues, crashes, or campaign quirks, please open an issue on [GitHub Issues](https://github.com/SirBaron/Emperor-Imperium-Edition/issues).
 
-All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(**v0.4** wraps up a **5-round full-engine audit &amp; fix sweep** covering Story Campaign parity vs. the 2001 retail game, `RULES.TXT` &amp; special units, Pathing &amp; AI, Vulkan 1.2 &amp; shaders, **3-mode Sandworms** including a runtime 4K Emperor worm texture synthesizer and a polished David Lynch 1984 3-petal Film worm, Audio/FMVs, Shell UI/Conquest/Gamepad, In-Game HUD/Radar/Radial Menu, Saves/`OECB7`, LAN/Co-op Netcode, and the Python Launcher/Updater/Extractor. **HD Art Pack v2** archives remain at `v0.3` and are bundled directly on this release for first-time installers.)*
+All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). *(**v0.4.1** removes the experimental custom 3-petal film sandworm model, keeping the authentic **Original 2001** and **HD Emperor (4K)** sandworms on top of the full **v0.4** 5-round engine audit &amp; fix sweep. **HD Art Pack v2** archives remain at `v0.3` and are bundled directly on this release for first-time installers.)*
 
-### What's New in v0.4 (Alpha)
-- **3-Mode Sandworms (Live Toggle in *Enhanced* Settings):**
+### What's New in v0.4.1 (Alpha)
+- **Sandworm Cleanup:** Removed the custom 3-petal film sandworm model and kept the two authentic *Emperor* sandworm options in **Settings &rarr; Enhanced &rarr; Sandworm model** (any saved `OE_HD_WORM=2` config falls back automatically to **HD Emperor (4K)**):
   - **Original 2001:** Authentic classic mesh (`526` tris) and retail textures.
   - **HD Emperor (4K):** Smooth Loop-subdivided mesh (`9,184` tris) with **runtime C++ 4K texture synthesis** directly from your own legal retail `DATA/` (horizontally seamless Catmull-Rom upscale, unsharp ridges, alpha-dilated teeth, deterministic procedural micro-detail — zero copyrighted textures bundled).
-  - **Film (David Lynch 1984):** Bundled procedural 3-petal unfolding maw (`27,384` tris, `96` curved ivory fangs, seamless side lips, cylindrical collar tuck, outward-facing armor bolsters, and rigid hinge animation).
-- **Story Campaign &amp; `.tok` VM Parity (Round 1 &amp; 5):** Fixed `EventObjectDestroyed` latching, `SideBuildObject` refunds/scaling/ConYard checks, `AirStrike`/`AirStrikeDone`, `ObjectChangeSide` cargo transfer &amp; deviation clearing, `ShowTimer`/`HideTimer`, Harkonnen Civil War choice deferral (`confirmCivilWar`), subhouse gate conflicts, Atreides-only Fremen alliance parity, Jump Point raid protection, Phase 1/2 zero-capture stall guard, Tleilaxu betrayal (`tlBetrayed`) &amp; UI color consistency, `OECB7` campaign saves (preserving `coopPartnerFaction_`), tick `T+1` event baselining after load, external `CampaignState` preservation, `SideAIExitMap` `scriptTouchedAi_` tracking, and campaign AI attack-grace &amp; defense reserves.
-- **OG `RULES.TXT`, Special Units, Pathing &amp; AI (Round 2 &amp; 5):** Wired retail `[General]` timing constants (`HarvReplacementDelay` free harvester respawn, `HawkStrikeDuration`, `LightningDuration`, `DeviateDuration`), fixed empty-harvester Carryall worm rescues (`carryMode = 1`), fixed dead Carryall cargo &amp; kill credit, stopped holograms from crushing infantry or emitting fake death FX, fixed berserk leech owner fallback, fixed non-hitscan `TLContaminator`, scaled Refinery upgrade unload rates, restricted WormRiders to sand across movement/A*/separation, removed `IMADVSardaukar` deploy trap, fixed AdvCarryall dedup/pickup safety &amp; Orni strafe orbits &amp; `orderRearmAtPad`, added manual Repair Vehicle orders, refined forward-corridor braking &amp; `handleMinRangeDeadzone` escape, fixed `aiNextAirAttackTick_` save/load, fixed `Idle`/`Guard` primary veterancy reload, eliminated AI power-death spirals &amp; `parallelFor` races, and ensured deterministic `exportDiplomacy()`.
-- **Vulkan 1.2, Shaders, Audio &amp; FMVs (Round 3):** Fixed GLSL UB (`smoothstep` order in `scene.frag`), `space.frag` non-uniform `texture()` &amp; wrap seam, indexed building vertex-alpha culling, `ctx.readback` resize overrun, `applySkinned` leak, `space_pass` buffer alignment, minimized-window redraw loop, Loop subdivision non-manifold/degenerate edges, `OE_HD_WORM=2` startup parsing, `originalArt` default worm mode, FMV EOF audio tail drain, pause-safe drain clock, A/V sync pacing, `stopFmv()` on battle entry, `ShellAudio` `SDL_BuildAudioCVT` conversion, RT-safe voice reclamation, case-insensitive `disks/` lookup, and standalone `audio.hpp`/`fmv_player.hpp` headers.
-- **Shell UI, Conquest, HUD, Gamepad, Saves, Netcode &amp; Updater (Round 4 &amp; 5):** Fixed Settings/Skirmish `Gamepad::A`, Conquest intro hover conflict, Skirmish AI delete guard, Campaign `newCampBtn` keyboard/gamepad access, `updModalOpen` Enter/Space confirm, Ordos AI double-sabotage, Starport-lost HUD tab desync, 720p chat/badge overlap, `rangeIndicator` centering, fallback tracer/explosion &amp; worm fog-of-war leaks, `live_fog` 256 KB stack buffer, atomic `SCRIPTFOG` loading, optional backward-compatible save fields (projectile linger, `affectsBuildings`, frigate delivery, turret vet/berserk, WormRider/EITS crash, spice blooms, RR wave state), kicked-peer closing deadline, APC surrender passenger ejection &amp; cargo pruning, paused `OE_HD_WORM`/`OE_CLOTH` live updates, Windows `resource.cfg` `\r\r\n`, Linux `zenity`/`kdialog` UTF-8 &amp; headless dialog safety, updater 4-part/`rc` version parsing &amp; locked-binary rollback, and SxS manifest version generation (`0.4.0.0`).
+- **Includes All v0.4 5-Round Audit Fixes:** Full Story Campaign &amp; `.tok` VM parity (`OECB7` saves, `confirmCivilWar`, Jump Point protection, Atreides-only Fremen alliance, Tleilaxu betrayal), OG `RULES.TXT` timing constants (`HarvReplacementDelay`, `HawkStrikeDuration`, `LightningDuration`, `DeviateDuration`), Carryall/hologram/leech/WormRider/Orni/AI/pathing fixes, Vulkan 1.2 &amp; shader fixes, Audio/FMV tail drain &amp; A/V sync, Shell/Conquest/HUD/Gamepad fixes, atomic `SCRIPTFOG` saves, LAN/Co-op fixes, and updater/Windows manifest (`0.4.1.0`) hardening.
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.4-Engine-win64.zip`** | Windows x64 Engine | `80.5 MiB` | `cf4735db9543a926…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.4/EmperorImperium-v0.4-Engine-win64.zip) |
-| **`EmperorImperium-v0.4-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `10.3 MiB` | `922309fbbc5236d0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.4/EmperorImperium-v0.4-Engine-linux-x86_64.tar.gz) |
-| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.4/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
-| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.4/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
-| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.4/SHA256SUMS.txt) |
+| **`EmperorImperium-v0.4.1-Engine-win64.zip`** | Windows x64 Engine | `77.9 MiB` | `639d56d9f63e2030…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.4.1/EmperorImperium-v0.4.1-Engine-win64.zip) |
+| **`EmperorImperium-v0.4.1-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `7.7 MiB` | `fdf9488db2da1a5a…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.4.1/EmperorImperium-v0.4.1-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.4.1/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
+| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.4.1/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
+| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.4.1/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
