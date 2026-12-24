@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.5.3_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.5.3 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.6_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.6 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.5.3 Alpha)</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.6 Alpha)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
@@ -140,7 +140,7 @@ Pick your worm under *Settings &rarr; Enhanced &rarr; Sandworm model*:
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.5.3-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.5.3-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.6-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.6-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -155,9 +155,47 @@ Install both compact HD Art Pack v2 archives automatically via the in-game **Upd
 
 ---
 
-## v0.5.3 Release Packages &amp; Checksums
+## v0.6 Release Packages &amp; Checksums
 
 All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** stays at `v0.3` and is attached to this release for first-time installers.
+
+### What's New in v0.6 (Alpha)
+
+#### Reported on GitHub
+- **The Harkonnen gunship flies in one piece** ([issue 19](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/19)). It played its own explosion while flying. All aircraft and walkers now use the flying, hovering and walking animations of their original models.
+- **Colours for computer players** ([issue 20](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/20)). Each opponent in the skirmish lobby has a colour button. AUTO gives the House's colour, or a free one if somebody has it already. Units, buildings, radar and results match.
+- **Two sub-houses for each player in network games** ([issue 21](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/21)).
+
+#### Controls and display of the original that were missing
+- **Walls are drawn as a line,** section by section, then built and paid for piece by piece.
+- **Soldiers take cover under fire** and crawl; order the same move twice quickly to make them run.
+- **Sandstorms** form on worlds with spice, wear down what they pass and carry off soldiers and light vehicles.
+- **Names when pointing:** rest the pointer on something for a moment.
+- **A list of past messages** in the pause menu.
+- **All battle options in the network lobby,** and three ways for the computer to play: attacker, defender or balanced.
+
+#### Building and buying
+- **You pay while something is being built** instead of the whole price at the start.
+- **Barracks, factory and hangar each build on their own,** and more buildings of a kind work faster.
+- **The starport works like the original's:** stock, basket, LAUNCH button and a frigate that needs 100 seconds.
+- **Captured buildings work for you,** including the other House's units and buildings.
+- **Worlds without spice** pay every side regularly instead of offering refineries that have nothing to do.
+
+#### Campaign
+- **Many missions that got stuck now finish:** the first Harkonnen and Ordos missions, several Tleilaxu and Smuggler missions and about 26 Ordos battles that stayed open after the enemy was beaten.
+- **The finale of all three Houses** no longer destroys your army in the first minute or wins itself.
+- Reinforcements, raids and convoys come in where the original brings them in, and drive on to their goal.
+- **Battle saves load from the main menu again** and count for the campaign.
+
+#### Battle
+- **Tanks shoot while they drive** where the original's do, and every unit and turret fires at its original pace, full volleys included.
+- **Experienced soldiers can return to the barracks,** which then trains better soldiers.
+- Palace weapons, repairs, upgrades, experience, splash damage and high ground follow the original's rules.
+- **The computer has a real economy:** up to six refineries, a base that keeps growing, walls, turrets where they are needed, and several production lines at once.
+
+#### Speed, updates and downloads
+- Large HD battles run faster, and vehicles no longer all vanish when about 200 are on screen.
+- The updater goes on where a broken download stopped and checks for enough room first.
 
 ### What's New in v0.5.3 (Alpha)
 
@@ -262,11 +300,11 @@ Checked against the original game and all 228 mission scripts, and rebuilt where
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.5.3-Engine-win64.zip`** | Windows x64 Engine | `101.3 MiB` | `adaafa8673e03f25…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.5.3/EmperorImperium-v0.5.3-Engine-win64.zip) |
-| **`EmperorImperium-v0.5.3-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `30.9 MiB` | `1f23cfbcbc7f93aa…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.5.3/EmperorImperium-v0.5.3-Engine-linux-x86_64.tar.gz) |
-| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.5.3/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
-| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.5.3/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
-| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.5.3/SHA256SUMS.txt) |
+| **`EmperorImperium-v0.6-Engine-win64.zip`** | Windows x64 Engine | `101.4 MiB` | `e1fddcb420e68967…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6/EmperorImperium-v0.6-Engine-win64.zip) |
+| **`EmperorImperium-v0.6-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.0 MiB` | `45433366d2be1adb…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6/EmperorImperium-v0.6-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
+| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
+| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
