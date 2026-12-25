@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.6.5_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.6.5 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.6.6_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.6.6 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.6.5 Alpha)</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.6.6 Alpha)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
@@ -141,7 +141,7 @@ Pick your worm under *Settings &rarr; Enhanced &rarr; Sandworm model*:
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.6.5-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.6.5-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.6.6-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.6.6-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -156,9 +156,13 @@ Install both compact HD Art Pack v2 archives automatically via the in-game **Upd
 
 ---
 
-## v0.6.5 Release Packages &amp; Checksums
+## v0.6.6 Release Packages &amp; Checksums
 
 All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** stays at `v0.3` and is attached to this release for first-time installers.
+
+### What's New in v0.6.6 (Alpha)
+- **Rapid double/triple-clicking no longer deselects your units** ([issue 30](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/30)): click tolerance now scales with screen resolution (fixing 1440p/4K HiDPI drift), small twitch-drags on empty ground in Classic 2001 mode still issue the move order, and dragging an empty selection box no longer wipes your current selection.
+- **No more false "Renderer Error (code 1)" popup after closing the game on Windows** ([issue 30](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/30)): clean exits now wait up to 8 seconds for Vulkan teardown instead of terminating the renderer after 3 seconds, and never trigger a bogus crash dialog or `crash.log` once a clean exit was requested.
 
 ### What's New in v0.6.5 (Alpha)
 - **Refineries now start with a Carryall** alongside their free harvester on spice maps, as in the original ([issue 26](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/26)).
@@ -350,11 +354,11 @@ Checked against the original game and all 228 mission scripts, and rebuilt where
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.6.5-Engine-win64.zip`** | Windows x64 Engine | `101.5 MiB` | `ab54bb93e257c5e9…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.5/EmperorImperium-v0.6.5-Engine-win64.zip) |
-| **`EmperorImperium-v0.6.5-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.1 MiB` | `a745f88d8b21b88c…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.5/EmperorImperium-v0.6.5-Engine-linux-x86_64.tar.gz) |
-| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.5/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
-| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.5/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
-| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.5/SHA256SUMS.txt) |
+| **`EmperorImperium-v0.6.6-Engine-win64.zip`** | Windows x64 Engine | `101.5 MiB` | `5c8c80960b2ac71b…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.6/EmperorImperium-v0.6.6-Engine-win64.zip) |
+| **`EmperorImperium-v0.6.6-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.1 MiB` | `eef178eac385a727…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.6/EmperorImperium-v0.6.6-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.6/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
+| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.6/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
+| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.6/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
