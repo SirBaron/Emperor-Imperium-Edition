@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.6.15_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.6.15 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.6.16_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.6.16 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,13 +18,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.6.15 Alpha)</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.6.16 Alpha)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="#quick-start--installation"><strong>Quick Start</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="#v053-release-packages--checksums"><strong>Checksums</strong></a>
+  <a href="#modding"><strong>Modding</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="#v0616-release-packages--checksums"><strong>Checksums</strong></a>
 </p>
 
 <p align="center">
@@ -141,7 +143,7 @@ Pick your worm under *Settings &rarr; Enhanced &rarr; Sandworm model*:
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.6.15-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.6.15-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.6.16-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.6.16-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -156,13 +158,50 @@ Install both compact HD Art Pack v2 archives automatically via the in-game **Upd
 
 ---
 
-## v0.6.15 Release Packages &amp; Checksums
+## Modding
+
+*Emperor: Imperium Edition* supports lightweight, non-destructive modding without touching your retail `DATA/` archives.
+
+### Gameplay &amp; Balance (`Overrides/rules.txt` &amp; `Overrides/artini.txt`)
+Imperium Edition uses **100% standard retail *Emperor: Battle for Dune* (2001 / v1.09) `RULES.TXT` and `ARTINI.TXT` keys** &mdash; zero hidden custom keys.
+
+1. Create an **`Overrides/`** folder in your *Emperor Imperium Edition* folder.
+2. Drop in a **`rules.txt`** (and/or **`artini.txt`**). You can supply **either** a full modified file **or** a tiny partial override containing only the sections and keys you want to change:
+   ```ini
+   [General]
+   MinWormRideWaitDelay = 125
+
+   [ATMinotaurus]
+   Cost = 1000
+   Health = 950
+   ```
+3. Works identically in both **Original 2001** and **8X HD** modes. Malformed files log a warning instead of crashing, and **`Overrides/rules.txt`** is automatically included in the **LAN content hash** so modded and unmodded peers cannot accidentally desync.
+
+- **Full Key Reference &amp; Guide:** [`MODDING_RULES.md`](MODDING_RULES.md)
+- **Retail Files Not Redistributed:** We do not bundle retail `RULES.TXT` or `ARTINI.TXT`. Write a small partial override (recommended) or extract your own copy from `DATA/MODEL0001.RFD` / `MODEL0002.RFD`.
+
+### Music &amp; Custom Art
+- **Custom Soundtrack:** Drop `.mp3` files into **`Overrides/Music/`**.
+- **Custom 3D Models &amp; Textures:** Mirror retail paths (`Units/`, `Buildings/`, `Textures/`) inside **`Overrides-HD/`**.
+
+---
+
+## v0.6.16 Release Packages &amp; Checksums
 
 All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** stays at `v0.3` and is attached to this release for first-time installers.
 
-### What's New in v0.6.15 (Alpha)
-> **Note:** This will be the last update for tonight — waiting for a bigger collection of issues before pushing the next version (unless something critical is broken).
+### What's New in v0.6.16 (Alpha)
+- **Invisible models, bonus crates &amp; stuck launch fix** ([issue 63](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/63)):
+  - Retail 16-bit/32-bit TGAs whose pixels all have `alpha == 0` now promote non-magenta pixels to opaque `255`, fixing invisible Original Art `FRCamp` domes/canopies and `TLFleshVat` maggots.
+  - Added 3D bonus crate rendering (`Buildings/G_Crates_H0.xbf`, scaled cleanly to tile proportions) and pre-decoded all `CrateGift` units (plus `ORDeviator`) for active houses so bonus-crate units never spawn invisible.
+  - Removed the buzzing `ready` sound clip from `ReadyToPlace` (keeping clean `eva_build_complete`).
+  - Fixed the Windows sharing-violation race in `shell.hpp` (never deletes `shell.scene` on an empty read), added `ESC` cancel after 4 seconds on stuck loading screens, and added a 90-second timeout + visible failure notice in `frontend.py`.
+- **Production building Guard defaults** ([issue 65](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/65)): unit-producing buildings (Barracks, Factories, Hangars, Starports, and subhouse producers) now default to **Guard ON** for newly trained units — toggleable ON/OFF per building via `G`, the sidebar Guard shield button, or the radial menu, persisted in saves and synced in LAN multiplayer, with overhead Guard shield icon (when selected &amp; ON) and `GUARD: ON/OFF` in the selection card.
+- **Tleilaxu Flesh Vat animation** ([issue 66](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/66)): wired full combined rigid-node + vertex-morph animation (`fv_maggot`, `?bubble`, `?blood`) for `TL_Fleshvat_H0.XBF` in both Original 2001 and HD modes — continuously breathing in `stationary` when powered &amp; idle, and looping active `move` when training either `TLContaminator` or `TLLeech`.
+- **Fremen Fedaykin thumper summon delay** ([issue 67](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/67)): deploying a Fedaykin on sand now plants a thumper for a `MinWormRideWaitDelay`-driven countdown (~4–10s) with rhythmic sand-ripple VFX, `thumper_deploy_1` / `thumper_single_*` / `worm_rumble_1` SFX, golden-sand progress bar, and `CANCEL` button before the worm breaches (cancels cleanly on move, attack, stop, or re-deploy; persisted in saves and LAN snapshots).
+- **`Overrides/rules.txt` modding support &amp; guide** ([issue 68](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/68)): added crash-safe partial/full `Overrides/rules.txt` and `Overrides/artini.txt` override merging in both Original 2001 and HD modes, automatic LAN content-hash sync, and published the full key reference in [`MODDING_RULES.md`](MODDING_RULES.md).
 
+### Previous: v0.6.15 (Alpha)
 - **Guard status icon** ([issue 62](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/62)): restored the orange Guard shield status icon above unit health bars whenever a friendly unit is in Guard mode — works in both Classic circular and Modern horizontal bar styles, displays cleanly even on unselected guarding units in `Selected / Damaged` mode, stacks cleanly below control group digits, and highlights/toggles the sidebar Guard button when selected units are guarding (with `eva_guard_on` / `eva_guard_off` voice feedback).
 
 ### Previous: v0.6.14 (Alpha)
@@ -408,11 +447,11 @@ Checked against the original game and all 228 mission scripts, and rebuilt where
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.6.15-Engine-win64.zip`** | Windows x64 Engine | `101.5 MiB` | `f1a29f8129762573…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.15/EmperorImperium-v0.6.15-Engine-win64.zip) |
-| **`EmperorImperium-v0.6.15-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.2 MiB` | `bbce8e3a3f93de9a…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.15/EmperorImperium-v0.6.15-Engine-linux-x86_64.tar.gz) |
-| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.15/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
-| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.15/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
-| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.15/SHA256SUMS.txt) |
+| **`EmperorImperium-v0.6.16-Engine-win64.zip`** | Windows x64 Engine | `101.6 MiB` | `410175f3d9f8770b…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.16/EmperorImperium-v0.6.16-Engine-win64.zip) |
+| **`EmperorImperium-v0.6.16-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.2 MiB` | `6a0408652f49f01c…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.16/EmperorImperium-v0.6.16-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.16/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
+| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.16/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
+| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.16/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
