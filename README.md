@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.6.7_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.6.7 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.6.8_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.6.8 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.6.7 Alpha)</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.6.8 Alpha)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
@@ -141,7 +141,7 @@ Pick your worm under *Settings &rarr; Enhanced &rarr; Sandworm model*:
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.6.7-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.6.7-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.6.8-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.6.8-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -156,9 +156,16 @@ Install both compact HD Art Pack v2 archives automatically via the in-game **Upd
 
 ---
 
-## v0.6.7 Release Packages &amp; Checksums
+## v0.6.8 Release Packages &amp; Checksums
 
 All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** stays at `v0.3` and is attached to this release for first-time installers.
+
+### What's New in v0.6.8 (Alpha)
+- **Combine control groups with `Shift + 0–9`** ([issue 32](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/32)): pressing `Shift + 0–9` now merges your currently selected units into that group without duplicates (and selects the combined group). Dead units are pruned automatically.
+- **More responsive Modern mouse selection** ([issue 32](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/32)): increased Modern click tolerance, scaled pick radii and double-click distance for HiDPI/4K screens, cleared stray left-drags on right-click, and added a small-drift fallback so slight mouse movement during a click no longer swallows unit/building selection.
+- **Full minimap / radar interactivity** ([issue 32](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/32)): right-click the radar to issue Move orders (or cancel an armed command), left-click the radar while Attack-Move (`A`), Superweapon, or Teleport/Projector deploy is armed (or `Ctrl + Shift + Left-Click`) to target anywhere on the map, and see clear feedback when clicking an offline radar.
+- **Customizable hotkeys in *Settings &rarr; Controls*** ([issue 32](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/32)): Repair (`K`), Sell (`L`), Upgrade (`U`), Attack-Move (`A`), Deploy/Unload (`D`), Guard (`G`), Stop (`S`), and Scatter (`X`) can now be rebound live in both the main menu and in-game settings (and the *Tutorial / Controls* card reflects your active binds).
+- **Smoother HD infantry animations** ([issue 32](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/32)): added smooth `0.16s` crossfade blending between clips, speed-matched Walk vs Run cycles, continuous clip clocks, and full-duration staggered idle fidgets.
 
 ### What's New in v0.6.7 (Alpha)
 - **Ambient circling birds no longer render as black squares** ([issue 31](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/31)): vulture and seagull flocks now load before the texture decode pass so their wing alpha cutouts decode properly on every map (including maps with no pre-placed bird object such as `#M25 GM Aprit Chard S 2`) in both HD and Classic 2001 modes, and defensive guards prevent empty `0×0` texture slots from ever being flagged opaque or passed to Vulkan.
@@ -357,11 +364,11 @@ Checked against the original game and all 228 mission scripts, and rebuilt where
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.6.7-Engine-win64.zip`** | Windows x64 Engine | `101.5 MiB` | `9ea9232179e0f0b1…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.7/EmperorImperium-v0.6.7-Engine-win64.zip) |
-| **`EmperorImperium-v0.6.7-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.1 MiB` | `49d182658e97bcee…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.7/EmperorImperium-v0.6.7-Engine-linux-x86_64.tar.gz) |
-| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.7/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
-| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.7/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
-| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.7/SHA256SUMS.txt) |
+| **`EmperorImperium-v0.6.8-Engine-win64.zip`** | Windows x64 Engine | `101.5 MiB` | `f8e10e0bea9879ad…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.8/EmperorImperium-v0.6.8-Engine-win64.zip) |
+| **`EmperorImperium-v0.6.8-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.1 MiB` | `6b9f75762f50cf74…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.8/EmperorImperium-v0.6.8-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.8/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
+| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.8/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
+| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.8/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
