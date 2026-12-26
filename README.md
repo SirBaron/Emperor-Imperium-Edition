@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.6.13_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.6.13 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.6.14_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.6.14 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.6.13 Alpha)</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.6.14 Alpha)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
@@ -141,7 +141,7 @@ Pick your worm under *Settings &rarr; Enhanced &rarr; Sandworm model*:
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.6.13-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.6.13-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.6.14-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.6.14-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -156,11 +156,14 @@ Install both compact HD Art Pack v2 archives automatically via the in-game **Upd
 
 ---
 
-## v0.6.13 Release Packages &amp; Checksums
+## v0.6.14 Release Packages &amp; Checksums
 
 All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** stays at `v0.3` and is attached to this release for first-time installers.
 
-### What's New in v0.6.13 (Alpha)
+### What's New in v0.6.14 (Alpha)
+- **Unit &amp; building size-scaled overhead health rings &amp; bars** ([issue 61](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/61)): Classic 2001 continuous gradient circular health rings and Modern horizontal bars now project each entity's real world-space radius across 8 compass points at `topY` through the live camera — scaling smoothly from infantry to light/heavy vehicles, mini windtraps, barracks, factories, and sandworms, and scaling dynamically with camera rotation and zoom. Ring stroke thickness, arc smoothness, and the 5 integrated APC passenger pips scale proportionally, while staying strictly above units and buildings so they never clip into terrain or occlude them.
+
+### Previous: v0.6.13 (Alpha)
 - **APC boarding fix** ([issue 57](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/57)): infantry no longer stop short at the flock-crowding radius outside boarding range, automatically undeploy/unburrow before boarding, ignore collision/blocking with their target APC, and can board both stationary and moving APCs cleanly. Fixed the `else if` ordering bug where selecting an Engineer or Advanced Carryall swallowed APC boarding clicks, and added `BOARD APC (X/5)` hover feedback.
 - **Atreides Repair Vehicle &amp; action-clip animation fix** ([issue 58](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/58)): fixed the root-cause bug in `findActionMesh` (it split `houseKey` on `'#'` instead of `'_'`, returning `SIZE_MAX` for every colored/auto House skin — affecting `ATRepairUnit`, `ATMinotaurus`, `ATRocketTurret`, `TLFleshVat`, and `Carryall` clips). Action clips now also load from the animated HD override XBF (`64,284` verts matching the OG 28-node rig frame-for-frame), repair vehicles turn to face their damaged target, and welding arcs fire from the extended front arm tips.
 - **HD infantry scale fix** ([issue 59](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/59)): normalized rigged HD infantry heights to a cohesive `[35.0, 38.5]` human scale (fixing undersized `ATSniper` from `26.82` to `35.00` and oversized Generals/Militia).
@@ -400,11 +403,11 @@ Checked against the original game and all 228 mission scripts, and rebuilt where
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.6.13-Engine-win64.zip`** | Windows x64 Engine | `101.5 MiB` | `3c3fd9a28631d8d9…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.13/EmperorImperium-v0.6.13-Engine-win64.zip) |
-| **`EmperorImperium-v0.6.13-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.2 MiB` | `12fe221d739e76c5…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.13/EmperorImperium-v0.6.13-Engine-linux-x86_64.tar.gz) |
-| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.13/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
-| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.13/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
-| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.13/SHA256SUMS.txt) |
+| **`EmperorImperium-v0.6.14-Engine-win64.zip`** | Windows x64 Engine | `101.5 MiB` | `2b592c55277455e3…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.14/EmperorImperium-v0.6.14-Engine-win64.zip) |
+| **`EmperorImperium-v0.6.14-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.2 MiB` | `bec004329910e635…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.14/EmperorImperium-v0.6.14-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.14/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
+| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.14/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
+| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.14/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
