@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.6.17_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.6.17 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.6.18_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.6.18 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.6.17 Alpha)</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.6.18 Alpha)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
@@ -26,7 +26,7 @@
   &nbsp;&middot;&nbsp;
   <a href="#modding"><strong>Modding</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="#v0617-release-packages--checksums"><strong>Checksums</strong></a>
+  <a href="#v0618-release-packages--checksums"><strong>Checksums</strong></a>
 </p>
 
 <p align="center">
@@ -143,7 +143,7 @@ Pick your worm under *Settings &rarr; Enhanced &rarr; Sandworm model*:
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.6.16-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.6.16-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.6.18-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.6.18-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -186,36 +186,32 @@ Imperium Edition uses **100% standard retail *Emperor: Battle for Dune* (2001 / 
 
 ---
 
-## v0.6.17 Release Packages &amp; Checksums
+## v0.6.18 Release Packages &amp; Checksums
 
 All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** stays at `v0.3` and is attached to this release for first-time installers.
 
-### What's New in v0.6.17 (Alpha)
-- **Building upgrade voice line** ([issue 69](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/69)): completing a building upgrade now emits `BuildingUpgraded` (`build_lock` + `eva_new_options`) instead of *"Building ready to place"*.
-- **Guild lightning weapons** ([issue 70](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/70)): `GUMaker` (`MakerBullet_B`) and `GUNIABTank` (`NiabBullet_B`) now fire jagged, forked electric lightning bolts with bright cyan/violet flashes and `guild_maker_attack_1` / `niab_tank_fire_1` SFX.
-- **Guild NIAB Tank cockpit window** ([issue 71](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/71)): restored the `!@CH_NiabTank3` canopy glass texture in both Original 2001 (`64×64`) and HD (`512×512`) modes, promoting alpha to opaque so Vulkan alpha-test never discards the window.
-- **Inkvine projectile** ([issue 72](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/72)): `HKInkVine` now fires a toxic green glob (`ProjectileKind::InkGlob`) with dark-olive trail puffs instead of a generic artillery shell.
-- **IX Projector tank deploy** ([issue 73](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/73)): clicking Deploy (or `D`) now deploys/undeploys `IXProjector` directly using its retail `deploy gun` / `deploy gun hold` / `undeploy gun` clips, projecting up to 3 hologram clones in front (`56 wu` forward) with a cyan hologram beam; moving packs the projector back up.
-- **Scout stealth crawl** ([issue 74](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/74)): cloaked infantry scouts now stay stealthed when moving short distances (`<= 5` cells) at `0.55×` crawl speed, with a cyan Stealth Eye cursor badge inside crawl range (persisted in saves and LAN snapshots; still revealed by enemy spotters).
-- **War factory interior lights** ([issue 75](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/75)): powered war factories now emit pulsing house-tinted bay lights and interior welding sparks while actively building units.
-- **Stealth visibility** ([issue 76](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/76)): upgraded friendly cloaked units to a vivid ghostly-cyan cloak tint with an overhead cyan Stealth Eye icon and `STEALTHED` / `STEALTH CRAWL` status detail.
-- **Auto-linking walls** ([issue 77](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/77)): Atreides, Harkonnen, and Ordos walls now automatically select and orient `Middle`, `End`, `Corner`, `TJoin`, `Cross`, and `Single` pieces based on adjacent wall tiles.
-- **Spinning building beacons** ([issue 78](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/78)): restored rotating volumetric beacon lights on ConYards, Outposts, Palaces, Starports, and Barracks (powered state aware).
-- **Brighter, thicker target &amp; rally lines** ([issue 79](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/79)): thickened and brightened Move, Attack, Attack-Move, Harvest, Waypoint, and Rally lines and destination diamonds for clear readability over desert rock and sand.
-- **Building collision &amp; footprint alignment** ([issue 80](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/80)): centered buildings on their non-apron footprint cells (`placementCenterWorld`), eliminating the visual vs `occWalk` mismatch on buildings with `'s'` apron rows, and added a solid-building push-out pass so vehicles never clip into building walls.
-- **Infantry T-pose fix** ([issue 81](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/81)): ensured rendered rigged infantry never fall back to unskinned bind/T-pose on either the GPU or CPU skinning paths.
-- **Sandworm mouth radius** ([issue 82](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/82)): widened wild sandworm pull/devour radius (`132 wu` / `122 wu`) and switched in-mouth detection to `isOnSand` so every unit within the worm's jaws is swallowed, not just the primary target.
-- **Headless error dialogs:** `--ppm` and `SDL_VIDEODRIVER=dummy` runs now automatically suppress GUI error message boxes.
+### What's New in v0.6.18 (Alpha)
+- **Skirmish Setup UI Overhaul:** Added a searchable, filterable Map Browser modal (size &amp; player-count filters, name search, and live preview with spawn pins), 8 repaintable team colors + Auto with a 3&times;3 AI color picker, and Subhouse dropdown menus.
+- **Sandworm Balance &amp; Tutorial Fixes:** Raised Sandworm health from `1,000` to retail `RULES.TXT` **`10,000` HP** (save-compatible); fixed Ordos Tutorial (`#U2`) ambush worm devouring the Atreides bike alongside infantry and aligned tutorial walls cleanly.
+- **Wall construction voice line** ([issue 83](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/83)): suppressed repeated *"Building ready to place"* voice lines during multi-segment auto-wall construction.
+- **Atreides Air Drone** ([issue 84](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/84)): renamed `ATADP` to **AIR DRONE**, parsed `RULES.TXT` `Circles` for continuous circular orbit flight, hooked up its `fly` clip, and added live afterburner flame/contrail VFX.
+- **Unselected unit veterancy** ([issue 85](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/85)): veterancy chevrons (bronze/silver/gold) now always display above promoted units even when unselected and at full health.
+- **Sonic Tank dish animation** ([issue 86](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/86)): added pulsing 3D dish-petal and harmonic core resonator animation to the Atreides Sonic Tank.
+- **Production queues &amp; power tooltips** ([issue 87](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/87)): raised queue caps to `20` (buildings/defenses) and `50` (infantry/units), and added green/amber power impact (`PWR +N` / `PWR -N`) to building hover tooltips.
+- **Sandworm death animation** ([issue 88](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/88)): added violent thrashing/collapse death deformation with rim-collar sand plumes, crimson ichor bursts, and sparks.
+- **Selection circle terrain clipping** ([issue 89](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/89)): denser local-max terrain conformity and strengthened HUD depth bias keep selection rings clean over slopes and dunes.
+- **Hawk Strike animation &amp; fear HUD** ([issue 90](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/90)): restored the swooping 3D Atreides Eagle with proper additive-cutout transparency, a hovering hawk sigil above panicked vehicles, and a `FLEE` + duration bar HUD indicator.
+- **Guild NIAB Tank warp targeting** ([issue 91](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/91)): deploy (`D` / click) now arms explicit warp-target placement instead of instant-warping to the mouse cursor.
 
 > Full changelogs for earlier releases are available on the **[GitHub Releases](https://github.com/SirBaron/Emperor-Imperium-Edition/releases)** page.
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.6.17-Engine-win64.zip`** | Windows x64 Engine | `101.6 MiB` | `8a5232d092c63e7a…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.17/EmperorImperium-v0.6.17-Engine-win64.zip) |
-| **`EmperorImperium-v0.6.17-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.2 MiB` | `2f45ce7a9f12edc8…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.17/EmperorImperium-v0.6.17-Engine-linux-x86_64.tar.gz) |
-| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.17/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
-| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.17/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
-| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.17/SHA256SUMS.txt) |
+| **`EmperorImperium-v0.6.18-Engine-win64.zip`** | Windows x64 Engine | `101.6 MiB` | `f5882f1fe137bd58…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.18/EmperorImperium-v0.6.18-Engine-win64.zip) |
+| **`EmperorImperium-v0.6.18-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.3 MiB` | `e89ad447208ad5d3…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.18/EmperorImperium-v0.6.18-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.3-HD-Pack-1-Models.zip`** | Optional HD 3D Models (v2) | `73.0 MiB` | `119e63d49e238457…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.18/EmperorImperium-v0.3-HD-Pack-1-Models.zip) |
+| **`EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (v2, DDS) | `521.4 MiB` | `b1b7ac227f0da0a0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.18/EmperorImperium-v0.3-HD-Pack-2-Textures-Part1.zip) |
+| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.6.18/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
