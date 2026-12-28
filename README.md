@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.7.1_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.7.1 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.7.2_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.7.2 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.7.1 Alpha)</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.7.2 Alpha)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
@@ -26,7 +26,7 @@
   &nbsp;&middot;&nbsp;
   <a href="#modding"><strong>Modding</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="#v071-release-packages--checksums"><strong>Checksums</strong></a>
+  <a href="#v072-release-packages--checksums"><strong>Checksums</strong></a>
 </p>
 
 <p align="center">
@@ -143,7 +143,7 @@ Pick your worm under *Settings &rarr; Enhanced &rarr; Sandworm model*:
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.7.1-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.7.1-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.7.2-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.7.2-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -193,29 +193,24 @@ Starting in **v0.7.1**, drop classic *Emperor: Battle for Dune* (2001) mods dire
 
 ---
 
-## v0.7.1 Release Packages &amp; Checksums
+## v0.7.2 Release Packages &amp; Checksums
 
-All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** remains at **`v0.7`** (no art pack changes in `v0.7.1`).
+All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** remains at **`v0.7`** (no art pack changes in `v0.7.2`).
 
-### What's New in v0.7.1 (Alpha)
-- **Ejecting Brass Shell Casings:** Ballistic weapons (infantry rifles/snipers, ballistic vehicles, and ballistic turrets) now eject tumbling golden-brass shell casings from the breech that arc under gravity, glint in sunlight, bounce on the ground, and settle cleanly (non-ballistic energy/flame/chem/rocket weapons are unchanged).
-- **Classic 2001 Mod Compatibility (`Mods/<ModName>/`):**
-  - Drop-in support for classic `.RFH`/`.RFD` archives and loose retail-layout folders (`model/`, `3ddata/`, `strings/`, `ai/`, `maps/`, `SFX/`, `DIALOG/`, `MUSIC/`) without modifying retail `DATA/`.
-  - Automatic full-replacement vs. partial `rules.txt` / `artini.txt` loading (using proper `mergeFrom` so untouched units and veterancy blocks stay intact).
-  - Dynamic registration of custom modded units/buildings for rendering, faction/subhouse sidebar build tabs, and AI rosters.
-  - Active mod `.xbf` models and `.tga`/`.png` textures take priority over `Overrides-HD/`; mod `SFX`/`DIALOG`/`MUSIC` `.BAG` files and `MAPS*.RFH`/`.RFD` or loose `maps/` are mounted automatically.
-  - In-game picker (**Settings &rarr; Enhanced &rarr; Gameplay &amp; selection &rarr; Active mod (`Mods/`)**), CLI `--mod <name_or_path>`, `Mods/README.txt` included in both packages, and LAN content hash integration.
-  - Full documentation added to [`MODDING_RULES.md`](MODDING_RULES.md).
+### What's New in v0.7.2 (Alpha)
+- **House-Specific MCV &amp; Harvester Voices ([#111](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/111)):** Routed house-shared/special unit IDs (`MCV`, `Harvester`/`FakeHarvester`, `StoryFRADVFremen`/`WormRider`, `StuntATADVCarryall`) to their retail house-specific voice hooks (`atmcv`/`hkmcv`/`ormcv`, `atharvester`/`hkharvester`/`orharvester`) so the Atreides MCV plays `54-US*` instead of falling back to Kindjal/infantry lines. Also prevented partial mod `SFX/` folders from clearing retail voice hooks.
+- **Vanilla Subhouse Build Roster Fix ([#112](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/112)):** Unbuildable/cut campaign subhouse structures (`IXWall`, `IXMegaCannon`, `IXRefinery`, `GUMegaCannon`, etc.) no longer appear in vanilla build menus or AI rosters; dynamic extra roster entries now only appear when added or modified by an active mod or `Overrides/rules.txt` with a valid `PrimaryBuilding`.
+- **Formation Move Order — Hold `J` ([#113](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/113)):** Holding `J` during Move or Attack-Move orders (battlefield or minimap, Classic or Modern controls) now preserves the group's relative formation layout, matches all units to the slowest unit's speed, and shows a `FORMATION MOVE (HOLD J)` HUD cue. Fixed `arg0` bit-flag wiring across minimap and Attack-Move order paths.
 
 > Full changelogs for earlier releases are available on the **[GitHub Releases](https://github.com/SirBaron/Emperor-Imperium-Edition/releases)** page.
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.7.1-Engine-win64.zip`** | Windows x64 Engine | `101.6 MiB` | `53657835cbc07d7b…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.1/EmperorImperium-v0.7.1-Engine-win64.zip) |
-| **`EmperorImperium-v0.7.1-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.3 MiB` | `e20c8277751cfca6…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.1/EmperorImperium-v0.7.1-Engine-linux-x86_64.tar.gz) |
-| **`EmperorImperium-v0.7-HD-Pack-1-Models.zip`** | Optional HD 3D Models (`v0.7`) | `73.0 MiB` | `401d82e0f769b5f2…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.1/EmperorImperium-v0.7-HD-Pack-1-Models.zip) |
-| **`EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (`v0.7`, DDS) | `521.3 MiB` | `499a069907f1acf7…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.1/EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip) |
-| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.1/SHA256SUMS.txt) |
+| **`EmperorImperium-v0.7.2-Engine-win64.zip`** | Windows x64 Engine | `101.7 MiB` | `51e38cc45cbe8faf…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.2/EmperorImperium-v0.7.2-Engine-win64.zip) |
+| **`EmperorImperium-v0.7.2-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.3 MiB` | `edd78e93bba7c4fa…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.2/EmperorImperium-v0.7.2-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.7-HD-Pack-1-Models.zip`** | Optional HD 3D Models (`v0.7`) | `73.0 MiB` | `401d82e0f769b5f2…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.2/EmperorImperium-v0.7-HD-Pack-1-Models.zip) |
+| **`EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (`v0.7`, DDS) | `521.3 MiB` | `499a069907f1acf7…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.2/EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip) |
+| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.2/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
