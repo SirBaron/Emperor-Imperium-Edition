@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.7.4_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.7.4 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.7.5_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.7.5 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.7.4 Alpha)</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.7.5 Alpha)</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
@@ -26,7 +26,7 @@
   &nbsp;&middot;&nbsp;
   <a href="#modding"><strong>Modding</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="#v074-release-packages--checksums"><strong>Checksums</strong></a>
+  <a href="#v075-release-packages--checksums"><strong>Checksums</strong></a>
 </p>
 
 <p align="center">
@@ -143,7 +143,7 @@ Pick your worm under *Settings &rarr; Enhanced &rarr; Sandworm model*:
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.7.4-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.7.4-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.7.5-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.7.5-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -193,24 +193,24 @@ Starting in **v0.7.1**, drop classic *Emperor: Battle for Dune* (2001) mods dire
 
 ---
 
-## v0.7.4 Release Packages &amp; Checksums
+## v0.7.5 Release Packages &amp; Checksums
 
-All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** remains at **`v0.7`** (no art pack changes in `v0.7.4`).
+All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** remains at **`v0.7`** (no art pack changes in `v0.7.5`).
 
-### What's New in v0.7.4 (Alpha)
-- **Authentic Hover Tank Elevation &amp; Shield Alignment ([#117](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/117)):** Restored original 2001 hover clearance for hover vehicles (`ORLaserTank`, `ORAPC`, `ORDeviator`, `GUNiabTank`, `IXProjector`, `IXInfiltrator`) instead of pulling them down onto the ground, while keeping tracked/wheeled/mech ground units firmly planted.
-- **Hull-Contour Shield Slope &amp; Fit Polish:** Aligned 3D hull-contour shields with exact unit `baseY` and terrain slope tilt, and tightened normal inflation so the energy shell wraps tightly around hovering hulls and turrets.
-- **HUD Ring &amp; Leech Height Alignment:** Updated HUD overlay/picking height (to include preserved hover clearance + turret top) and attached Leech larva height so health/shield rings and wriggling larvae sit cleanly above hovering vehicles.
+### What's New in v0.7.5 (Alpha)
+- **Classic 2001 Diamond Minimap:** Rotated the minimap 45&deg; into the original diamond layout inside the circular radar bezel (preserving exact map aspect ratio with no corner clipping on square or rectangular maps) to match the default `-45&deg;` camera orientation.
+- **1:1 Camera &amp; Radar Alignment:** Moving up, down, left, or right on the battlefield now moves purely up, down, left, or right on the minimap. The white camera viewport box stays upright at the default camera angle and rotates relative to the fixed diamond when orbiting.
+- **Unified Minimap Coordinates:** Routed terrain rendering, unit/crate/wormsign blips, rival Harkonnen blips, scripted &amp; `Shift+F1&ndash;F4` co-op pings, click/right-click orders, and minimap drag-panning through one shared `SkirmishHud::RadarTransform` (including the radial menu radar).
 
 > Full changelogs for earlier releases are available on the **[GitHub Releases](https://github.com/SirBaron/Emperor-Imperium-Edition/releases)** page.
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.7.4-Engine-win64.zip`** | Windows x64 Engine | `101.7 MiB` | `3316afddd9db2fb9…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.4/EmperorImperium-v0.7.4-Engine-win64.zip) |
-| **`EmperorImperium-v0.7.4-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.3 MiB` | `1bbce749e5dfc007…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.4/EmperorImperium-v0.7.4-Engine-linux-x86_64.tar.gz) |
-| **`EmperorImperium-v0.7-HD-Pack-1-Models.zip`** | Optional HD 3D Models (`v0.7`) | `73.0 MiB` | `401d82e0f769b5f2…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.4/EmperorImperium-v0.7-HD-Pack-1-Models.zip) |
-| **`EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (`v0.7`, DDS) | `521.3 MiB` | `499a069907f1acf7…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.4/EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip) |
-| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.4/SHA256SUMS.txt) |
+| **`EmperorImperium-v0.7.5-Engine-win64.zip`** | Windows x64 Engine | `101.7 MiB` | `b65089d049eea585…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.5/EmperorImperium-v0.7.5-Engine-win64.zip) |
+| **`EmperorImperium-v0.7.5-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.3 MiB` | `2c9eb062d88fb985…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.5/EmperorImperium-v0.7.5-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.7-HD-Pack-1-Models.zip`** | Optional HD 3D Models (`v0.7`) | `73.0 MiB` | `401d82e0f769b5f2…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.5/EmperorImperium-v0.7-HD-Pack-1-Models.zip) |
+| **`EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (`v0.7`, DDS) | `521.3 MiB` | `499a069907f1acf7…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.5/EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip) |
+| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.5/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
