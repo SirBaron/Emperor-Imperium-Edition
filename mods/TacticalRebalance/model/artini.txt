@@ -1,0 +1,17 @@
+// Tactical Rebalance — Partial artini.txt override
+// Maps the 3 restored Advanced Windtraps to the unused retail *_UpgrdWindtrap models.
+
+[ATAdvWindtrap]
+Xaf = AT_UpgrdWindtrap
+Icon = icons\AT_Windtrap.tga
+IconGrey = icons\grey_AT_Windtrap.tga
+
+[HKAdvWindtrap]
+Xaf = HK_UpgrdWindtrap
+Icon = icons\HK_Windtrap.tga
+IconGrey = icons\grey_HK_Windtrap.tga
+
+[ORAdvWindtrap]
+Xaf = OR_UpgrdWindtrap
+Icon = icons\OR_Windtrap.tga
+IconGrey = icons\grey_OR_Windtrap.tga

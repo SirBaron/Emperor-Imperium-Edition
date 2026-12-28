@@ -1,0 +1,282 @@
+// ============================================================================
+// Tactical Rebalance — Ready-Made Starter Mod (inspired by GitHub issue #118)
+// For Emperor: Imperium Edition (v0.7.1+)
+//
+// This is a PARTIAL rules.txt override. Anything not listed here keeps its
+// standard retail v1.00 / v1.09 value. Feel free to tweak any number below!
+//
+// Install:
+//   Copy the "TacticalRebalance" folder into your game's "Mods/" folder:
+//     <Emperor Imperium Edition>/Mods/TacticalRebalance/model/rules.txt
+//   Enable in-game:
+//     Settings -> Enhanced -> Gameplay & selection -> Active mod (Mods/)
+//   Or via CLI:
+//     --mod TacticalRebalance
+//
+// Note: Timing uses 25 ticks per second (100 ticks = 4 seconds).
+// ============================================================================
+
+[General]
+RepairTileRange = 12
+HawkStrikeDuration = 600        // 24s fear duration (direct damage requires engine support)
+LightningDuration = 375         // 15s berserk duration (direct damage requires engine support)
+
+// ----------------------------------------------------------------------------
+// 1. Restore Unused Advanced Windtraps (using retail *_UpgrdWindtrap models)
+//    IDs intentionally omit "Upgrd" so Imperium Edition lists them in the
+//    ConYard build tab; House = AT/HK/OR matches the faction sidebar filter.
+// ----------------------------------------------------------------------------
+
+[BuildingTypes]
+ATAdvWindtrap
+HKAdvWindtrap
+ORAdvWindtrap
+
+[ATAdvWindtrap]
+House = AT
+PrimaryBuilding = ATConYard
+UpgradedPrimaryRequired = TRUE
+TechLevel = 3
+Cost = 450
+BuildTime = 360
+PowerGenerated = 250
+Health = 2400
+Armour = Building
+ViewRange = 10
+StormDamage = 5
+CanBeEngineered = TRUE
+Occupy = bb
+Occupy = bb
+
+[HKAdvWindtrap]
+House = HK
+PrimaryBuilding = HKConYard
+UpgradedPrimaryRequired = TRUE
+TechLevel = 3
+Cost = 450
+BuildTime = 360
+PowerGenerated = 250
+Health = 2400
+Armour = Building
+ViewRange = 10
+StormDamage = 5
+CanBeEngineered = TRUE
+Occupy = bb
+Occupy = bb
+
+[ORAdvWindtrap]
+House = OR
+PrimaryBuilding = ORConYard
+UpgradedPrimaryRequired = TRUE
+TechLevel = 3
+Cost = 450
+BuildTime = 360
+PowerGenerated = 250
+Health = 2400
+Armour = Building
+ViewRange = 10
+StormDamage = 5
+CanBeEngineered = TRUE
+Occupy = bb
+Occupy = bb
+
+// ----------------------------------------------------------------------------
+// 2. Support Roles: Harkonnen Engineer Vehicle Repair & Carryall Mobile Repair
+//    (Note: Atreides Engineer infantry-medic healing is not yet exposed to
+//    pure rules.txt and needs an engine hook.)
+// ----------------------------------------------------------------------------
+
+[HKEngineer]
+Repair = TRUE
+Health = 700
+
+[ATADVCarryall]
+Repair = TRUE
+Health = 1200
+CanSelfRepair = 1
+Cost = 1600
+
+[HKADVCarryall]
+Repair = TRUE
+Health = 1200
+CanSelfRepair = 1
+Cost = 1600
+
+[ORADVCarryall]
+Repair = TRUE
+Health = 1200
+CanSelfRepair = 1
+Cost = 1600
+
+// ----------------------------------------------------------------------------
+// 3. Harkonnen ADP (Spice-Field Guard Survivability)
+// ----------------------------------------------------------------------------
+
+[HKADP]
+Health = 2200
+CanSelfRepair = 1
+Cost = 1350
+BuildTime = 600
+
+[HKADPGun]
+ReloadCount = 8
+
+// ----------------------------------------------------------------------------
+// 4. Ordos EITS — Reusable Anti-Air & Anti-Ground Missile Gunship
+// ----------------------------------------------------------------------------
+
+[OREITS]
+TurretAttach = OREITSMissileTurret
+Cost = 1600
+Health = 1900
+Speed = 8.5
+
+[OREITSMissileTurret]
+Bullet = OREITSMissile_B
+ReloadCount = 30
+TurretYRotationAngle = 25
+
+[OREITSMissile_B]
+Damage = 260
+MinRange = 1
+MaxRange = 10
+Speed = 16
+Homing = TRUE
+AntiAircraft = TRUE
+AntiGround = TRUE
+BlastRadius = 24
+Warhead = OREITSMissile_W
+
+[OREITSMissile_W]
+Aircraft = 115
+Light = 100
+Medium = 85
+Heavy = 75
+None = 65
+Building = 65
+CY = 50
+
+// ----------------------------------------------------------------------------
+// 5. Ordos Specialist Roster Rebalance
+// ----------------------------------------------------------------------------
+
+[ORDustScout]
+Cost = 300
+Speed = 15.5
+Health = 1200
+
+[ORLaserTank]
+Health = 850
+ShieldHealth = 400
+Speed = 12.5
+
+[ORAPC]
+Cost = 800
+Health = 650
+ShieldHealth = 600
+
+[ORKobra]
+Cost = 1100
+Speed = 5.8
+Health = 3200
+
+[ORDeviator]
+Cost = 850
+ShieldHealth = 950
+
+[ORChemical]
+Health = 680
+Speed = 6.5
+
+[ORMortar]
+Cost = 90
+Health = 780
+
+[ORSaboteur]
+Cost = 125
+Speed = 7.2
+Health = 650
+
+// ----------------------------------------------------------------------------
+// 6. General Balance (Underused Units) & Superweapon Cooldowns
+//    (Direct damage for Hawk Strike / Chaos Lightning needs an engine hook.)
+// ----------------------------------------------------------------------------
+
+[ATKindjal]
+Cost = 125
+Speed = 4.6
+Health = 680
+
+[ATSniper]
+Cost = 125
+Health = 650
+Speed = 6.5
+
+[ATTrike]
+Health = 1250
+Speed = 13.5
+
+[HKFlame]
+Cost = 800
+Health = 2200
+Speed = 7.0
+
+[HKInkVine]
+Cost = 950
+Speed = 6.0
+Health = 1500
+
+[ATHawkWeapon]
+BuildTime = 3800
+
+[ORBeamWeapon]
+BuildTime = 5200
+
+// ----------------------------------------------------------------------------
+// 7. Expanded Bonus Crates (richer unit gift variety)
+// ----------------------------------------------------------------------------
+
+[ATKindjal]
+CrateGift = TRUE
+
+[ATSniper]
+CrateGift = TRUE
+
+[ATMongoose]
+CrateGift = TRUE
+
+[ATSonicTank]
+CrateGift = TRUE
+
+[HKFlame]
+CrateGift = TRUE
+
+[HKInkVine]
+CrateGift = TRUE
+
+[HKMissile]
+CrateGift = TRUE
+
+[ORLaserTank]
+CrateGift = TRUE
+
+[ORAPC]
+CrateGift = TRUE
+
+[ORKobra]
+CrateGift = TRUE
+
+[ORDustScout]
+CrateGift = TRUE
+
+[FRFremen]
+CrateGift = TRUE
+
+[IMSardaukar]
+CrateGift = TRUE
+
+[TLLeech]
+CrateGift = TRUE
+
+[IXInfiltrator]
+CrateGift = TRUE
