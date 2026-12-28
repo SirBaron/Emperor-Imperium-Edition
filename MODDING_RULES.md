@@ -168,6 +168,42 @@ Place a partial or full **`artini.txt`** in `Overrides/` to remap model and icon
 
 ---
 
+## Classic 2001 Mod Compatibility (`Mods/<ModName>/`)
+
+Starting in **v0.7.1**, *Emperor: Imperium Edition* can load classic *Emperor: Battle for Dune* (2001) mods directly from a **`Mods/<ModName>/`** folder without overwriting your retail `DATA/` files.
+
+### Supported Layout
+Drop each mod into its own subfolder inside `Mods/` (next to the launcher / `DATA/`). Both classic packed archives and loose retail-layout directories are supported:
+
+```text
+Mods/
+  MyClassicMod/
+    MODEL0001.RFH / MODEL0001.RFD     # Classic packed archives
+    3DDATA0001.RFH / 3DDATA0001.RFD
+    MAPS0001.RFH / MAPS0001.RFD
+    model/rules.txt                   # Full OR partial rules.txt
+    model/artini.txt                  # Full OR partial artini.txt
+    3ddata/                           # Custom .xbf meshes & .tga/.png textures
+    strings/                          # String overrides
+    ai/                               # AI script overrides
+    maps/<MapFolder>/test.xbf         # Loose skirmish/campaign maps
+    SFX/AUDIO.BAG                     # Sound effects bag
+    DIALOG/DIALOG.BAG                 # Voice/dialog bag
+    MUSIC/music.bag                   # Music bag
+```
+
+### How It Works
+- **Priority order:** Active mod files override retail `DATA/` **and** `Overrides-HD/` models/textures so custom mod `.xbf` meshes and `.tga`/`.png` textures appear faithfully even with HD Art enabled. Loose `Overrides/rules.txt` and `Overrides/artini.txt` still layer on top afterward.
+- **Full or partial `rules.txt` / `artini.txt`:** Full retail replacements are detected automatically (`[BuildingTypes]` + `[UnitTypes]` present, or `artini.txt` with `>= 100` sections); smaller partial files merge onto the retail base.
+- **Dynamic modded units & buildings:** New units and buildings added in a mod's `rules.txt` are automatically registered for rendering, appended to the matching faction/subhouse sidebar build tabs, and included in AI infantry/vehicle rosters.
+- **Audio & maps:** Mod `SFX/AUDIO.BAG`, `DIALOG/DIALOG.BAG`, `MUSIC/music.bag`, `MAPS*.RFH`/`.RFD`, and loose `maps/<MapFolder>/test.xbf` maps are discovered automatically when the mod is active.
+- **Activating a mod:**
+  - In-game: **Settings -> Enhanced -> Gameplay & selection -> Active mod (Mods/)** (takes effect on the next battle).
+  - Command line: `--mod <ModName>` or `--mod "/path/to/mod"`.
+- **LAN Multiplayer:** The active mod name, relative file list/sizes, and key `rules.txt` / `artini.txt` / `.rfh` contents are hashed into the LAN content hash to prevent desyncs.
+
+---
+
 ## Other Mod Folders
 
 - **Custom Soundtrack:** Drop `.mp3` files into `Overrides/Music/` (see main [`README.md`](README.md)).
