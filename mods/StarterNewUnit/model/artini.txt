@@ -1,0 +1,8 @@
+// Uses existing retail Atreides Infantry XBF & icon as safe placeholders.
+// Replace with your own 3ddata/Units/at_fieldmedic.glb and 3ddata/Textures/at_fieldmedic.png!
+[ATFieldMedic]
+Xaf = AT_Inf
+Icon = icons\AT_Inf.tga
+IconGrey = icons\grey_AT_Inf.tga
+SideBarType = Infantry
+CrapShadowSize = -1.0

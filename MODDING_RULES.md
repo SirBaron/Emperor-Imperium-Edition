@@ -1,5 +1,7 @@
 # Modding `RULES.TXT` & `ARTINI.TXT` — Emperor: Imperium Edition
 
+> **Searchable Web Reference & Modding Hub:** [https://sirbaron.github.io/Emperor-Imperium-Edition/reference.html](https://sirbaron.github.io/Emperor-Imperium-Edition/reference.html)
+
 > **New to modding Imperium Edition?** Start with the **[Modding Guide (`MODDING_GUIDE.md`)](MODDING_GUIDE.md)** for step-by-step setup, copy-paste recipes, and current capabilities, or try the ready-made **[`TacticalRebalance` starter mod](mods/TacticalRebalance/)** ([download zip](mods/TacticalRebalance-Mod.zip)).
 
 *Emperor: Imperium Edition* reads **100% standard retail *Emperor: Battle for Dune* (2001 / v1.09) `RULES.TXT` and `ARTINI.TXT` keys**. There are no hidden or proprietary custom keys.

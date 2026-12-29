@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Starter Mods — Emperor: Imperium Edition</title>
+  <meta name="description" content="Download ready-made starter mod templates for Emperor: Imperium Edition: StarterBalance, StarterNewUnit, and TacticalRebalance.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <strong>IMPERIUM EDITION</strong>
+          <small>Modding &amp; Docs Hub</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="guides.html" class="nav-link">Player Guide</a>
+      <a href="modding.html" class="nav-link">Modding Hub</a>
+      <a href="reference.html" class="nav-link">Key Reference</a>
+      <a href="mods.html" class="nav-link active">Starter Mods</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" class="nav-cta" rel="noopener">v0.7.7 Alpha</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <span class="eyebrow">Zero Retail Assets</span>
+        <h1>Starter Mods &amp; Templates</h1>
+        <p>Every starter mod is validated against retail <code>DATA/</code> with <code>--validate-mod</code> (0 errors) and includes <code>mod.json</code> for instant discovery in the in-game <strong>Mod Manager</strong>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-3">
+          <div class="card">
+            <span class="pill pill-new">Template</span>
+            <h3 style="margin-top:0.5rem;">StarterBalance</h3>
+            <p class="muted">Clean partial <code>rules.txt</code> + <code>strings/overrides.txt</code> template for fast unit/building balance tweaking, renaming, and optional superweapon splash damage.</p>
+            <p><strong>Includes:</strong> <code>mod.json</code>, <code>model/rules.txt</code>, <code>strings/overrides.txt</code>, <code>README.md</code></p>
+            <a class="btn btn-primary" href="https://github.com/SirBaron/Emperor-Imperium-Edition/raw/main/mods/StarterBalance-Mod.zip" rel="noopener">Download Zip</a>
+          </div>
+          <div class="card">
+            <span class="pill pill-new">Template</span>
+            <h3 style="margin-top:0.5rem;">StarterNewUnit</h3>
+            <p class="muted">Complete custom unit example (<strong>Field Medic</strong>) with turret, bullet, warhead, <code>RepairInfantry = TRUE</code>, <code>VoiceSet</code>, <code>WeaponFireSfx</code>, <code>artini.txt</code>, strings, and <code>ai/overrides.ini</code>.</p>
+            <p><strong>Includes:</strong> <code>mod.json</code>, <code>model/rules.txt</code>, <code>model/artini.txt</code>, <code>strings/overrides.txt</code>, <code>ai/overrides.ini</code></p>
+            <a class="btn btn-primary" href="https://github.com/SirBaron/Emperor-Imperium-Edition/raw/main/mods/StarterNewUnit-Mod.zip" rel="noopener">Download Zip</a>
+          </div>
+          <div class="card">
+            <span class="pill pill-cyan">Showcase</span>
+            <h3 style="margin-top:0.5rem;">TacticalRebalance</h3>
+            <p class="muted">Community-inspired partial mod restoring unused Advanced Windtraps, adding custom turrets/missiles, dual-role Engineers, mobile-repair Carryalls, and expanded crates.</p>
+            <p><strong>Includes:</strong> <code>mod.json</code>, <code>model/rules.txt</code>, <code>model/artini.txt</code>, <code>README.md</code></p>
+            <a class="btn btn-primary" href="https://github.com/SirBaron/Emperor-Imperium-Edition/raw/main/mods/TacticalRebalance-Mod.zip" rel="noopener">Download Zip</a>
+          </div>
+        </div>
+
+        <h2>Test Multi-Mod Stacking in 30 Seconds</h2>
+        <div class="code-wrap"><pre>1. Extract StarterBalance-Mod.zip and StarterNewUnit-Mod.zip into Mods/
+2. Launch Emperor: Imperium Edition -> Main Menu -> Mods
+3. Enable "Starter Balance Template" first, then "Starter New Unit Template"
+4. Use Move Up / Move Down to control which mod wins conflicting keys (higher # wins)
+5. Click "Validate Mod" -> PASS (0 error(s), 0 warning(s))
+6. Start Skirmish with SANDBOX enabled and press F7/F8 to test instantly!</pre></div>
+
+        <div class="callout">
+          <strong>Want to publish your mod?</strong> Package your folder inside a zip with <code>mod.json</code> at the top of <code>Mods/&lt;YourMod&gt;/</code> and zero copyrighted retail files. Feel free to share it in GitHub Issues or on ModDB!
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Emperor: Imperium Edition</strong> &middot; Native 64-bit C++ &amp; Vulkan 1.2 Engine Remaster<br>
+        <span class="muted">Zero copyrighted retail assets redistributed. Requires your own copy of <em>Emperor: Battle for Dune</em> (2001).</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" rel="noopener">Releases</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues" rel="noopener">Issues</a>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

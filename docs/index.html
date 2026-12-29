@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home — Emperor: Imperium Edition</title>
+  <meta name="description" content="Official player guide, modding hub, searchable RULES.TXT reference, and starter mods for Emperor: Imperium Edition.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <strong>IMPERIUM EDITION</strong>
+          <small>Modding &amp; Docs Hub</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="guides.html" class="nav-link">Player Guide</a>
+      <a href="modding.html" class="nav-link">Modding Hub</a>
+      <a href="reference.html" class="nav-link">Key Reference</a>
+      <a href="mods.html" class="nav-link">Starter Mods</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" class="nav-cta" rel="noopener">v0.7.7 Alpha</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-banner">
+          <img src="media/header_banner.png" alt="Emperor: Imperium Edition — Native 64-bit C++ and Vulkan 1.2 Engine">
+        </div>
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow">v0.7.7 Alpha &middot; Modding Overhaul</span>
+            <h1>Build, Balance &amp; Play <em>Emperor</em> Your Way</h1>
+            <p class="lead">
+              A native 64-bit C++ &amp; Vulkan 1.2 engine remaster for <em>Emperor: Battle for Dune</em> (2001).
+              Stack multiple mods, drop in modern <code>.glb</code> models and <code>.wav</code>/<code>.mp3</code> clips,
+              validate changes in-game, and test instantaneously with Sandbox mode.
+            </p>
+            <div class="btn-row">
+              <a class="btn btn-primary" href="modding.html">Start Modding</a>
+              <a class="btn btn-secondary" href="reference.html">Search Key Reference</a>
+              <a class="btn btn-secondary" href="mods.html">Download Starter Mods</a>
+            </div>
+          </div>
+          <div class="card">
+            <h3>What&rsquo;s New in v0.7.7 (Alpha)</h3>
+            <ul style="margin:0.4rem 0 0;padding-left:1.15rem;">
+              <li><strong>Multi-mod stacking</strong> (<code>OE_ACTIVE_MOD=ModA,ModB</code>) with automatic layer merging</li>
+              <li><strong>Mod Manager UI</strong> in the main menu (Enable, Reorder, Validate, Open Folder)</li>
+              <li><strong>Loose modern assets:</strong> <code>.glb</code> 3D models, <code>.png</code>/<code>.dds</code> icons, <code>.wav</code>/<code>.mp3</code> SFX, <code>strings/overrides.txt</code></li>
+              <li><strong>New gameplay hooks:</strong> <code>WeaponFireSfx</code>, <code>VoiceSet</code>, <code>RepairInfantry</code>, direct superweapon damage, <code>ai/overrides.ini</code></li>
+              <li><strong>Sandbox Mode</strong> (<code>F6</code> Reveal, <code>F7</code> +500k &amp; Instant Build, <code>F8</code> Spawn Unit)</li>
+              <li><strong>Retail fixes:</strong> incidental barrels ignored in auto-fire (#124), firing on the move, Mini Base deploy &amp; Barracks, 7-AI revealed-map FPS, OG harvester pacing + 5-segment spice bar + eat/unload anims</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 style="margin-top:0;">Explore the Hub</h2>
+        <div class="grid-4">
+          <a class="card card-link" href="guides.html">
+            <h3>Player Guide</h3>
+            <p class="muted">Install retail <code>DATA/</code>, optional 8X HD art packs, Skirmish &amp; Sandbox controls, LAN, and CLI flags.</p>
+          </a>
+          <a class="card card-link" href="modding.html">
+            <h3>Modding Hub</h3>
+            <p class="muted">Load order, multi-mod stacking, <code>mod.json</code>, custom <code>.glb</code>/<code>.wav</code>/<code>.mp3</code> assets, hooks, and validator.</p>
+          </a>
+          <a class="card card-link" href="reference.html">
+            <h3>Key Reference</h3>
+            <p class="muted">Searchable, filterable reference of every supported <code>rules.txt</code>, <code>artini.txt</code>, AI, and string key.</p>
+          </a>
+          <a class="card card-link" href="mods.html">
+            <h3>Starter Mods</h3>
+            <p class="muted">Ready-made templates: <code>StarterBalance</code>, <code>StarterNewUnit</code>, and <code>TacticalRebalance</code>.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0.5rem;">
+      <div class="container">
+        <h2>In Action</h2>
+        <div class="grid-3">
+          <div class="card media-card">
+            <img src="media/eie_card_split_2001_vs_hd.jpg" alt="Original 2001 vs optional 8X HD art comparison">
+            <div class="card-body"><strong>Classic 2001 or 8X HD</strong><br><span class="muted">Switch anytime in Settings or Skirmish.</span></div>
+          </div>
+          <div class="card media-card">
+            <img src="media/shot_battle_hd.jpg" alt="Large battle rendered in Vulkan 1.2">
+            <div class="card-body"><strong>Native Vulkan 1.2</strong><br><span class="muted">High-FPS skirmishes with 7 AIs and widescreen HUD.</span></div>
+          </div>
+          <div class="card media-card">
+            <img src="media/shot_radial_menu.jpg" alt="Modern radial command menu and main menu">
+            <div class="card-body"><strong>Modern QoL</strong><br><span class="muted">Mod Manager, Sandbox testing, map search, and radial commands.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Emperor: Imperium Edition</strong> &middot; Native 64-bit C++ &amp; Vulkan 1.2 Engine Remaster<br>
+        <span class="muted">Zero copyrighted retail assets redistributed. Requires your own copy of <em>Emperor: Battle for Dune</em> (2001).</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" rel="noopener">Releases</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues" rel="noopener">Issues</a>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

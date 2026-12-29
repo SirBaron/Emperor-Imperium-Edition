@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Player Guide — Emperor: Imperium Edition</title>
+  <meta name="description" content="Setup, retail DATA installation, HD packs, Sandbox mode, and CLI options for Emperor: Imperium Edition.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <strong>IMPERIUM EDITION</strong>
+          <small>Modding &amp; Docs Hub</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="guides.html" class="nav-link active">Player Guide</a>
+      <a href="modding.html" class="nav-link">Modding Hub</a>
+      <a href="reference.html" class="nav-link">Key Reference</a>
+      <a href="mods.html" class="nav-link">Starter Mods</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" class="nav-cta" rel="noopener">v0.7.7 Alpha</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <span class="eyebrow">Setup &amp; Playing</span>
+        <h1>Player &amp; Testing Guide</h1>
+        <p>Everything you need to run <em>Emperor: Imperium Edition</em> on Windows or Linux, switch between classic 2001 and HD art, and use Sandbox mode for fast testing.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>1. Quick Setup</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Engine Download</h3>
+            <p>Download the archive for your OS from <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" rel="noopener">GitHub Releases</a>:</p>
+            <ul>
+              <li>Windows x64: <code>EmperorImperium-v0.7.7-Engine-win64.zip</code></li>
+              <li>Linux x86_64: <code>EmperorImperium-v0.7.7-Engine-linux-x86_64.tar.gz</code></li>
+            </ul>
+            <p class="muted">Verify integrity with <code>SHA256SUMS.txt</code> attached to each release.</p>
+          </div>
+          <div class="card">
+            <h3>Retail Game Data (Required)</h3>
+            <p>Imperium Edition contains <strong>zero retail copyrighted assets</strong>. Point the built-in 4-CD / ISO extractor at your original <em>Emperor: Battle for Dune</em> discs or copy your installed <code>DATA/</code> folder next to the launcher.</p>
+            <p class="muted">Your retail <code>DATA/</code> directory is strictly read-only and never modified by mods or updates.</p>
+          </div>
+        </div>
+
+        <h2>2. Optional 8X HD Art Packs</h2>
+        <p>The <code>v0.7</code> HD art packs are unchanged and shared across <code>v0.7.x</code> updates:</p>
+        <ul>
+          <li><code>EmperorImperium-v0.7-HD-Pack-1-Models.zip</code> (73.0 MiB) — rigged HD models</li>
+          <li><code>EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip</code> (521.3 MiB) — high-resolution DDS textures</li>
+        </ul>
+        <p class="muted">Extract both into <code>Overrides-HD/</code> next to your launcher. Active mods in <code>Mods/</code> automatically take priority over <code>Overrides-HD/</code> so custom mod art displays faithfully.</p>
+
+        <h2>3. Mod Sandbox Mode <span class="pill pill-new">New in v0.7.7</span></h2>
+        <p>Sandbox Mode lets you rapidly test modded units, buildings, weapons, and balance tweaks without waiting through an economy buildup:</p>
+        <ul>
+          <li>Enable via the <strong>SANDBOX</strong> toggle in Skirmish Rules, <strong>Settings &rarr; Enhanced</strong>, CLI <code>--sandbox</code>, or env var <code>OE_SANDBOX=1</code>.</li>
+          <li>Keeps human credits at <strong>&ge; 500,000</strong> and runs production <strong>10&times; faster</strong>.</li>
+        </ul>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Hotkey</th><th>Sandbox Action</th></tr></thead>
+            <tbody>
+              <tr><td><code>F6</code></td><td>Toggle Map Reveal / Fog of War (hold <code>Ctrl+F6</code> for camera bookmark)</td></tr>
+              <tr><td><code>F7</code></td><td>Add +500k credits &amp; instant-complete all queued units, buildings, defenses &amp; upgrades</td></tr>
+              <tr><td><code>F8</code></td><td>Cycle-spawn units from <code>rules.txt</code> right at your camera center</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>4. Command-Line Flags &amp; Environment Variables</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Flag / Variable</th><th>Purpose</th></tr></thead>
+            <tbody>
+              <tr><td><code>--mod ModA,ModB</code></td><td>Launch with one or more stacked mods (later entries override earlier ones)</td></tr>
+              <tr><td><code>OE_ACTIVE_MOD=ModA,ModB</code></td><td>Comma/semicolon-separated active mod stack (managed automatically by the Mod Manager UI)</td></tr>
+              <tr><td><code>--sandbox</code> / <code>OE_SANDBOX=1</code></td><td>Enable Sandbox Mode (500k credits, 10&times; speed, <code>F6</code>/<code>F7</code>/<code>F8</code>)</td></tr>
+              <tr><td><code>--validate-mod DATA_DIR MOD</code></td><td>Run headless Mod Validator against a mod folder or name (exits <code>0</code> on PASS, <code>1</code> on ERROR)</td></tr>
+              <tr><td><code>OE_RULES_OVERRIDE=/path/rules.txt</code></td><td>Direct override path for quick one-off testing</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Emperor: Imperium Edition</strong> &middot; Native 64-bit C++ &amp; Vulkan 1.2 Engine Remaster<br>
+        <span class="muted">Zero copyrighted retail assets redistributed. Requires your own copy of <em>Emperor: Battle for Dune</em> (2001).</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" rel="noopener">Releases</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues" rel="noopener">Issues</a>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

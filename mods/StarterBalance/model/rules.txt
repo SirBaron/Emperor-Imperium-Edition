@@ -1,0 +1,37 @@
+// ============================================================================
+// StarterBalance — Partial rules.txt Template (Emperor: Imperium Edition v0.7.7+)
+// Edit any values below or add your own [UnitName] / [BuildingName] sections.
+// Anything not listed here stays faithful to retail v1.00 / v1.09.
+// Note: 25 ticks = 1.0 second.
+// ============================================================================
+
+[General]
+SpiceValue = 200
+RepairRate = 14
+RepairTileRange = 10
+
+// Example: Slightly cheaper, tougher Atreides Light Infantry
+[ATInfantry]
+Cost = 60
+Health = 180
+
+// Example: Faster Harkonnen Assault Tank
+[HKAssault]
+Speed = 2.6
+Health = 650
+
+// Example: Slightly cheaper Ordos Laser Tank
+[ORLaserTank]
+Cost = 650
+
+// Example: Optional direct damage for Atreides Hawk Strike & Ordos Chaos Lightning
+// (Uncomment to enable splash damage on superweapons)
+// [ATHawkWeapon]
+// Damage = 200
+// BlastRadius = 150
+// Warhead = HMG_W
+//
+// [ORBeamWeapon]
+// Damage = 250
+// BlastRadius = 160
+// Warhead = LMG_W

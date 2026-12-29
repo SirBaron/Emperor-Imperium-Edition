@@ -1,0 +1,2 @@
+ATFieldMedic.Name = Field Medic
+ATFieldMedic.Tooltip = Support infantry that heals nearby allies automatically.

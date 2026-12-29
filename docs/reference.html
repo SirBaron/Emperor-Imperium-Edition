@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Key Reference — Emperor: Imperium Edition</title>
+  <meta name="description" content="Searchable and filterable reference of supported rules.txt, artini.txt, strings/overrides.txt, ai/overrides.ini, and mod.json keys.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <strong>IMPERIUM EDITION</strong>
+          <small>Modding &amp; Docs Hub</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="guides.html" class="nav-link">Player Guide</a>
+      <a href="modding.html" class="nav-link">Modding Hub</a>
+      <a href="reference.html" class="nav-link active">Key Reference</a>
+      <a href="mods.html" class="nav-link">Starter Mods</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" class="nav-cta" rel="noopener">v0.7.7 Alpha</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <span class="eyebrow">Interactive Reference</span>
+        <h1>Modding Key Reference</h1>
+        <p>Filter by category or search any key name, description, or <code>v0.7.7</code> hook. Click <code>copy</code> to copy a key straight to your clipboard.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <input id="ref-search" class="search-input" type="search" placeholder="Search keys (e.g. WeaponFireSfx, RepairInfantry, AttackGroupSize, Cost)..." aria-label="Search modding keys">
+          <span id="ref-count" class="muted" style="font-size:0.86rem;"></span>
+          <div style="flex-basis:100%;display:flex;flex-wrap:wrap;gap:0.4rem;">
+          <button type="button" class="chip active" data-cat="all">All Keys</button>
+          <button type="button" class="chip" data-cat="general">[General]</button>
+          <button type="button" class="chip" data-cat="building">Buildings</button>
+          <button type="button" class="chip" data-cat="unit">Units</button>
+          <button type="button" class="chip" data-cat="weapon">Weapons & SW</button>
+          <button type="button" class="chip" data-cat="veterancy">Veterancy</button>
+          <button type="button" class="chip" data-cat="artini">artini.txt</button>
+          <button type="button" class="chip" data-cat="strings">strings/overrides.txt</button>
+          <button type="button" class="chip" data-cat="ai">ai/overrides.ini</button>
+          <button type="button" class="chip" data-cat="meta">mod.json</button>
+          </div>
+        </div>
+
+        <div class="ref-section">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>Key</th><th>Category</th><th>Type</th><th>Default / Range</th><th>Description</th></tr>
+              </thead>
+              <tbody>
+              <tr data-cat="general"><td><code>SpiceValue</code><button type="button" class="key-copy" data-copy="SpiceValue">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>200</td><td>Credit value multiplier for harvested spice</td></tr>
+              <tr data-cat="general"><td><code>RepairRate</code><button type="button" class="key-copy" data-copy="RepairRate">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>12</td><td>Building/unit repair tick rate</td></tr>
+              <tr data-cat="general"><td><code>RearmRate</code><button type="button" class="key-copy" data-copy="RearmRate">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>50</td><td>Aircraft rearm rate on helipad</td></tr>
+              <tr data-cat="general"><td><code>MinCarryTileDist</code><button type="button" class="key-copy" data-copy="MinCarryTileDist">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>10</td><td>Minimum distance before Carryall picks up a Harvester</td></tr>
+              <tr data-cat="general"><td><code>MaxBuildingPlacementTileDist</code><button type="button" class="key-copy" data-copy="MaxBuildingPlacementTileDist">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>6</td><td>Max build placement radius from friendly structures</td></tr>
+              <tr data-cat="general"><td><code>GuardTileRange</code><button type="button" class="key-copy" data-copy="GuardTileRange">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>12</td><td>Auto-acquire radius while in Guard mode (clamped 4..32)</td></tr>
+              <tr data-cat="general"><td><code>SuppressionDelay</code><button type="button" class="key-copy" data-copy="SuppressionDelay">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>200</td><td>Ticks suppressed infantry stay down (0..10000)</td></tr>
+              <tr data-cat="general"><td><code>SuppressionProb</code><button type="button" class="key-copy" data-copy="SuppressionProb">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>5</td><td>1-in-N hits triggers infantry suppression</td></tr>
+              <tr data-cat="general"><td><code>StormMinWait / StormMaxWait</code><button type="button" class="key-copy" data-copy="StormMinWait / StormMaxWait">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>7500 / 1500</td><td>Base + random ticks between sandstorms</td></tr>
+              <tr data-cat="general"><td><code>StormMinLife / StormMaxLife</code><button type="button" class="key-copy" data-copy="StormMinLife / StormMaxLife">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>2000 / 2500</td><td>Base + random sandstorm lifetime in ticks</td></tr>
+              <tr data-cat="general"><td><code>StormKillChance</code><button type="button" class="key-copy" data-copy="StormKillChance">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>127</td><td>Sandstorm unit kill/pickup chance (1..32767)</td></tr>
+              <tr data-cat="general"><td><code>CashDeliveryWhenNoSpiceAmountMin</code><button type="button" class="key-copy" data-copy="CashDeliveryWhenNoSpiceAmountMin">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>10000</td><td>Minimum periodic cash drop when map has no spice</td></tr>
+              <tr data-cat="general"><td><code>StarportCostUpdateDelay</code><button type="button" class="key-copy" data-copy="StarportCostUpdateDelay">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>1500</td><td>Ticks between Starport market price shifts</td></tr>
+              <tr data-cat="general"><td><code>StarportCostVariationPercent</code><button type="button" class="key-copy" data-copy="StarportCostVariationPercent">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>40</td><td>Max +/- percent Starport price swing</td></tr>
+              <tr data-cat="general"><td><code>RepairTileRange</code><button type="button" class="key-copy" data-copy="RepairTileRange">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>10</td><td>Auto-repair scan radius for repair vehicles</td></tr>
+              <tr data-cat="general"><td><code>HawkStrikeDuration</code><button type="button" class="key-copy" data-copy="HawkStrikeDuration">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>600</td><td>Atreides Hawk Strike fear duration in ticks</td></tr>
+              <tr data-cat="general"><td><code>LightningDuration</code><button type="button" class="key-copy" data-copy="LightningDuration">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>375</td><td>Ordos Chaos Lightning berserk duration in ticks</td></tr>
+              <tr data-cat="general"><td><code>MinWormRideWaitDelay</code><button type="button" class="key-copy" data-copy="MinWormRideWaitDelay">copy</button></td><td><span class="pill">[General]</span></td><td><code>int</code></td><td>100</td><td>Minimum ticks between Fremen worm-ride summons</td></tr>
+              <tr data-cat="building"><td><code>House</code><button type="button" class="key-copy" data-copy="House">copy</button></td><td><span class="pill">Buildings</span></td><td><code>string</code></td><td>-</td><td>Owning house (Atreides, Harkonnen, Ordos, Incidental, etc.)</td></tr>
+              <tr data-cat="building"><td><code>Group</code><button type="button" class="key-copy" data-copy="Group">copy</button></td><td><span class="pill">Buildings</span></td><td><code>string</code></td><td>-</td><td>Sidebar category/group</td></tr>
+              <tr data-cat="building"><td><code>PrimaryBuilding</code><button type="button" class="key-copy" data-copy="PrimaryBuilding">copy</button></td><td><span class="pill">Buildings</span></td><td><code>string</code></td><td>-</td><td>Prerequisite structure required to construct</td></tr>
+              <tr data-cat="building"><td><code>Cost</code><button type="button" class="key-copy" data-copy="Cost">copy</button></td><td><span class="pill">Buildings</span></td><td><code>int</code></td><td>0</td><td>Credit cost</td></tr>
+              <tr data-cat="building"><td><code>BuildTime</code><button type="button" class="key-copy" data-copy="BuildTime">copy</button></td><td><span class="pill">Buildings</span></td><td><code>int</code></td><td>0</td><td>Production ticks (25 ticks = 1 second)</td></tr>
+              <tr data-cat="building"><td><code>Health / HitPoints</code><button type="button" class="key-copy" data-copy="Health / HitPoints">copy</button></td><td><span class="pill">Buildings</span></td><td><code>int</code></td><td>-</td><td>Maximum building HP</td></tr>
+              <tr data-cat="building"><td><code>PowerUsed / PowerGenerated</code><button type="button" class="key-copy" data-copy="PowerUsed / PowerGenerated">copy</button></td><td><span class="pill">Buildings</span></td><td><code>int</code></td><td>0</td><td>Power drain or output</td></tr>
+              <tr data-cat="building"><td><code>ViewRange</code><button type="button" class="key-copy" data-copy="ViewRange">copy</button></td><td><span class="pill">Buildings</span></td><td><code>int</code></td><td>-</td><td>Fog-of-war reveal radius in tiles</td></tr>
+              <tr data-cat="building"><td><code>Occupy</code><button type="button" class="key-copy" data-copy="Occupy">copy</button></td><td><span class="pill">Buildings</span></td><td><code>list</code></td><td>3x3</td><td>Occupied tile offsets for placement collision</td></tr>
+              <tr data-cat="building"><td><code>DeployTile / DeployAngle</code><button type="button" class="key-copy" data-copy="DeployTile / DeployAngle">copy</button></td><td><span class="pill">Buildings</span></td><td><code>list</code></td><td>-</td><td>Factory/barracks exit tile and facing</td></tr>
+              <tr data-cat="building"><td><code>TurretAttach</code><button type="button" class="key-copy" data-copy="TurretAttach">copy</button></td><td><span class="pill">Buildings</span></td><td><code>string</code></td><td>-</td><td>Attached turret section name(s), comma-separated</td></tr>
+              <tr data-cat="building"><td><code>PopupTurret</code><button type="button" class="key-copy" data-copy="PopupTurret">copy</button></td><td><span class="pill">Buildings</span></td><td><code>bool</code></td><td>false</td><td>Retracts underground when idle</td></tr>
+              <tr data-cat="building"><td><code>ExplosionType</code><button type="button" class="key-copy" data-copy="ExplosionType">copy</button></td><td><span class="pill">Buildings</span></td><td><code>string</code></td><td>-</td><td>Explosion section spawned on destruction</td></tr>
+              <tr data-cat="unit"><td><code>House</code><button type="button" class="key-copy" data-copy="House">copy</button></td><td><span class="pill">Units</span></td><td><code>string</code></td><td>-</td><td>Owning house / subhouse (Incidental units ignored in auto-targeting)</td></tr>
+              <tr data-cat="unit"><td><code>PrimaryBuilding</code><button type="button" class="key-copy" data-copy="PrimaryBuilding">copy</button></td><td><span class="pill">Units</span></td><td><code>string</code></td><td>-</td><td>Producing building ID (e.g. ATBarracks, ATFactory)</td></tr>
+              <tr data-cat="unit"><td><code>Cost / BuildTime</code><button type="button" class="key-copy" data-copy="Cost / BuildTime">copy</button></td><td><span class="pill">Units</span></td><td><code>int</code></td><td>-</td><td>Credit cost and build time in ticks (25 ticks/s)</td></tr>
+              <tr data-cat="unit"><td><code>Health / HitPoints</code><button type="button" class="key-copy" data-copy="Health / HitPoints">copy</button></td><td><span class="pill">Units</span></td><td><code>int</code></td><td>-</td><td>Maximum unit HP</td></tr>
+              <tr data-cat="unit"><td><code>Armour</code><button type="button" class="key-copy" data-copy="Armour">copy</button></td><td><span class="pill">Units</span></td><td><code>string</code></td><td>-</td><td>Armour class looked up in Warhead sections</td></tr>
+              <tr data-cat="unit"><td><code>Speed</code><button type="button" class="key-copy" data-copy="Speed">copy</button></td><td><span class="pill">Units</span></td><td><code>float</code></td><td>-</td><td>Movement speed</td></tr>
+              <tr data-cat="unit"><td><code>ViewRange</code><button type="button" class="key-copy" data-copy="ViewRange">copy</button></td><td><span class="pill">Units</span></td><td><code>int</code></td><td>-</td><td>Vision radius in tiles</td></tr>
+              <tr data-cat="unit"><td><code>Infantry</code><button type="button" class="key-copy" data-copy="Infantry">copy</button></td><td><span class="pill">Units</span></td><td><code>bool</code></td><td>false</td><td>Marks unit as infantry (crushable, morph-animated)</td></tr>
+              <tr data-cat="unit"><td><code>RepairInfantry</code><button type="button" class="key-copy" data-copy="RepairInfantry">copy</button></td><td><span class="pill">Units</span></td><td><code>bool</code></td><td>false</td><td>v0.7.7 hook: auto-heals nearby damaged friendly infantry</td></tr>
+              <tr data-cat="unit"><td><code>VoiceSet</code><button type="button" class="key-copy" data-copy="VoiceSet">copy</button></td><td><span class="pill">Units</span></td><td><code>string</code></td><td>-</td><td>v0.7.7 hook: routes voice lines to an existing unit voice set</td></tr>
+              <tr data-cat="unit"><td><code>TurretAttach</code><button type="button" class="key-copy" data-copy="TurretAttach">copy</button></td><td><span class="pill">Units</span></td><td><code>string</code></td><td>-</td><td>Weapon turret section(s)</td></tr>
+              <tr data-cat="unit"><td><code>SpiceCapacity / UnloadRate</code><button type="button" class="key-copy" data-copy="SpiceCapacity / UnloadRate">copy</button></td><td><span class="pill">Units</span></td><td><code>int</code></td><td>700 / 2</td><td>Harvester cargo capacity and unload rate</td></tr>
+              <tr data-cat="unit"><td><code>Stealth / StealthedWhenStill</code><button type="button" class="key-copy" data-copy="Stealth / StealthedWhenStill">copy</button></td><td><span class="pill">Units</span></td><td><code>bool</code></td><td>false</td><td>Cloaking behavior and unstealth rules</td></tr>
+              <tr data-cat="unit"><td><code>TastyToWorms / WormAttraction</code><button type="button" class="key-copy" data-copy="TastyToWorms / WormAttraction">copy</button></td><td><span class="pill">Units</span></td><td><code>bool/int</code></td><td>-</td><td>Sandworm attraction controls</td></tr>
+              <tr data-cat="unit"><td><code>TechLevel</code><button type="button" class="key-copy" data-copy="TechLevel">copy</button></td><td><span class="pill">Units</span></td><td><code>int</code></td><td>1</td><td>Minimum Skirmish tech level required</td></tr>
+              <tr data-cat="unit"><td><code>Score</code><button type="button" class="key-copy" data-copy="Score">copy</button></td><td><span class="pill">Units</span></td><td><code>int</code></td><td>1</td><td>Veterancy & score value</td></tr>
+              <tr data-cat="weapon"><td><code>Bullet</code><button type="button" class="key-copy" data-copy="Bullet">copy</button></td><td><span class="pill">Weapons & SW</span></td><td><code>string</code></td><td>-</td><td>Turret -> Bullet section reference</td></tr>
+              <tr data-cat="weapon"><td><code>ReloadCount</code><button type="button" class="key-copy" data-copy="ReloadCount">copy</button></td><td><span class="pill">Weapons & SW</span></td><td><code>int</code></td><td>-</td><td>Ticks between shots</td></tr>
+              <tr data-cat="weapon"><td><code>TurretMinYRotation / TurretMaxYRotation</code><button type="button" class="key-copy" data-copy="TurretMinYRotation / TurretMaxYRotation">copy</button></td><td><span class="pill">Weapons & SW</span></td><td><code>int</code></td><td>-</td><td>Turret yaw arc limits in degrees</td></tr>
+              <tr data-cat="weapon"><td><code>TurretDisableIfUnitDeployed</code><button type="button" class="key-copy" data-copy="TurretDisableIfUnitDeployed">copy</button></td><td><span class="pill">Weapons & SW</span></td><td><code>bool</code></td><td>false</td><td>Locks weapon while deployed</td></tr>
+              <tr data-cat="weapon"><td><code>WeaponFireSfx</code><button type="button" class="key-copy" data-copy="WeaponFireSfx">copy</button></td><td><span class="pill">Weapons & SW</span></td><td><code>string</code></td><td>-</td><td>v0.7.7 hook: explicit SFX clip name (loose .wav/.mp3 or bag)</td></tr>
+              <tr data-cat="weapon"><td><code>Damage / MinRange / MaxRange</code><button type="button" class="key-copy" data-copy="Damage / MinRange / MaxRange">copy</button></td><td><span class="pill">Weapons & SW</span></td><td><code>int</code></td><td>-</td><td>Bullet damage and firing range in tiles</td></tr>
+              <tr data-cat="weapon"><td><code>Speed / Trajectory / Homing</code><button type="button" class="key-copy" data-copy="Speed / Trajectory / Homing">copy</button></td><td><span class="pill">Weapons & SW</span></td><td><code>num/bool</code></td><td>-</td><td>Projectile velocity, arc, and tracking</td></tr>
+              <tr data-cat="weapon"><td><code>Continuous</code><button type="button" class="key-copy" data-copy="Continuous">copy</button></td><td><span class="pill">Weapons & SW</span></td><td><code>bool</code></td><td>false</td><td>Continuous beam weapon flag</td></tr>
+              <tr data-cat="weapon"><td><code>BlastRadius / ReduceDamageWithDistance</code><button type="button" class="key-copy" data-copy="BlastRadius / ReduceDamageWithDistance">copy</button></td><td><span class="pill">Weapons & SW</span></td><td><code>num/bool</code></td><td>-</td><td>Area splash damage & falloff</td></tr>
+              <tr data-cat="weapon"><td><code>AntiAircraft / AntiGround</code><button type="button" class="key-copy" data-copy="AntiAircraft / AntiGround">copy</button></td><td><span class="pill">Weapons & SW</span></td><td><code>bool</code></td><td>-</td><td>Allowed target domains</td></tr>
+              <tr data-cat="weapon"><td><code>Warhead</code><button type="button" class="key-copy" data-copy="Warhead">copy</button></td><td><span class="pill">Weapons & SW</span></td><td><code>string</code></td><td>-</td><td>Warhead section name (<ArmourType> = <Percent>)</td></tr>
+              <tr data-cat="weapon"><td><code>ExplosionType</code><button type="button" class="key-copy" data-copy="ExplosionType">copy</button></td><td><span class="pill">Weapons & SW</span></td><td><code>string</code></td><td>-</td><td>Visual/damage explosion section on impact</td></tr>
+              <tr data-cat="weapon"><td><code>ATHawkWeapon / ORBeamWeapon</code><button type="button" class="key-copy" data-copy="ATHawkWeapon / ORBeamWeapon">copy</button></td><td><span class="pill">Weapons & SW</span></td><td><code>section</code></td><td>Damage=0</td><td>v0.7.7 hook: optional Damage, BlastRadius, Warhead on superweapons</td></tr>
+              <tr data-cat="veterancy"><td><code>VeterancyLevel</code><button type="button" class="key-copy" data-copy="VeterancyLevel">copy</button></td><td><span class="pill">Veterancy</span></td><td><code>int</code></td><td>-</td><td>Starts a cumulative veterancy tier at score threshold</td></tr>
+              <tr data-cat="veterancy"><td><code>ExtraDamage / ExtraRange / ExtraArmour</code><button type="button" class="key-copy" data-copy="ExtraDamage / ExtraRange / ExtraArmour">copy</button></td><td><span class="pill">Veterancy</span></td><td><code>int</code></td><td>0</td><td>Per-tier combat stat bonuses</td></tr>
+              <tr data-cat="veterancy"><td><code>ExtraROF / ExtraReload / ExtraViewRange</code><button type="button" class="key-copy" data-copy="ExtraROF / ExtraReload / ExtraViewRange">copy</button></td><td><span class="pill">Veterancy</span></td><td><code>int</code></td><td>0</td><td>Per-tier fire rate, reload, and vision bonuses</td></tr>
+              <tr data-cat="veterancy"><td><code>CanSelfRepair / Stealth / Elite</code><button type="button" class="key-copy" data-copy="CanSelfRepair / Stealth / Elite">copy</button></td><td><span class="pill">Veterancy</span></td><td><code>bool</code></td><td>false</td><td>Special veterancy perks</td></tr>
+              <tr data-cat="artini"><td><code>Xaf</code><button type="button" class="key-copy" data-copy="Xaf">copy</button></td><td><span class="pill">artini.txt</span></td><td><code>string</code></td><td>-</td><td>Model stem (.glb in active mod, or .xbf in mod/DATA)</td></tr>
+              <tr data-cat="artini"><td><code>Icon / IconGrey</code><button type="button" class="key-copy" data-copy="Icon / IconGrey">copy</button></td><td><span class="pill">artini.txt</span></td><td><code>string</code></td><td>-</td><td>Sidebar icon key (.png/.dds/.tga)</td></tr>
+              <tr data-cat="strings"><td><code>UnitID / UnitID.Name</code><button type="button" class="key-copy" data-copy="UnitID / UnitID.Name">copy</button></td><td><span class="pill">strings/overrides.txt</span></td><td><code>string</code></td><td>-</td><td>v0.7.7 plain-text display name override in strings/overrides.txt</td></tr>
+              <tr data-cat="strings"><td><code>UnitID.Tooltip</code><button type="button" class="key-copy" data-copy="UnitID.Tooltip">copy</button></td><td><span class="pill">strings/overrides.txt</span></td><td><code>string</code></td><td>-</td><td>v0.7.7 plain-text HUD tooltip override in strings/overrides.txt</td></tr>
+              <tr data-cat="ai"><td><code>ThinkInterval</code><button type="button" class="key-copy" data-copy="ThinkInterval">copy</button></td><td><span class="pill">ai/overrides.ini</span></td><td><code>int</code></td><td>clamped 5..250</td><td>Ticks between AI decision sweeps (ai/overrides.ini)</td></tr>
+              <tr data-cat="ai"><td><code>AttackGroupSize</code><button type="button" class="key-copy" data-copy="AttackGroupSize">copy</button></td><td><span class="pill">ai/overrides.ini</span></td><td><code>int</code></td><td>clamped 1..20</td><td>Units gathered before launching an attack wave</td></tr>
+              <tr data-cat="ai"><td><code>MaxHarvesters / MaxRefineries</code><button type="button" class="key-copy" data-copy="MaxHarvesters / MaxRefineries">copy</button></td><td><span class="pill">ai/overrides.ini</span></td><td><code>int</code></td><td>1..10</td><td>Economy cap overrides per AI profile</td></tr>
+              <tr data-cat="ai"><td><code>MaxWindtraps</code><button type="button" class="key-copy" data-copy="MaxWindtraps">copy</button></td><td><span class="pill">ai/overrides.ini</span></td><td><code>int</code></td><td>1..16</td><td>Power structure cap override</td></tr>
+              <tr data-cat="ai"><td><code>MaxFactories / MaxBarracks</code><button type="button" class="key-copy" data-copy="MaxFactories / MaxBarracks">copy</button></td><td><span class="pill">ai/overrides.ini</span></td><td><code>int</code></td><td>1..8</td><td>Production building cap overrides</td></tr>
+              <tr data-cat="ai"><td><code>DefenceRadius</code><button type="button" class="key-copy" data-copy="DefenceRadius">copy</button></td><td><span class="pill">ai/overrides.ini</span></td><td><code>float</code></td><td>128..1280</td><td>Base defense response radius</td></tr>
+              <tr data-cat="meta"><td><code>name</code><button type="button" class="key-copy" data-copy="name">copy</button></td><td><span class="pill">mod.json</span></td><td><code>string</code></td><td>folder name</td><td>Display name shown in Mod Manager (mod.json)</td></tr>
+              <tr data-cat="meta"><td><code>author</code><button type="button" class="key-copy" data-copy="author">copy</button></td><td><span class="pill">mod.json</span></td><td><code>string</code></td><td>-</td><td>Author credit shown in Mod Manager (mod.json)</td></tr>
+              <tr data-cat="meta"><td><code>version</code><button type="button" class="key-copy" data-copy="version">copy</button></td><td><span class="pill">mod.json</span></td><td><code>string</code></td><td>-</td><td>Version string shown in Mod Manager (mod.json)</td></tr>
+              <tr data-cat="meta"><td><code>description</code><button type="button" class="key-copy" data-copy="description">copy</button></td><td><span class="pill">mod.json</span></td><td><code>string</code></td><td>-</td><td>Short description shown in Mod Manager (mod.json)</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Emperor: Imperium Edition</strong> &middot; Native 64-bit C++ &amp; Vulkan 1.2 Engine Remaster<br>
+        <span class="muted">Zero copyrighted retail assets redistributed. Requires your own copy of <em>Emperor: Battle for Dune</em> (2001).</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" rel="noopener">Releases</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues" rel="noopener">Issues</a>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

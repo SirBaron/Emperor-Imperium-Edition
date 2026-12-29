@@ -1,0 +1,49 @@
+// ============================================================================
+// StarterNewUnit — Custom Unit & Hook Template (Emperor: Imperium Edition v0.7.7+)
+// Demonstrates:
+//   - Adding a new buildable unit (ATFieldMedic) using a retail placeholder model
+//   - RepairInfantry = TRUE (medic auto-heals nearby friendly infantry)
+//   - VoiceSet = ATInfantry (routes custom unit voice lines to an existing set)
+//   - WeaponFireSfx = <clip> on a custom bullet section (place .wav/.mp3 in SFX/)
+//   - Full Turret -> Bullet -> Warhead cross-reference that passes --validate-mod
+// ============================================================================
+
+[UnitTypes]
+910 = ATFieldMedic
+
+[ATFieldMedic]
+House = Atreides
+Group = Infantry
+PrimaryBuilding = ATBarracks
+Cost = 220
+BuildTime = 175
+Health = 240
+Speed = 2.4
+ViewRange = 7
+Armour = Flesh
+Infantry = TRUE
+RepairInfantry = TRUE
+VoiceSet = ATInfantry
+TechLevel = 2
+Score = 4
+TurretAttach = ATFieldMedicTurret
+AiThreat = 15
+
+[ATFieldMedicTurret]
+Bullet = ATFieldMedicBullet
+ReloadCount = 35
+MuzzleType = Small
+
+[ATFieldMedicBullet]
+Damage = 18
+MaxRange = 6
+Speed = 12
+Warhead = ATFieldMedicWarhead
+// Optional: drop SFX/my_custom_shot.wav or .mp3 into this mod folder to override!
+WeaponFireSfx = at_inf_fire
+
+[ATFieldMedicWarhead]
+ArmourFlesh = 100
+ArmourLight = 45
+ArmourHeavy = 20
+ArmourBuilding = 10

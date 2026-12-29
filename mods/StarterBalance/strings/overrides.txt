@@ -1,0 +1,10 @@
+// Plain-text display name & tooltip overrides (UTF-8, no binary editing!)
+// Format:
+//   UnitOrBuildingID = Display Name
+//   UnitOrBuildingID.Name = Display Name
+//   UnitOrBuildingID.Tooltip = Short description shown in HUD
+
+ATInfantry.Name = Atreides Rifleman
+ATInfantry.Tooltip = Tougher frontline infantry template example.
+HKAssault.Tooltip = Faster Harkonnen main battle tank example.
+ORLaserTank.Tooltip = Discounted Ordos beam tank example.

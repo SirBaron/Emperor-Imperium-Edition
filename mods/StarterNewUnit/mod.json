@@ -1,0 +1,6 @@
+{
+  "name": "Starter New Unit Template",
+  "author": "Your Name Here",
+  "version": "1.0",
+  "description": "Demonstrates adding a custom unit (Field Medic), custom turret/bullet/warhead, WeaponFireSfx, VoiceSet, RepairInfantry, artini.txt, strings, and ai/overrides.ini."
+}

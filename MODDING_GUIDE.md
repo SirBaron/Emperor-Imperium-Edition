@@ -1,5 +1,7 @@
 # Modding Guide — Emperor: Imperium Edition
 
+> **Interactive Website & Searchable Key Reference:** [https://sirbaron.github.io/Emperor-Imperium-Edition/](https://sirbaron.github.io/Emperor-Imperium-Edition/)
+
 Welcome! *Emperor: Imperium Edition* has built-in, non-destructive modding support for balance tweaks, custom weapons, restored/new units & buildings, classic 2001 `.RFH`/`.RFD` mods, custom 3D models/textures, audio bags, maps, and soundtracks — without ever touching your retail `DATA/` folder.
 
 - **Complete Key Reference:** [`MODDING_RULES.md`](MODDING_RULES.md) — every supported `[General]`, Building, Unit, Turret, Bullet, Explosion, Warhead, Veterancy, and `artini.txt` key.
@@ -171,3 +173,22 @@ To stay transparent about what currently lives in C++ engine code rather than da
 ## 6. Sharing Your Mod
 
 Package `Mods/<ModName>/` as a `.zip` containing **only your own modified files** (never redistribute copyrighted retail `DATA/`, full retail `RULES.TXT`, `ARTINI.TXT`, models, or audio). Users simply extract your zip into `Mods/` and pick it in Settings!
+
+
+---
+
+## 7. New in `v0.7.7 (Alpha)` — Complete Modding Overhaul
+
+- **Mod Manager UI (`Main Menu → Mods`):** Discover mods with `mod.json` metadata, enable/disable, reorder load priority (higher # overrides lower #), run live validation, and open your `Mods/` folder.
+- **Multi-Mod Stacking (`OE_ACTIVE_MOD=ModA,ModB`):** Stack multiple partial mods (comma/semicolon-separated) — `rules.txt`, `artini.txt`, `strings/overrides.txt`, `ai/overrides.ini`, audio bags, and loose assets all merge sequentially lowest → highest priority.
+- **Loose Modern Assets:** Drop Blender binary glTF (`.glb`) models into `3ddata/Units/` or `3ddata/Buildings/`, `.png`/`.dds`/`.tga` textures/icons into `3ddata/Textures/`, and `.wav`/`.mp3` clips into `SFX/` or `DIALOG/`.
+- **Plain-Text Strings (`strings/overrides.txt`):** Override display names (`ID = Name` or `ID.Name = Name`) and tooltips (`ID.Tooltip = Text`) in UTF-8 without touching binary string tables.
+- **New Gameplay Hooks:**
+  - `WeaponFireSfx = <clip>` on `Bullet`/`Turret` sections
+  - `VoiceSet = <unitId>` on units
+  - `RepairInfantry = TRUE` on units (medic healing of nearby friendly infantry)
+  - Optional direct splash damage on `[ATHawkWeapon]` and `[ORBeamWeapon]` (`Damage`, `BlastRadius`, `Warhead`)
+  - `ai/overrides.ini` (`[Default]`, `[Atreides]`, `[Harkonnen]`, `[Ordos]`) with `ThinkInterval`, `AttackGroupSize`, `MaxHarvesters`, `MaxWindtraps`, `MaxRefineries`, `MaxFactories`, `MaxBarracks`, `DefenceRadius`
+- **Built-In Mod Validator:** Run in-game (**Mods → Validate Mod**) or headless CLI (`render --validate-mod DATA_DIR MOD_NAME_OR_PATH`, exits `0` on PASS / `1` on ERROR).
+- **Mod Sandbox Mode:** Toggle **SANDBOX** in Skirmish Rules (or `--sandbox` / `OE_SANDBOX=1`) for ≥ 500,000 credits, 10× build speed, and `F6` (reveal map), `F7` (instant build), `F8` (spawn unit).
+- **Starter Templates:** [`mods/StarterBalance/`](mods/StarterBalance/) ([zip](mods/StarterBalance-Mod.zip)), [`mods/StarterNewUnit/`](mods/StarterNewUnit/) ([zip](mods/StarterNewUnit-Mod.zip)), and [`mods/TacticalRebalance/`](mods/TacticalRebalance/) ([zip](mods/TacticalRebalance-Mod.zip)).
