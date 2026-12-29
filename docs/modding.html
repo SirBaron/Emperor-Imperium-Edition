@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modding Hub — Emperor: Imperium Edition</title>
+  <meta name="description" content="Complete modding guide for Emperor: Imperium Edition v0.7.7: multi-mod stacking, mod.json, modern assets, hooks, and validator.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <strong>IMPERIUM EDITION</strong>
+          <small>Modding &amp; Docs Hub</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="guides.html" class="nav-link">Player Guide</a>
+      <a href="modding.html" class="nav-link active">Modding Hub</a>
+      <a href="reference.html" class="nav-link">Key Reference</a>
+      <a href="mods.html" class="nav-link">Starter Mods</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" class="nav-cta" rel="noopener">v0.7.7 Alpha</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <span class="eyebrow">v0.7.7 Modding Overhaul</span>
+        <h1>Modding Hub</h1>
+        <p>Everything is non-destructive and lives outside your retail <code>DATA/</code> folder. Combine balance tweaks, custom units, modern Blender <code>.glb</code> models, loose <code>.wav</code>/<code>.mp3</code> SFX, AI tuning, and plain-text string overrides.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>1. Load Priority &amp; Multi-Mod Stacking <span class="pill pill-new">New</span></h2>
+        <p>Imperium Edition merges layers from bottom to top — <strong>later layers override earlier ones</strong> while keeping untouched entries intact:</p>
+        <div class="layers">
+          <div class="layer"><span class="layer-num">Layer 1</span><span><strong>Retail <code>DATA/</code></strong> — Base <em>Emperor: Battle for Dune</em> v1.00 / v1.09 archives (read-only)</span></div>
+          <div class="layer"><span class="layer-num">Layer 2</span><span><strong><code>Overrides-HD/</code></strong> — Optional 8X HD Art Pack v2 models &amp; textures</span></div>
+          <div class="layer"><span class="layer-num">Layer 3</span><span><strong>Active Mod Stack (<code>Mods/ModA,ModB</code>)</strong> — Partial files merge sequentially; <code>ModB</code> beats <code>ModA</code> on conflicting keys, while keeping <code>ModA</code>&rsquo;s untouched keys!</span></div>
+          <div class="layer"><span class="layer-num">Layer 4</span><span><strong>Loose <code>Overrides/</code></strong> — Personal quick-tweak <code>rules.txt</code> / <code>artini.txt</code> files</span></div>
+        </div>
+        <div class="callout ok">
+          <strong>In-Game Mod Manager:</strong> Open <strong>Main Menu &rarr; Mods</strong> to enable/disable mods, reorder load priority (<strong>Move Up / Move Down</strong>), run live validation, and open your <code>Mods/</code> folder. Changes are persisted cleanly and hashed into LAN multiplayer checks automatically.
+        </div>
+
+        <h2>2. Recommended Mod Folder Layout</h2>
+        <div class="code-wrap"><pre>Mods/MyAwesomeMod/
+  mod.json                       # Metadata shown in Mod Manager (name, author, version, description)
+  model/
+    rules.txt                    # Partial OR full rules.txt (merged lowest -&gt; highest priority)
+    artini.txt                   # Model &amp; icon mappings
+  strings/
+    overrides.txt                # Plain-text UTF-8 display names &amp; tooltips
+  ai/
+    overrides.ini                # Skirmish AI tuning ([Default], [Atreides], [Harkonnen], [Ordos])
+  3ddata/
+    Units/my_tank.glb            # Loose modern binary glTF (.glb) unit models
+    Buildings/my_pad.glb         # Loose modern binary glTF (.glb) building models
+    Textures/my_icon.png         # Loose .png / .dds / .tga textures &amp; sidebar icons
+  SFX/
+    custom_laser.wav             # Loose .wav (8/16-bit PCM, 32-bit float) or .mp3 clips
+    AUDIO.BAG                    # Classic packed audio bag (also supported)
+  DIALOG/
+    DIALOG.BAG                   # Classic voice/dialog bag (loose .wav/.mp3 also supported)
+  MUSIC/
+    track1.mp3                   # Custom soundtrack clips or music.bag
+  maps/
+    MyMap/
+      test.xbf                   # Custom skirmish map
+      map.json                   # Optional map title/metadata</pre></div>
+
+        <h2>3. <code>mod.json</code> Metadata</h2>
+        <div class="code-wrap"><pre>{
+  "name": "My Awesome Mod",
+  "author": "Your Name",
+  "version": "1.0",
+  "description": "Adds a custom medic unit, rebalances tanks, and swaps weapon audio."
+}</pre></div>
+        <p class="muted">The Mod Manager automatically detects capability badges (<code>RULES</code>, <code>ART</code>, <code>3D</code>, <code>AUDIO</code>, <code>MAPS</code>, <code>STRINGS</code>, <code>AI</code>) by inspecting your folder.</p>
+
+        <h2>4. Plain-Text <code>strings/overrides.txt</code> <span class="pill pill-new">New</span></h2>
+        <p>Rename units or buildings and add custom HUD tooltips without touching binary string archives:</p>
+        <div class="code-wrap"><pre>// Both "ID = Name" and "ID.Name = Name" are supported
+ATInfantry.Name = Atreides Rifleman
+ATInfantry.Tooltip = Tougher frontline infantry with improved armor.
+ATFieldMedic = Field Medic
+ATFieldMedic.Tooltip = Auto-heals nearby friendly infantry.</pre></div>
+
+        <h2>5. Exposed Gameplay Hooks <span class="pill pill-new">New in v0.7.7</span></h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3><code>WeaponFireSfx</code></h3>
+            <p>Set on any <code>Bullet</code> or <code>Turret</code> section to play a custom clip from your mod&rsquo;s <code>SFX/</code> folder (or any retail clip name):</p>
+            <div class="code-wrap"><pre>[MyLaserBullet]
+Damage = 90
+WeaponFireSfx = custom_laser</pre></div>
+          </div>
+          <div class="card">
+            <h3><code>VoiceSet</code></h3>
+            <p>Route a custom unit&rsquo;s select/move/attack voice lines to an existing voice set without building a <code>DIALOG.BAG</code>:</p>
+            <div class="code-wrap"><pre>[ATFieldMedic]
+VoiceSet = ATInfantry</pre></div>
+          </div>
+          <div class="card">
+            <h3><code>RepairInfantry = TRUE</code></h3>
+            <p>Give any infantry or vehicle automatic medic behavior that heals damaged friendly infantry nearby:</p>
+            <div class="code-wrap"><pre>[ATFieldMedic]
+Infantry = TRUE
+RepairInfantry = TRUE</pre></div>
+          </div>
+          <div class="card">
+            <h3>Direct Superweapon Damage</h3>
+            <p>Optional splash damage for <code>[ATHawkWeapon]</code> and <code>[ORBeamWeapon]</code> (defaults to vanilla <code>0</code> when omitted):</p>
+            <div class="code-wrap"><pre>[ATHawkWeapon]
+Damage = 200
+BlastRadius = 150
+Warhead = HMG_W</pre></div>
+          </div>
+        </div>
+
+        <h2>6. Skirmish AI Tuning (<code>ai/overrides.ini</code>) <span class="pill pill-new">New</span></h2>
+        <div class="code-wrap"><pre>[Default]
+ThinkInterval = 45
+AttackGroupSize = 5
+MaxHarvesters = 3
+MaxWindtraps = 6
+MaxRefineries = 3
+MaxFactories = 2
+MaxBarracks = 2
+DefenceRadius = 384
+
+[Harkonnen]
+AttackGroupSize = 7</pre></div>
+
+        <h2>7. Loose Modern 3D Models &amp; Audio</h2>
+        <ul>
+          <li><strong>3D Models (<code>.glb</code>):</strong> Drop binary glTF (<code>.glb</code>) files exported from Blender into <code>3ddata/Units/</code> or <code>3ddata/Buildings/</code> (supports <code>&lt;stem&gt;.glb</code>, <code>&lt;stem&gt;_rigged.glb</code>, and <code>&lt;stem&gt;_textured.glb</code>). Classic <code>.xbf</code> models also continue to work.</li>
+          <li><strong>Textures &amp; Icons:</strong> Drop <code>.png</code>, <code>.dds</code>, or <code>.tga</code> files into <code>3ddata/Textures/</code>.</li>
+          <li><strong>Audio:</strong> Drop <code>.wav</code> (8-bit / 16-bit PCM or 32-bit float) or <code>.mp3</code> clips into <code>SFX/</code> or <code>DIALOG/</code>.</li>
+        </ul>
+
+        <h2>8. Built-In Mod Validator <span class="pill pill-new">New</span></h2>
+        <p>Catch broken <code>TurretAttach</code>, missing <code>Bullet</code> / <code>Warhead</code> / <code>ExplosionType</code> links, missing <code>artini.txt</code> models/icons, invalid <code>mod.json</code> or <code>map.json</code>, and sidebar pitfalls (like new building IDs containing <code>upgrd</code>).</p>
+        <div class="code-wrap"><pre># Validate inside the engine CLI (exit code 0 = PASS, 1 = ERROR)
+./render --validate-mod "/path/to/DATA" StarterNewUnit
+
+# On Windows
+render.exe --validate-mod "C:\Games\Emperor\DATA" StarterNewUnit</pre></div>
+        <p class="muted">You can also run it directly inside the game via <strong>Main Menu &rarr; Mods &rarr; Validate Mod</strong>.</p>
+
+        <h2>9. Classic 2001 Mod Compatibility &amp; LAN Safety</h2>
+        <ul>
+          <li>Packed <code>MODEL*.RFH</code>, <code>3DDATA*.RFH</code>, <code>MAPS*.RFH</code>, <code>SFX/AUDIO.BAG</code>, <code>DIALOG/DIALOG.BAG</code>, and <code>MUSIC/music.bag</code> archives work seamlessly.</li>
+          <li>All active mods in the stack are hashed in order into the LAN content hash so players cannot accidentally desync.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Emperor: Imperium Edition</strong> &middot; Native 64-bit C++ &amp; Vulkan 1.2 Engine Remaster<br>
+        <span class="muted">Zero copyrighted retail assets redistributed. Requires your own copy of <em>Emperor: Battle for Dune</em> (2001).</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" rel="noopener">Releases</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues" rel="noopener">Issues</a>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
