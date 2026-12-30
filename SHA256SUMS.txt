@@ -1,5 +1,5 @@
-a16097cd7cfd87b833fc4e1f56599ae7e7417bb8778f5186a111ff7232da3d4e  EmperorImperium-v0.7.12-Engine-linux-x86_64.tar.gz
-6bbb228e45da4e0c8351deaa623ff1b517703a96b4158089f5d27b398f5b9eeb  EmperorImperium-v0.7.12-Engine-win64.zip
+9b5dcb52d3714d0fbd79eb2be022e794d6ef4ac3d5822c661dd31fee23da533e  EmperorImperium-v0.7.13-Engine-linux-x86_64.tar.gz
+4afc0bc0c70a6f6564c41578263b550491c80435a0847268aef7492907167bac  EmperorImperium-v0.7.13-Engine-win64.zip
 401d82e0f769b5f2f1ab1983f7814133390ad164f19e9fbf119d516d98e4cd8b  EmperorImperium-v0.7-HD-Pack-1-Models.zip
 499a069907f1acf747252f3ae287b04875d8c4419adb1a2e09524c9c24bb6c65  EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip
-3a2b601ea6eda61e4cab7915e23b6d2999815c3e69dbe96f00e3526e4ef70e53  EmperorImperium-v0.7.12-Engine-macos-arm64-EXPERIMENTAL.zip
+21bb329bbcd74c23f16c89fff321b95df7d8c9f0be37bc80ba45615475bc2b24  EmperorImperium-v0.7.13-Engine-macos-arm64-EXPERIMENTAL.zip
