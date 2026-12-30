@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.7.11_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.7.11 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.7.12_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.7.12 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%26_LINUX_x64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.7.11 Alpha)</strong></a> &bull; <a href="https://sirbaron.github.io/Emperor-Imperium-Edition/"><strong>Docs &amp; Modding Website</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.7.12 Alpha)</strong></a> &bull; <a href="https://sirbaron.github.io/Emperor-Imperium-Edition/"><strong>Docs &amp; Modding Website</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
@@ -26,7 +26,7 @@
   &nbsp;&middot;&nbsp;
   <a href="#modding"><strong>Modding</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="#v0711-release-packages--checksums"><strong>Checksums</strong></a>
+  <a href="#v0712-release-packages--checksums"><strong>Checksums</strong></a>
 </p>
 
 <p align="center">
@@ -143,7 +143,7 @@ Pick your worm under *Settings &rarr; Enhanced &rarr; Sandworm model*:
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.7.11-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.7.11-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.7.12-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.7.12-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -196,25 +196,43 @@ Starting in **v0.7.1**, drop classic *Emperor: Battle for Dune* (2001) mods dire
 
 ---
 
-## v0.7.11 Release Packages &amp; Checksums
+## v0.7.12 Release Packages &amp; Checksums
 
-All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** remains at **`v0.7`** (no art pack changes in `v0.7.11`).
+All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** remains at **`v0.7`** (no art pack changes in `v0.7.12`).
 
-### What's New in v0.7.11 (Alpha)
-- **Skirmish Launch Hang Fixes &amp; Stage Diagnostics (`#140`):** Cancelled background menu music decoding instead of blocking battle launch (`audio.hpp`, `shell.hpp`), added `-nostdin`/`</dev/null` to the `ffmpeg` MP3 fallback, added timeouts and clean fallback for `materials`/`levels.py` HD terrain generation (`frontend.py`, `levels.py`), hardened shell `waiting`/`emitted`/`battleFailed` recovery &amp; ESC cancel hints, unified `OE_SHELL_TRACE=1` / `OE_TRACE_SHELL=1`, and added automatic `.open-emperor-cache/last_launch.log` stage tracing.
-- **Sandbox Mode Fix (`#142`):** Restored `sim.sandboxMode` after `sim.init(...)` so Skirmish Sandbox mode activates properly (10&times; human upgrades &amp; credits floor).
-- **H1 Sardaukar Capsules &amp; Dedicated Retail Crate Models (`#143`):** Loaded dedicated 1:1 retail special crate models (`Crate_IM_Sarcophahus_h0.XBF`, `Crate_IX_Pod_h0.XBF`, `Crate_TL_Egg_h0.XBF`, `Crate_GU_NIAB_h0.XBF`) in both Original and HD modes, fixed `Size=2` preplaced crate 2&times;2 center alignment (`(gx+1, gz+1) * 32`), and added backwards-compatible `CRATEDEF` save/load metadata.
-- **Animated Deploy Cursor (`#144`):** Replaced static tiny badge arrows with a centered animated expanding green ripple + pulsing 4-corner arrow deploy cursor (and pulsing red prohibited sign for invalid MCV drops) modeled after retail `CU_Deploy_H0` / `CU_Cant_Deploy_H0`.
+### What's New in v0.7.12 (Alpha)
+- **Heighliner &amp; Campaign Visual / Gameplay Fixes (`#146`, `#148`–`#155`, `#157`):**
+  - **Tech Level Unlocked icons (`#146`):** All 96 Atreides, Harkonnen, and Ordos campaign Tech Level Unlocked icons now render cleanly.
+  - **Campaign defeat summary (`#148`):** Allied sub-factions fold into the player row and non-primary zero-stat rows are dropped so empty Atreides rows no longer receive a `VICTOR` badge on defeat.
+  - **Out-of-range retaliation (`#149`):** Isolated Idle/Guard units (e.g. `HKDevastator`) now retaliate and close distance against out-of-range attackers that their weapons can damage.
+  - **Lightning gates (`#150`):** `HLINLighGate` renders translucent scrolling double-sided retail electrical arcs in both Classic and HD modes (no opaque black box).
+  - **SE dock occlusion (`#151`):** `blackmapedge.tga` now renders as an opaque black occluder matching retail `#H1` clipping (note: the two lower hull/thruster fragments visible beyond the black strip are present in retail `#H1`'s `test.xbf` artwork itself).
+  - **Minimap incidental contacts (`#152`):** Explosive barrels and incidental/non-stat props no longer appear as hostile red contacts on the minimap.
+  - **Rank-3 Sniper stealth (`#153`):** `StealthedWhenStill` veterancy flag is parsed, applied on live promotion and `.oesave` / snapshot loads, and prevents hostile acquisition while cloaked.
+  - **HD Snipers idle motion (`#154`):** Keeps rigged HD infantry idle animations ticking during cutscenes/openings.
+  - **HD Deployed Kindjal tripod cannon (`#155`):** Hides the handheld weapon when deployed, renders the extracted tripod + heavy cannon properly aligned and grounded, and advances muzzle flash/tracer origin to the barrel tip.
+  - **Deployed auto-fire (`#157` + Cobra):** Deployed `ATKindjal`, `ORMortar`, and `ORKobra` automatically acquire and return fire even if loaded in `Order::Idle`.
+- **Air Defense, Artillery &amp; VFX Improvements (`#145`, ModDB 0.7.9 feedback):**
+  - **Air defense range circles (`#145`):** Added `HKADP` and `ORADP` range circles (and `ATADP` under Enhanced mode).
+  - **`ORADP` / `OREITS` flight height:** Uses retail `HeightOffset` (`130` / `125+` altitude) so AA Mines and Eyes in the Sky fly at or above Carryalls.
+  - **Inkvine catapult arc &amp; toxic pool:** High-angle inverse-distance trajectory (closer targets fire higher) plus scorch decal and bubbling green fumes on impact.
+- **Enhanced Options (disabled in Original mode &amp; LAN):**
+  - **Building HP Multiplier (`#147`):** Configurable `OE_BUILDING_HP_PCT` (`100` / `200` / `250` / `300%`) in **Settings &rarr; Enhanced** and Pause menu across all 7 locales.
+  - **Artillery Minimum Range (`OE_ARTILLERY_MIN_RANGE`):** Optional 4-tile deadzone for `ATMinotaurus`, `HKInkVine`, and deployed `ORKobra` (default OFF / Original).
+- **Mod Manager, Compendium &amp; HUD (`#156`, `#158`, ModDB 0.7.9 feedback):**
+  - **Non-blocking Mod Validator (`#156`):** Single-pass recursive loose-file index (`O(1)` lookups, ~13 ms on 500 sections) running on a background thread with live progress bar.
+  - **Compendium Buildings &amp; HD/Classic icon sync:** Added `ALL / UNITS / BUILDINGS` filter pills, 46 playable/buildable structures with `POWER` &amp; `UPGRADE` stats, and HD/Classic icon switching matching game art settings.
+  - **Crisper veterancy chevrons (`#158`):** Pixel-snapped symmetric filled V-quads with dark backing and guaranteed spacing at 100% UI scale (`1920x1080` and `1152x864`).
 
 > Full changelogs for earlier releases are available on the **[GitHub Releases](https://github.com/SirBaron/Emperor-Imperium-Edition/releases)** page.
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.7.11-Engine-win64.zip`** | Windows x64 Engine | `102.0 MiB` | `5758a00709155777…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.11/EmperorImperium-v0.7.11-Engine-win64.zip) |
-| **`EmperorImperium-v0.7.11-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.7 MiB` | `37716dbff2fe48a1…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.11/EmperorImperium-v0.7.11-Engine-linux-x86_64.tar.gz) |
-| **`EmperorImperium-v0.7-HD-Pack-1-Models.zip`** | Optional HD 3D Models (`v0.7`) | `73.0 MiB` | `401d82e0f769b5f2…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.11/EmperorImperium-v0.7-HD-Pack-1-Models.zip) |
-| **`EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (`v0.7`, DDS) | `521.3 MiB` | `499a069907f1acf7…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.11/EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip) |
-| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.11/SHA256SUMS.txt) |
+| **`EmperorImperium-v0.7.12-Engine-win64.zip`** | Windows x64 Engine | `102.0 MiB` | `6bbb228e45da4e0c…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.12/EmperorImperium-v0.7.12-Engine-win64.zip) |
+| **`EmperorImperium-v0.7.12-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.7 MiB` | `a16097cd7cfd87b8…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.12/EmperorImperium-v0.7.12-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.7-HD-Pack-1-Models.zip`** | Optional HD 3D Models (`v0.7`) | `73.0 MiB` | `401d82e0f769b5f2…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.12/EmperorImperium-v0.7-HD-Pack-1-Models.zip) |
+| **`EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (`v0.7`, DDS) | `521.3 MiB` | `499a069907f1acf7…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.12/EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip) |
+| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.12/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
