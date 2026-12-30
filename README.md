@@ -232,6 +232,7 @@ All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2*
 | **`EmperorImperium-v0.7.12-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `31.7 MiB` | `a16097cd7cfd87b8…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.12/EmperorImperium-v0.7.12-Engine-linux-x86_64.tar.gz) |
 | **`EmperorImperium-v0.7-HD-Pack-1-Models.zip`** | Optional HD 3D Models (`v0.7`) | `73.0 MiB` | `401d82e0f769b5f2…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.12/EmperorImperium-v0.7-HD-Pack-1-Models.zip) |
 | **`EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (`v0.7`, DDS) | `521.3 MiB` | `499a069907f1acf7…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.12/EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip) |
+| **`EmperorImperium-v0.7.12-Engine-macos-arm64-EXPERIMENTAL.zip`** | **⚠️ EXPERIMENTAL / UNTESTED** macOS Apple Silicon (`arm64`, macOS 15+, MoltenVK — not yet verified on real Mac hardware; see [`#33`](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/33)) | `59.3 MiB` | `3a2b601ea6eda61e…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.12/EmperorImperium-v0.7.12-Engine-macos-arm64-EXPERIMENTAL.zip) |
 | **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.7.12/SHA256SUMS.txt) |
 
 ### System Requirements

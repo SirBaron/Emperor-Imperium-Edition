@@ -2,3 +2,4 @@ a16097cd7cfd87b833fc4e1f56599ae7e7417bb8778f5186a111ff7232da3d4e  EmperorImperiu
 6bbb228e45da4e0c8351deaa623ff1b517703a96b4158089f5d27b398f5b9eeb  EmperorImperium-v0.7.12-Engine-win64.zip
 401d82e0f769b5f2f1ab1983f7814133390ad164f19e9fbf119d516d98e4cd8b  EmperorImperium-v0.7-HD-Pack-1-Models.zip
 499a069907f1acf747252f3ae287b04875d8c4419adb1a2e09524c9c24bb6c65  EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip
+3a2b601ea6eda61e4cab7915e23b6d2999815c3e69dbe96f00e3526e4ef70e53  EmperorImperium-v0.7.12-Engine-macos-arm64-EXPERIMENTAL.zip
