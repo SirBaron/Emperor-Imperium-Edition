@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Modding Hub — Emperor: Imperium Edition</title>
-  <meta name="description" content="Complete modding guide for Emperor: Imperium Edition v0.7.7: multi-mod stacking, mod.json, modern assets, hooks, and validator.">
+  <meta name="description" content="Complete modding &amp; map editor guide for Emperor: Imperium Edition v0.8.2: multi-mod stacking, modern assets, hooks, validator, and the 1024x1024 Map Editor Studio.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -24,14 +24,14 @@
       <a href="modding.html" class="nav-link active">Modding Hub</a>
       <a href="reference.html" class="nav-link">Key Reference</a>
       <a href="mods.html" class="nav-link">Starter Mods</a>
-        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" class="nav-cta" rel="noopener">v0.7.9 Alpha</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" class="nav-cta" rel="noopener">v0.8.2 Alpha</a>
       </nav>
     </div>
   </header>
   <main>
     <section class="page-head">
       <div class="container">
-        <span class="eyebrow">v0.7.7 Modding Overhaul</span>
+        <span class="eyebrow">v0.8.2 &middot; Modding &amp; Map Editor Studio</span>
         <h1>Modding Hub</h1>
         <p>Everything is non-destructive and lives outside your retail <code>DATA/</code> folder. Combine balance tweaks, custom units, modern Blender <code>.glb</code> models, loose <code>.wav</code>/<code>.mp3</code> SFX, AI tuning, and plain-text string overrides.</p>
       </div>
@@ -161,6 +161,46 @@ render.exe --validate-mod "C:\Games\Emperor\DATA" StarterNewUnit</pre></div>
           <li>Packed <code>MODEL*.RFH</code>, <code>3DDATA*.RFH</code>, <code>MAPS*.RFH</code>, <code>SFX/AUDIO.BAG</code>, <code>DIALOG/DIALOG.BAG</code>, and <code>MUSIC/music.bag</code> archives work seamlessly.</li>
           <li>All active mods in the stack are hashed in order into the LAN content hash so players cannot accidentally desync.</li>
         </ul>
+
+        <h2>10. Imperium Map Editor Studio (Up to <code>1024&times;1024</code>) <span class="pill pill-new">New in v0.8.2</span></h2>
+        <p>Build custom <strong>Imperium-only Skirmish maps</strong> (<code>64&times;64</code> to <code>1024&times;1024</code>) on Windows, Linux, and macOS with zero extra installs &mdash; launch <code>Emperor Map Editor.exe</code> / <code>.bat</code> / <code>.sh</code> / <code>.app</code> / <code>.command</code>.</p>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Retail-Grade Generator &amp; <code>&#x1F3B2; Random</code></h3>
+            <ul>
+              <li>6 continental canyon templates: <em>Balanced Basin</em>, <em>Mesa Fortress</em>, <em>Canyon Corridors</em>, <em>Open Dune Sea</em>, <em>Dual Ridge</em>, and <em>Star Fortress</em>.</li>
+              <li>All 4 biomes (<strong>Arrakis, Caladan, Giedi Prime, Heighliner</strong>), <code>2&ndash;8</code> players, <code>Square</code> lock, and live Rock %, Cliff Height, Spice, and Dune sliders.</li>
+              <li>Every seed produces a distinct, balanced multi-tier battlefield (<code>~45&ndash;60%</code> rock+cliff, <code>~230+ wu</code> relief, carved winding canyons).</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>2D + Live WebGL2 3D Viewport</h3>
+            <ul>
+              <li>Real retail terrain textures, smooth contoured off-grid cliffs, 5-tap real-time cast cliff shadows, crevice AO, and wind-blown sand drifts.</li>
+              <li>Sparse talus boulders &amp; outcrop clusters (<code>Clutter</code> toggle), atmospheric biome sky domes, and sleek tactical spawn/spice/object markers.</li>
+              <li>Orbit/pan/zoom/<code>WASD</code>+<code>QE</code> flycam with double-click 3D&rarr;2D sync.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Sculpting, Prefabs &amp; 1-Click Auto-Fix</h3>
+            <ul>
+              <li>10 interpolated brushes, 5 falloff curves, <code>Terrace</code>, <code>Erode</code>, <code>Ramp</code> (live slope readout + <code>Shift+Drag</code> swap), and <strong>6 rotatable Dune prefabs</strong> (incl. 2-tier <em>Fortress Mesa</em>).</li>
+              <li><code>Select/Move/Rotate</code> Entity Inspector, <code>Marquee</code> Copy/Paste/Flip/Flatten/Fill, live Symmetry &amp; whole-map Mirror/Rotate, 1-click Height Eyedropper, and chunked delta Undo/Redo.</li>
+              <li><strong>&#x26A1; Auto-Fix</strong> repairs borders, spawn pads, steep ramps, isolated spawns/blooms, and missing spice in one click.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Native Export, Sharing &amp; Playtest</h3>
+            <ul>
+              <li>Saves directly into <strong><code>Maps/&lt;MapName&gt;/</code></strong> and auto-appears under <strong>Skirmish &rarr; Custom Maps</strong> (gold <code>XL</code> badge above <code>256&times;256</code>).</li>
+              <li>Runs the engine&rsquo;s real cliff finishing (<code>smooth_cliffs</code>, <code>rock_faces.refine</code>, <code>rock_faces.ledges</code>, <code>cliff_debris</code>) and bakes artist <code>test.cpt</code> shadows, AO, sand drifts, and spice halos.</li>
+              <li>Map Manager with live <code>160&times;160</code> thumbnails, drag-and-drop <code>.ZIP</code> import/export, retail map import, Heightmap PNG import/export, and 1-click <strong>&#x25B6; Playtest</strong>.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout ok">
+          <strong>Tip:</strong> Custom maps larger than <code>256&times;256</code> are exclusive to <em>Emperor: Imperium Edition</em> (the original 2001 <code>Game.exe</code> cannot load them). Share maps cleanly as single <code>.ZIP</code> files containing <code>test.xbf</code>, <code>test.cpt</code>, <code>map.inf</code>, and <code>test.lit</code>.
+        </div>
       </div>
     </section>
   </main>

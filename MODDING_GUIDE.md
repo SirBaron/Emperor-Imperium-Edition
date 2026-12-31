@@ -192,3 +192,31 @@ Package `Mods/<ModName>/` as a `.zip` containing **only your own modified files*
 - **Built-In Mod Validator:** Run in-game (**Mods → Validate Mod**) or headless CLI (`render --validate-mod DATA_DIR MOD_NAME_OR_PATH`, exits `0` on PASS / `1` on ERROR).
 - **Mod Sandbox Mode:** Toggle **SANDBOX** in Skirmish Rules (or `--sandbox` / `OE_SANDBOX=1`) for ≥ 500,000 credits, 10× build speed, and `F6` (reveal map), `F7` (instant build), `F8` (spawn unit).
 - **Starter Templates:** [`mods/StarterBalance/`](mods/StarterBalance/) ([zip](mods/StarterBalance-Mod.zip)), [`mods/StarterNewUnit/`](mods/StarterNewUnit/) ([zip](mods/StarterNewUnit-Mod.zip)), and [`mods/TacticalRebalance/`](mods/TacticalRebalance/) ([zip](mods/TacticalRebalance-Mod.zip)).
+
+---
+
+## 8. Imperium Map Editor Studio (`v0.8.2` — Maps up to `1024×1024`)
+
+Create, edit, import, share, and playtest custom **Imperium-only Skirmish maps** (`64×64` up to `1024×1024`) on **Windows, Linux, and macOS** — zero extra dependencies required.
+
+### Launching the Editor
+- **Windows:** `Emperor Map Editor.exe` *(or `Emperor Map Editor.bat`)*
+- **Linux:** `Emperor Map Editor.sh`
+- **macOS:** `Emperor Map Editor.app` *(or `Emperor Map Editor.command`)*
+
+### Drop-In Custom Maps (`Maps/<MapName>/`)
+Saving a map in the editor writes directly into **`Maps/<MapName>/`** containing:
+- `test.xbf` — Smooth contoured off-grid terrain mesh, retail cliff finishing (`smooth_cliffs`, `rock_faces.refine`, `rock_faces.ledges`), baked `cliff_debris` talus boulders &amp; clutter stones, spawns, spice blooms, and objects
+- `test.cpt` — Artist-baked overlay (`≤ 2048×2048`, DXT3) with biome-calibrated directional sun shadows, crevice AO, wind-blown sand drifts, mineral rock weathering, worn ramp tracks, and terracotta spice halos (open flat sunlit sand stays transparent for HD dune ripples)
+- `map.inf` — `WIDTH`, `HEIGHT`, `PLAYERS`
+- `test.lit` — Sun vector &amp; terrain/model ambient/diffuse lighting
+
+Any folder with `test.xbf` inside `Maps/` is **automatically listed in Skirmish → Custom Maps** (no `#M` prefix or mod activation needed; maps larger than `256×256` show a gold **`XL`** badge).
+
+### Key Studio Features
+- **Instant 1-Click `🎲 Random` &amp; Seed Generator:** 6 continental canyon templates (`Balanced Basin`, `Mesa Fortress`, `Canyon Corridors`, `Open Dune Sea`, `Dual Ridge`, `Star Fortress`) across **Arrakis, Caladan, Giedi Prime, and Heighliner**, `64×64`..`1024×1024`, `2–8` players, `Square` lock, Rock %, Cliff Height, Spice, and Dune sliders. Seeds are preserved when reopening `New / Gen` so you can tweak sliders on the exact same layout.
+- **2D + Live WebGL2 3D Preview:** Real retail textures (with procedural fallback if `DATA/` is absent), smooth contoured cliffs, real-time 5-tap cast cliff shadows, crevice AO, wind-blown sand drifts, sparse talus &amp; outcrop clusters (`Clutter` toggle), atmospheric sky dome, and sleek tactical ground rings/chevrons.
+- **Pro Sculpting &amp; Prefabs:** Continuous interpolated brushes, 5 falloff curves (`Smooth`, `Linear`, `Sharp`, `Plateau`, `Dome`), `Terrace`, `Erode`, `Ramp` (with live slope warning + `Shift+Drag` height swap), **6 rotatable Dune prefabs** (including a 2-tier `Fortress Mesa`), `Marquee` Copy/Paste/Flip/Flatten/Fill (including objects &amp; blooms), `Select/Move/Rotate` Entity Inspector (`Flatten Rock Pad Here`), 1-click Height Eyedropper, `GROUND TINT` painter, live Symmetry &amp; whole-map Mirror/Rotate, and chunked delta Undo/Redo.
+- **1-Click `⚡ Auto-Fix`, Validator &amp; Sharing:** Automatically repairs missing `MapEdge` borders, blocked/border spawns, missing buildable rock pads, steep ramps, isolated spawns/blooms (via BFS pathfinding), and missing spice blooms. Export/import shareable **`.ZIP`** packages (drag-and-drop supported), import retail maps as editable starting points, or click **▶ Playtest** to save &amp; launch straight into Emperor.
+
+> **Note:** Imperium-only maps (especially `>256×256`) are designed specifically for *Emperor: Imperium Edition* and will not load in the original 2001 `Game.exe`.
