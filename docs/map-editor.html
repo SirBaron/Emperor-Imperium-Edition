@@ -25,7 +25,7 @@
       <a href="modding.html" class="nav-link">Modding Hub</a>
       <a href="reference.html" class="nav-link">Key Reference</a>
       <a href="mods.html" class="nav-link">Starter Mods</a>
-        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" class="nav-cta" rel="noopener">v0.8.3 Alpha</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" class="nav-cta" rel="noopener">v0.8.4 Alpha</a>
       </nav>
     </div>
   </header>
@@ -52,11 +52,11 @@
             </ul>
           </li>
           <li><strong>Click &#x1F3B2; Random</strong> for an instant map, or <strong>New / Gen</strong> to choose the layout, size, and players yourself.</li>
-          <li><strong>Change what you like</strong> with the tools on the left. Switch between <strong>2D</strong>, <strong>Split</strong>, and <strong>3D</strong> at the top.</li>
-          <li><strong>Click &#x26A1; Auto-Fix</strong>, then check that <strong>Validate</strong> says OK.</li>
+          <li><strong>Change what you like</strong> with the tools on the left. You edit in the <strong>2D</strong> view; <strong>Split</strong> and <strong>3D</strong> at the top show the result.</li>
+          <li><strong>Click &#x26A1; Auto-Fix</strong>, then check that <strong>Validate</strong> says OK. If it says OLD, the map has changed since the last check: click it again.</li>
           <li><strong>Click Save Map</strong>, or <strong>&#x25B6; Playtest</strong> to save and start it in the game.</li>
         </ol>
-        <div class="callout"><strong>Where is my map?</strong> In <code>Maps/&lt;MapName&gt;/</code> in your game folder. It appears by itself under <strong>Skirmish &rarr; Custom Maps</strong>. Playtest needs your original game <code>DATA/</code> folder.</div>
+        <div class="callout"><strong>Where is my map?</strong> In <code>Maps/&lt;MapName&gt;/</code> in your game folder. It appears by itself under <strong>Skirmish &rarr; Custom Maps</strong>. Playtest needs your original game <code>DATA/</code> folder. If a map with that name already exists, the editor asks before replacing it.</div>
 
         <h2>2. Generating a Map</h2>
         <div class="grid-2">
@@ -71,10 +71,12 @@
               <li><strong>Dual Ridge:</strong> two long ridges with three passes</li>
               <li><strong>Star Fortress:</strong> a star-shaped citadel with spice valleys</li>
             </ul>
-            <p>Then set the size, 2 to 8 players, the world (Arrakis, Caladan, Giedi Prime, or Heighliner), and the sliders for rock, cliff height, spice, and dunes.</p>
+            <p>Then set the size, the players (2, 4, 6, or 8), the world (Arrakis, Caladan, Giedi Prime, or Heighliner), and the sliders for rock, cliff height, spice, and dunes.</p>
+            <p>Each world has its own look: Caladan maps, for example, get rivers and bridges.</p>
           </div>
         </div>
-        <p>The <strong>seed</strong> decides the exact shape. Keep it and move a slider to vary the same map, or press the dice for a new one. <strong>Blank Flat Map</strong> starts from nothing.</p>
+        <p>The <strong>seed</strong> decides the exact shape. Keep it and move a slider to vary the same map, or press the dice for a new one. <strong>Blank Flat Map</strong> gives you flat ground with the starting points already placed.</p>
+        <p>For an ice map, pick <strong>Draconis IV</strong> under <strong>Biome &amp; Lighting</strong> on the right. The generator cannot make one yet, so start from a blank map.</p>
 
         <h2>3. Shaping the Land</h2>
         <div class="table-wrap">
@@ -93,7 +95,7 @@
         </div>
 
         <p>Brush size, strength, and shape are on the right. <strong>Prefab Stamps</strong> place finished pieces such as a Base Plateau, Fortress Mesa, or Spice Crater.</p>
-        <p>For a fair map, turn on <strong>Symmetry</strong> on the right. Your strokes and placed objects are then copied to every side. <strong>Tools</strong> at the top can mirror a whole finished map.</p>
+        <p>For a fair map, turn on <strong>Symmetry</strong> on the right. Your strokes and placed objects are then copied to every side. <strong>Tools</strong> at the top can mirror a whole finished map, and also <strong>Rename</strong> or <strong>Resize</strong> it.</p>
 
         <h2>4. Surfaces: Where Units Can Go</h2>
         <div class="table-wrap">
@@ -116,22 +118,24 @@
         <h2>5. Starts, Spice, and Objects</h2>
         <ul>
           <li><strong>Spawn:</strong> one starting point per player, 2 to 8. Give each a good patch of Rock Build.</li>
-          <li><strong>Spice:</strong> places a spice bloom. Put some within reach of every base.</li>
-          <li><strong>Place Object:</strong> adds structures and props from a searchable list.</li>
+          <li><strong>Paint Field:</strong> paints the spice that is there when the game starts. It only sticks to Sand and Dust Bowl. Put some within reach of every base. Without any field, the game scatters patches of its own.</li>
+          <li><strong>Spice Bloom:</strong> marks a spot where new spice erupts during the game.</li>
+          <li><strong>Object:</strong> adds props from a searchable list. In Skirmish the game shows only neutral decoration such as trees, birds, and pumpjacks. The rest are marked &ldquo;not in Skirmish&rdquo;.</li>
         </ul>
-        <p>Use <strong>Select</strong> (<code>V</code>) to move or turn anything you placed. Right-click removes the nearest object. <strong>Flatten Rock Pad Here</strong> makes building ground around a selected start.</p>
+        <p>Use <strong>Select</strong> (<code>V</code>) to move anything you placed. Objects can also be turned to face north, east, south, or west. Right-click removes the nearest object. <strong>Flatten Rock Pad Here</strong> makes building ground around a selected start.</p>
+        <div class="callout"><strong>No spice off Arrakis.</strong> Maps on Caladan, Draconis IV, Giedi Prime, and the Heighliner have no spice, so the spice tools are switched off there. Every player with a building gets a cash delivery every few minutes instead of using refineries and harvesters.</div>
 
         <h2>6. Checking and Sharing</h2>
         <ul>
           <li><strong>Validate</strong> looks for problems such as blocked or cut-off starts, missing building ground, and ramps that are too steep.</li>
-          <li><strong>&#x26A1; Auto-Fix</strong> repairs common problems. You can undo it.</li>
+          <li><strong>&#x26A1; Auto-Fix</strong> repairs common problems and lists what it changed. You can undo it.</li>
           <li><strong>.ZIP</strong> exports your map as one file to share. To install someone else&rsquo;s, use <strong>Open &rarr; Import .ZIP</strong>.</li>
-          <li><strong>Open &rarr; Retail Maps</strong> lets you start from one of the original maps.</li>
+          <li><strong>Open &rarr; Retail Maps</strong> lets you start from one of the original maps. Parts you do not touch stay exactly as they were. Resizing it or changing its world rebuilds all of its terrain.</li>
         </ul>
         <div class="callout warn">Maps made here work in <em>Emperor: Imperium Edition</em> only, not in the original 2001 game.</div>
 
         <h2>7. Shortcuts</h2>
-        <div class="card media-card"><img src="media/editor_3d.jpg" alt="Full 3D view of a generated Arrakis map"></div>
+        <div class="card media-card"><img src="media/editor_3d.jpg" alt="Full 3D view of a generated Caladan map with rivers and bridges"></div>
         <div class="table-wrap">
           <table>
             <thead><tr><th>Key</th><th>Action</th></tr></thead>
@@ -139,7 +143,7 @@
               <tr><td><code>V</code> / <code>M</code> / <code>P</code></td><td>Select / Marquee / Prefab stamp</td></tr>
               <tr><td><code>T</code> / <code>E</code></td><td>Paint / erase ground tint</td></tr>
               <tr><td><code>[</code> / <code>]</code></td><td>Smaller / larger brush</td></tr>
-              <tr><td><code>R</code> / <code>Shift+R</code></td><td>Turn the prefab by 45&deg; / 15&deg;</td></tr>
+              <tr><td><code>R</code> / <code>Shift+R</code></td><td>Turn the prefab by 45&deg; / 15&deg;. <code>R</code> also gives a selected object a quarter turn.</td></tr>
               <tr><td><code>Alt+Click</code></td><td>Pick up the height under the cursor</td></tr>
               <tr><td><code>Space</code> or middle mouse</td><td>Move around the 2D map</td></tr>
               <tr><td><code>F</code></td><td>Fit the map to the window</td></tr>
