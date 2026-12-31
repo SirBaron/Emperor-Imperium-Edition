@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Map Editor Guide — Emperor: Imperium Edition</title>
+  <meta name="description" content="How to make, test, and share Skirmish maps with the Map Editor in Emperor: Imperium Edition.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>
+          <strong>IMPERIUM EDITION</strong>
+          <small>Modding &amp; Docs Hub</small>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="site-nav" aria-label="Primary">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="guides.html" class="nav-link">Player Guide</a>
+      <a href="map-editor.html" class="nav-link active">Map Editor</a>
+      <a href="modding.html" class="nav-link">Modding Hub</a>
+      <a href="reference.html" class="nav-link">Key Reference</a>
+      <a href="mods.html" class="nav-link">Starter Mods</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" class="nav-cta" rel="noopener">v0.8.3 Alpha</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <span class="eyebrow">Map Editor Studio</span>
+        <h1>Map Editor Guide</h1>
+        <p>Make your own Skirmish maps, from 64&times;64 duels to 1024&times;1024 battlefields. The editor comes with the game on Windows, Linux, and macOS.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card media-card"><img src="media/editor_split.jpg" alt="Map Editor with the 2D map on the left and the live 3D view on the right"></div>
+
+        <h2>1. Your First Map in Five Steps</h2>
+        <ol>
+          <li><strong>Open the editor</strong> from your game folder. It runs in your web browser, but everything stays on your own computer.
+            <ul>
+              <li>Windows: <code>Emperor Map Editor.exe</code> (or <code>.bat</code>)</li>
+              <li>Linux: <code>Emperor Map Editor.sh</code></li>
+              <li>macOS: <code>Emperor Map Editor.app</code> (or <code>.command</code>)</li>
+            </ul>
+          </li>
+          <li><strong>Click &#x1F3B2; Random</strong> for an instant map, or <strong>New / Gen</strong> to choose the layout, size, and players yourself.</li>
+          <li><strong>Change what you like</strong> with the tools on the left. Switch between <strong>2D</strong>, <strong>Split</strong>, and <strong>3D</strong> at the top.</li>
+          <li><strong>Click &#x26A1; Auto-Fix</strong>, then check that <strong>Validate</strong> says OK.</li>
+          <li><strong>Click Save Map</strong>, or <strong>&#x25B6; Playtest</strong> to save and start it in the game.</li>
+        </ol>
+        <div class="callout"><strong>Where is my map?</strong> In <code>Maps/&lt;MapName&gt;/</code> in your game folder. It appears by itself under <strong>Skirmish &rarr; Custom Maps</strong>. Playtest needs your original game <code>DATA/</code> folder.</div>
+
+        <h2>2. Generating a Map</h2>
+        <div class="grid-2">
+          <div class="card media-card"><img src="media/editor_generator.jpg" alt="The New / Generate window with six layouts and sliders"></div>
+          <div>
+            <p>Pick one of six layouts:</p>
+            <ul>
+              <li><strong>Balanced Basin:</strong> raised bases around a central spice basin</li>
+              <li><strong>Mesa Fortress:</strong> a central rock citadel with four ramps</li>
+              <li><strong>Canyon Corridors:</strong> high ridges and tight choke points</li>
+              <li><strong>Open Dune Sea:</strong> open sand for fast vehicle battles</li>
+              <li><strong>Dual Ridge:</strong> two long ridges with three passes</li>
+              <li><strong>Star Fortress:</strong> a star-shaped citadel with spice valleys</li>
+            </ul>
+            <p>Then set the size, 2 to 8 players, the world (Arrakis, Caladan, Giedi Prime, or Heighliner), and the sliders for rock, cliff height, spice, and dunes.</p>
+          </div>
+        </div>
+        <p>The <strong>seed</strong> decides the exact shape. Keep it and move a slider to vary the same map, or press the dice for a new one. <strong>Blank Flat Map</strong> starts from nothing.</p>
+
+        <h2>3. Shaping the Land</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Tool</th><th>What it does</th></tr></thead>
+            <tbody>
+              <tr><td><code>1</code> Raise, <code>2</code> Lower</td><td>Push the ground up or down</td></tr>
+              <tr><td><code>3</code> Flatten</td><td>Level the ground to the target height</td></tr>
+              <tr><td><code>4</code> Smooth</td><td>Soften bumps</td></tr>
+              <tr><td><code>5</code> Mesa</td><td>Raise a flat rock plateau with cliffs</td></tr>
+              <tr><td><code>6</code> Ramp</td><td>Drag from A to B for a drivable slope. Hold <code>Shift</code> to reverse it.</td></tr>
+              <tr><td><code>7</code> Dunes, <code>8</code> Canyon</td><td>Wind-shaped dunes, or a carved trench</td></tr>
+              <tr><td><code>9</code> Terrace, <code>0</code> Erode</td><td>Stepped ridges, or natural weathering</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>Brush size, strength, and shape are on the right. <strong>Prefab Stamps</strong> place finished pieces such as a Base Plateau, Fortress Mesa, or Spice Crater.</p>
+        <p>For a fair map, turn on <strong>Symmetry</strong> on the right. Your strokes and placed objects are then copied to every side. <strong>Tools</strong> at the top can mirror a whole finished map.</p>
+
+        <h2>4. Surfaces: Where Units Can Go</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Surface</th><th>Effect in the game</th></tr></thead>
+            <tbody>
+              <tr><td>Sand</td><td>Open ground for vehicles, harvesters, and spice. No building.</td></tr>
+              <tr><td>Rock Build</td><td>The only ground you can build a base on</td></tr>
+              <tr><td>No-Build Rock</td><td>Units can cross it, but not build</td></tr>
+              <tr><td>Infantry Rock</td><td>Only infantry can enter</td></tr>
+              <tr><td>Dust Bowl</td><td>Slows movement slightly</td></tr>
+              <tr><td>Ramp Tile</td><td>Lets units climb between levels</td></tr>
+              <tr><td>Cliff, Map Edge</td><td>Blocks everything</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p><strong>Auto-Cliffs</strong> marks steep slopes as cliffs for you, and <strong>Border</strong> adds the map edge the game needs.</p>
+
+        <h2>5. Starts, Spice, and Objects</h2>
+        <ul>
+          <li><strong>Spawn:</strong> one starting point per player, 2 to 8. Give each a good patch of Rock Build.</li>
+          <li><strong>Spice:</strong> places a spice bloom. Put some within reach of every base.</li>
+          <li><strong>Place Object:</strong> adds structures and props from a searchable list.</li>
+        </ul>
+        <p>Use <strong>Select</strong> (<code>V</code>) to move or turn anything you placed. Right-click removes the nearest object. <strong>Flatten Rock Pad Here</strong> makes building ground around a selected start.</p>
+
+        <h2>6. Checking and Sharing</h2>
+        <ul>
+          <li><strong>Validate</strong> looks for problems such as blocked or cut-off starts, missing building ground, and ramps that are too steep.</li>
+          <li><strong>&#x26A1; Auto-Fix</strong> repairs common problems. You can undo it.</li>
+          <li><strong>.ZIP</strong> exports your map as one file to share. To install someone else&rsquo;s, use <strong>Open &rarr; Import .ZIP</strong>.</li>
+          <li><strong>Open &rarr; Retail Maps</strong> lets you start from one of the original maps.</li>
+        </ul>
+        <div class="callout warn">Maps made here work in <em>Emperor: Imperium Edition</em> only, not in the original 2001 game.</div>
+
+        <h2>7. Shortcuts</h2>
+        <div class="card media-card"><img src="media/editor_3d.jpg" alt="Full 3D view of a generated Arrakis map"></div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Key</th><th>Action</th></tr></thead>
+            <tbody>
+              <tr><td><code>V</code> / <code>M</code> / <code>P</code></td><td>Select / Marquee / Prefab stamp</td></tr>
+              <tr><td><code>T</code> / <code>E</code></td><td>Paint / erase ground tint</td></tr>
+              <tr><td><code>[</code> / <code>]</code></td><td>Smaller / larger brush</td></tr>
+              <tr><td><code>R</code> / <code>Shift+R</code></td><td>Turn the prefab by 45&deg; / 15&deg;</td></tr>
+              <tr><td><code>Alt+Click</code></td><td>Pick up the height under the cursor</td></tr>
+              <tr><td><code>Space</code> or middle mouse</td><td>Move around the 2D map</td></tr>
+              <tr><td><code>F</code></td><td>Fit the map to the window</td></tr>
+              <tr><td><code>W A S D</code>, <code>Q</code> / <code>E</code></td><td>Fly in the 3D view, down / up</td></tr>
+              <tr><td><code>Ctrl+Z</code> / <code>Ctrl+Y</code></td><td>Undo / redo</td></tr>
+              <tr><td><code>Ctrl+C</code> / <code>Ctrl+V</code></td><td>Copy / paste the marquee area</td></tr>
+              <tr><td><code>Ctrl+S</code></td><td>Save the map</td></tr>
+              <tr><td><code>?</code></td><td>Show all shortcuts in the editor</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Emperor: Imperium Edition</strong> &middot; Native 64-bit C++ &amp; Vulkan 1.2 Engine Remaster<br>
+        <span class="muted">Zero copyrighted retail assets redistributed. Requires your own copy of <em>Emperor: Battle for Dune</em> (2001).</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition" rel="noopener">GitHub Repo</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest" rel="noopener">Releases</a>
+        <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues" rel="noopener">Issues</a>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
