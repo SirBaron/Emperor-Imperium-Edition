@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.8_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.8 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.8.1_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.8.1 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%2C_LINUX_%26_MACOS-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows and Linux x64"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.2-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.2"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.8 Alpha)</strong></a> &bull; <a href="https://sirbaron.github.io/Emperor-Imperium-Edition/"><strong>Docs &amp; Modding Website</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.8.1 Alpha)</strong></a> &bull; <a href="https://sirbaron.github.io/Emperor-Imperium-Edition/"><strong>Docs &amp; Modding Website</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
@@ -26,7 +26,7 @@
   &nbsp;&middot;&nbsp;
   <a href="#modding"><strong>Modding</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="#v08-release-packages--checksums"><strong>Checksums</strong></a>
+  <a href="#v081-release-packages--checksums"><strong>Checksums</strong></a>
 </p>
 
 <p align="center">
@@ -143,7 +143,7 @@ Pick your worm under *Settings &rarr; Enhanced &rarr; Sandworm model*:
 ## Quick Start &amp; Installation
 
 ### Option 1 &mdash; One-Click Setup from Physical CDs 1&ndash;4 or `.iso` / `.bin` Files (No `Setup.exe`!)
-1. Extract **`EmperorImperium-v0.8-Engine-win64.zip`** (Windows) or **`EmperorImperium-v0.8-Engine-linux-x86_64.tar.gz`** (Linux) anywhere you like.
+1. Extract **`EmperorImperium-v0.8.1-Engine-win64.zip`** (Windows), **`EmperorImperium-v0.8.1-Engine-linux-x86_64.tar.gz`** (Linux), or **`EmperorImperium-v0.8.1-Engine-macos-arm64.zip`** (macOS Apple Silicon) anywhere you like.
 2. Double-click **`Play Emperor Imperium Edition.exe`** (Windows) or **`Emperor Imperium Edition.sh`** (Linux).
 3. When prompted, choose **Extract from CDs / ISOs**, then select your folder of `.iso`/`.bin` files, individual images, or optical drive (`D:\` / `/run/media/...`).
 4. A live progress bar unpacks **CD 1 (Install)** and guides you through swapping **CD 2 (Atreides)**, **CD 3 (Harkonnen)**, and **CD 4 (Ordos)** &mdash; then launches straight into the game!
@@ -196,28 +196,26 @@ Starting in **v0.7.1**, drop classic *Emperor: Battle for Dune* (2001) mods dire
 
 ---
 
-## v0.8 Release Packages &amp; Checksums
+## v0.8.1 Release Packages &amp; Checksums
 
-All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** remains at **`v0.7`** (no art pack changes in `v0.8`).
+All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** remains at **`v0.7`** (no art pack changes in `v0.8.1`).
 
-### What's New in v0.8 (Alpha)
-- **30-Round Campaign & Engine Fidelity Audit (~750+ Fixes) + Round 31 Final Gate:** Full campaign parity across placements, 229/229 retail `.tok` scripts, AI, FMVs, worms, win/lose/retreat triggers, full unit roster (AT/HK/OR + all 5 subhouses), buildings, economy, skirmish, Conquest/House War, LAN co-op hardening, `narrow gap: 12/12` pathfinding fix (both Original 2001 & Enhanced), modding/RFD security, and `OECB1..11`/`.oesave`/`.oecamp` save compatibility.
-- **Massive Exact-Picture Performance & Resource Overhaul (5 Specialist Audits):** Restored hardware Early-Z / Hi-Z / Apple M1 TBDR HSR on opaque draws, eliminated up to 66 MB/frame of 4K VRAM copies, transient/memoryless 4× MSAA on Apple Silicon, `ao.comp`/`fxaa.comp`/`temporal.comp` & spotlight shader optimizations, `R8_UNORM` dirty-rect fog, WC PCIe readback fix, selection-ring/VFX perspective fixes, RLE 5×7 HUD text, incremental sim compaction & spatial splash queries, zero-copy MP3 + voice-outer audio mixer, HD terrain RAM/VRAM cleanup, and paused/minimized/menu GPU power throttling.
-- **Perspective (Original) vs Orthographic Camera Toggle (`#161`):** 40° Perspective camera default with live switch under **Settings &rarr; Controls** (including Action Camera inset support).
-- **Redesigned Spacious Victory / Defeat Screen (`#162`):** Enlarged `1380×936` (scaled) summary panel, thicker glossy bars, large winning-House crest medallions with slow color-matched shine sweeps, unmistakable `YOU WON / YOU LOST — HOUSE <X> VICTORIOUS` callouts (8 languages), accurate ally/hostile colors, and `(ALLY)` / `VICTOR` / `DEFEATED` badges.
-- **Campaign Intro FMV & SteamOS Fix (`#160`):** Fixed swapped Ordos/Harkonnen intro FMVs, 5.9× faster HD terrain loading, and Linux/SteamOS `DT_RPATH` loading.
-- **Native macOS Apple Silicon (`#33`):** Community-verified on M1 MacBook Pro — added `-mcpu=apple-m1` tuning, fixed `Patch-1.09/` v1.09 detection in `launch.py`, and fixed updater symlink/`+x` preservation.
+### What's New in v0.8.1 (Alpha)
+- **Fixed Empty Settings Menu on Non-English Languages (`#163`):** Fixed a bug where translating internal settings group/submenu keys caused 5/6 tabs (and all 6/6 tabs in Polish) to display *"NO OPTIONS IN THIS SECTION"* in German, French, Spanish, Italian, Portuguese, Polish, and Dutch. Internal group & submenu IDs now remain canonical while the UI displays localized headers, labels, choices, submenu counts (`OPTIONEN`), and `Back to` / empty-state messages across **all 8 languages**.
+- **Full 8-Language Translation Audit:** Added all 10 newly renamed setting strings (`Free radar from start`, `Artillery minimum range`, etc.) to both the main menu and in-game pause Settings across all 7 non-English languages (`de`, `fr`, `es`, `it`, `pt`, `pl`, `nl`).
+- **Cross-Platform Map Editor (Linux, Windows & macOS — Imperium Maps up to `1024×1024`!):** Built-in zero-extra-dependency Canvas2D + WebGL2 3D Map Editor (`Emperor Map Editor.exe` / `.bat` / `.sh` / `.app` / `.command`) with full sculpt/surface/ramp/CPT tint/spawn/spice/object tools, symmetry, undo/redo, 4-template/4-biome procedural generator, retail map import, `.zip` export/import, live walkability/BFS validator, organic rock-plateau mottling & transparent sand for HD ripples, and 1-click **Playtest in Emperor**.
+- **Drop-In Custom `Maps/` Auto-Discovery & `1024×1024` Engine Support:** Drop any custom map folder into `Maps/<MapName>/` (no `#M` prefix or mod activation required) to have it automatically appear in Skirmish with an **`XL`** badge (`>256`). Upgraded engine overlay scaling (`≤2048×2048` VRAM), dynamic `fogSide` (`256/512/1024`), shader `paintScale`, radar downsampling, and A* expansion cap (`49152`) while staying 100% bit-identical on retail `≤256×256` maps.
 
-> Full changelogs for earlier releases are available on the **[GitHub Releases](https://github.com/SirBaron/Emperor-Imperium-Edition/releases)** page.
+> Full changelogs for earlier releases (including the 30-round `v0.8` audit) are available on the **[GitHub Releases](https://github.com/SirBaron/Emperor-Imperium-Edition/releases)** page.
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.8-Engine-win64.zip`** | Windows x64 Engine | `102.3 MiB` | `209112cb155c511e…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8/EmperorImperium-v0.8-Engine-win64.zip) |
-| **`EmperorImperium-v0.8-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `32.1 MiB` | `f2f4761dba2d23e0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8/EmperorImperium-v0.8-Engine-linux-x86_64.tar.gz) |
-| **`EmperorImperium-v0.7-HD-Pack-1-Models.zip`** | Optional HD 3D Models (`v0.7`) | `73.0 MiB` | `401d82e0f769b5f2…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8/EmperorImperium-v0.7-HD-Pack-1-Models.zip) |
-| **`EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (`v0.7`, DDS) | `521.3 MiB` | `499a069907f1acf7…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8/EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip) |
-| **`EmperorImperium-v0.8-Engine-macos-arm64.zip`** | macOS Apple Silicon (`arm64`, MoltenVK — community-tested on M1 MacBook Pro; see [`#33`](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/33)) | `59.6 MiB` | `42063173dfa67264…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8/EmperorImperium-v0.8-Engine-macos-arm64.zip) |
-| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8/SHA256SUMS.txt) |
+| **`EmperorImperium-v0.8.1-Engine-win64.zip`** | Windows x64 Engine | `102.6 MiB` | `5ef3381d975d9e2f…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.1/EmperorImperium-v0.8.1-Engine-win64.zip) |
+| **`EmperorImperium-v0.8.1-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `32.1 MiB` | `a30169dae259edda…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.1/EmperorImperium-v0.8.1-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.7-HD-Pack-1-Models.zip`** | Optional HD 3D Models (`v0.7`) | `73.0 MiB` | `401d82e0f769b5f2…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.1/EmperorImperium-v0.7-HD-Pack-1-Models.zip) |
+| **`EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (`v0.7`, DDS) | `521.3 MiB` | `499a069907f1acf7…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.1/EmperorImperium-v0.7-HD-Pack-2-Textures-Part1.zip) |
+| **`EmperorImperium-v0.8.1-Engine-macos-arm64.zip`** | macOS Apple Silicon (`arm64`, MoltenVK — community-tested on M1 MacBook Pro; see [`#33`](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/33)) | `59.6 MiB` | `09bfc44e9021e14e…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.1/EmperorImperium-v0.8.1-Engine-macos-arm64.zip) |
+| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.1/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
