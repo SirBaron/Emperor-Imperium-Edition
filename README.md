@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.8.7_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.8.7 Alpha"></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RELEASE-v0.8.8_(ALPHA)-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Release v0.8.8 Alpha"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/PLATFORM-WINDOWS_%2C_LINUX_%2C_MACOS_%26_RISCV64-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Windows, Linux, macOS, and experimental RISC-V"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><img src="https://img.shields.io/badge/RENDERER-VULKAN_1.1+-d9a441?style=for-the-badge&amp;labelColor=120d08" alt="Vulkan 1.1+"></a>
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><img src="https://img.shields.io/badge/ISSUES-GITHUB_ISSUES-c88a2e?style=for-the-badge&amp;labelColor=120d08" alt="GitHub Issues"></a>
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.8.7 Alpha)</strong></a> &bull; <a href="https://sirbaron.github.io/Emperor-Imperium-Edition/"><strong>Docs &amp; Modding Website</strong></a>
+  <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/releases/latest"><strong>Download Latest Release (v0.8.8 Alpha)</strong></a> &bull; <a href="https://sirbaron.github.io/Emperor-Imperium-Edition/"><strong>Docs &amp; Modding Website</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://github.com/SirBaron/Emperor-Imperium-Edition/issues"><strong>Report Bugs / GitHub Issues</strong></a>
   &nbsp;&middot;&nbsp;
@@ -28,7 +28,9 @@
   &nbsp;&middot;&nbsp;
   <a href="#modding"><strong>Modding</strong></a>
   &nbsp;&middot;&nbsp;
-  <a href="#v087-release-packages--checksums"><strong>Checksums</strong></a>
+  <a href="Translations/"><strong>Translations</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="#v088-release-packages--checksums"><strong>Checksums</strong></a>
 </p>
 
 <p align="center">
@@ -207,32 +209,36 @@ Starting in **v0.7.1**, drop classic *Emperor: Battle for Dune* (2001) mods dire
 - **Audio &amp; maps:** Loads mod `SFX/AUDIO.BAG`, `DIALOG/DIALOG.BAG`, `MUSIC/music.bag`, `MAPS*.RFH`/`.RFD`, and loose `maps/<MapFolder>/test.xbf` maps.
 - **Enable a mod:** **Settings &rarr; Enhanced &rarr; Gameplay &amp; selection &rarr; Active mod (`Mods/`)**, or pass `--mod <ModName>` on the command line. Mod name and key files are mixed into the **LAN content hash** to prevent multiplayer desyncs.
 
-### Music &amp; Custom Art
+### Music, Custom Art &amp; Community Translations
 - **Custom Soundtrack:** Drop `.mp3` files into **`Overrides/Music/`**.
 - **Custom 3D Models &amp; Textures:** Mirror retail paths (`Units/`, `Buildings/`, `Textures/`) inside **`Overrides-HD/`**.
+- **Community Translations (`Translations/`):** Starting in **v0.8.8**, edit any loose UTF-8 file under **[`Translations/`](Translations/)** (`de.txt`, `fr.txt`, `es.txt`, `it.txt`, `pt.txt`, `pl.txt`, `nl.txt`, `en.txt`, or copy `template.txt` for a new language) using simple `English Key = Translated Text` format. Changes load live in-game (switch languages in Settings &rarr; Interface to reload). See [`Translations/README.txt`](Translations/README.txt) to submit edits via Pull Request or GitHub Issue!
 
 ---
 
-## v0.8.7 Release Packages &amp; Checksums
+## v0.8.8 Release Packages &amp; Checksums
 
-All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** remains at **`v0.8.4`** (unchanged &amp; fully compatible — existing HD Pack users only need the `v0.8.7` engine package).
+All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** remains at **`v0.8.4`** (unchanged &amp; fully compatible — existing HD Pack users only need the `v0.8.8` engine package).
 
-### What's New in v0.8.7 (Alpha)
-- **Display Monitor Selection ([`#175`](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/175)):** Added a **`Display monitor` / `Bildschirm`** (`OE_DISPLAY`) setting in both the main Settings menu and the in-game pause menu (`Auto (Primary)` preferring the `(0, 0)` primary display + live detected monitor names/resolutions). Windows now open on the selected display via `SDL_WINDOWPOS_CENTERED_DISPLAY` and move cleanly when changed live.
-- **Mouse Cursor Lock Option ([`#176`](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/176)):** Added a **`Lock mouse cursor` / `Mauszeiger im Fenster sperren`** (`OE_CURSOR_LOCK`) setting (`Fullscreen only` default, `Always`, `Off`) using `SDL_SetWindowMouseGrab` — confining the cursor for smooth edge-scrolling on multi-monitor setups and automatically releasing on focus loss, minimize, pause, or exit.
-- **German Umlauts &amp; European Retail Text Fix ([`#177`](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/177)):** Upgraded `decodeTextAuto()` and `decodeRetailText()` to decode UTF-16LE/BE (with surrogates), UTF-8, and Windows-1252 fallback to proper UTF-8 instead of stripping non-ASCII characters to `?` or spaces, fixing `ä`, `ö`, `ü`, `ß`, and European accented letters across briefings, cutscene subtitles, FMV subtitles, and tooltips. Also added a crisp 1-cell 5×7 **`ß`** glyph to the in-game HUD font (`AUßENPOSTEN`, `GROßEN`).
+### What's New in v0.8.8 (Alpha)
+- **Large Random Skirmish &amp; Map Editor Maps (`384`/`512`/`768`/`1024`):** Starting base plateaus now stay at authentic unit scale instead of inflating with map size, with mirrored neutral expansion rock plateaus and ramps (`M >= 320`), scaled ridge/dune/dust-bowl/rock-spire/boulder counts across huge theaters, and proportional spice/bloom distribution (`11` blooms on `512×512`, `21` on `768×768`, `24` on `1024×1024` Rich Spice).
+- **Eye in the Sky (`OREITS`) Falling Debris &amp; Saboteur Parachute:** Replaced instant/early detonation of `EITSBomb_B` with staggered gravity-assisted falls (`1.15s`–`1.55s`) dealing damage only on ground impact. Added tumbling burning 3D Ordos wreckage chunks with glowing ember undersides and smoke/ember trails, tuned Saboteur parachute descent to `2.0s` (`2.5` units/tick) with subtle pendulum sway, and prevented ground blast splash and ground-unit/turret targeting from killing the airborne Saboteur mid-descent.
+- **Sequential Building Upgrade Queue (Expanded mode):** Click upgrades in sequence (including distinct buildings and multi-level Refinery pads L1 + L2) to queue them automatically in FIFO order while preventing duplicate single-level faction-wide upgrades. Right-click cancels queued upgrades, sell/destroy/capture/undeploy purges queued entries, saves persist via `UPGQUEUE`, and HUD cards display `Q#` / `% +#` badges and tooltips. Classic 2001 single-upgrade rule is preserved when `expandedGameplay` is off.
+- **Harvester 5-Segment Circular Spice Ring:** Replaced the straight horizontal spice bar across Harvesters in Classic circular health-ring mode with a concentric 5-segment circular/elliptical ring outside the health ring, with dark empty troughs, crisp gaps, and progressive amber-orange fill clockwise from top.
+- **Localized Harkonnen/Ordos Intro Movie Swap Fix ([`#178`](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/178)):** Generalized the `HouseIntro` swap from English-only (`I00_F04E`/`I00_F05E`) to a language-agnostic prefix swap (`I00_F04*` ↔ `I00_F05*`) so German (`G`), French (`F`), and other localized retail editions play the right house intro.
+- **Loose Community Translation Files ([`Translations/`](Translations/)):** Added live-reloadable UTF-8 override files (`README.txt`, `template.txt`, `de`/`fr`/`es`/`it`/`pt`/`pl`/`nl.txt`) covering all **403** UI strings — bundled in every release package and mirrored here on GitHub for community PRs and issues.
 
 > Full changelogs for earlier releases are available on the **[GitHub Releases](https://github.com/SirBaron/Emperor-Imperium-Edition/releases)** page.
 
 | Package | Type | Size | SHA-256 Prefix | Download |
 | :--- | :--- | :---: | :--- | :---: |
-| **`EmperorImperium-v0.8.7-Engine-win64.zip`** | Windows x64 Engine | `103.0 MiB` | `ded362778d1ec9d0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.7/EmperorImperium-v0.8.7-Engine-win64.zip) |
-| **`EmperorImperium-v0.8.7-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `32.3 MiB` | `7abd808b10158fae…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.7/EmperorImperium-v0.8.7-Engine-linux-x86_64.tar.gz) |
-| **`EmperorImperium-v0.8.7-Engine-macos-arm64.zip`** | macOS Apple Silicon (`arm64`, MoltenVK — **experimental**; see [`#33`](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/33)) | `59.8 MiB` | `7fca4115db367e7f…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.7/EmperorImperium-v0.8.7-Engine-macos-arm64.zip) |
-| **`EmperorImperium-v0.8.7-Engine-linux-riscv64.tar.gz`** | Linux RISC-V (`riscv64` / `rv64gc` — **experimental**, untested on hardware; see [`#172`](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/172)) | `31.6 MiB` | `9799bef6d2cf763e…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.7/EmperorImperium-v0.8.7-Engine-linux-riscv64.tar.gz) |
+| **`EmperorImperium-v0.8.8-Engine-win64.zip`** | Windows x64 Engine | `103.1 MiB` | `5e91a274da9e3ff4…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.8/EmperorImperium-v0.8.8-Engine-win64.zip) |
+| **`EmperorImperium-v0.8.8-Engine-linux-x86_64.tar.gz`** | Linux x86\_64 Engine | `32.4 MiB` | `4fa6cd24eed73d18…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.8/EmperorImperium-v0.8.8-Engine-linux-x86_64.tar.gz) |
+| **`EmperorImperium-v0.8.8-Engine-macos-arm64.zip`** | macOS Apple Silicon (`arm64`, MoltenVK — **experimental**; see [`#33`](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/33)) | `59.9 MiB` | `36f7cc1d49b1f2db…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.8/EmperorImperium-v0.8.8-Engine-macos-arm64.zip) |
+| **`EmperorImperium-v0.8.8-Engine-linux-riscv64.tar.gz`** | Linux RISC-V (`riscv64` / `rv64gc` — **experimental**, untested on hardware; see [`#172`](https://github.com/SirBaron/Emperor-Imperium-Edition/issues/172)) | `31.6 MiB` | `a3edf1996a39b837…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.8/EmperorImperium-v0.8.8-Engine-linux-riscv64.tar.gz) |
 | **`EmperorImperium-v0.8.4-HD-Pack-1-Models.zip`** | Optional HD 3D Models (`v0.8.4`, unchanged) | `72.7 MiB` | `b93080386c5cfab0…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.4/EmperorImperium-v0.8.4-HD-Pack-1-Models.zip) |
 | **`EmperorImperium-v0.8.4-HD-Pack-2-Textures-Part1.zip`** | Optional HD Textures (`v0.8.4`, DDS, unchanged) | `517.5 MiB` | `71bd2944efa69e15…` | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.4/EmperorImperium-v0.8.4-HD-Pack-2-Textures-Part1.zip) |
-| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.7/SHA256SUMS.txt) |
+| **`SHA256SUMS.txt`** | Combined Release Checksums | `<1 KB` | &mdash; | [Download](https://github.com/SirBaron/Emperor-Imperium-Edition/releases/download/v0.8.8/SHA256SUMS.txt) |
 
 ### System Requirements
 - **Windows:** Windows 10/11 64-bit, Vulkan 1.2 capable GPU &amp; current driver. Everything else is bundled.
