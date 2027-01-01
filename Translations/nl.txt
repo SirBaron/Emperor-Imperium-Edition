@@ -424,3 +424,7 @@ Original 2001 (None) = Origineel 2001 (Geen)
 Minimum range (4 tiles) = Min. bereik (4 vakjes)
 Off (Original 2001) = Uit (Origineel 2001)
 On (Enhanced) = Aan (Verbeterd)
+Tactical pause hotkey = Toets: Tactische pauze
+Pause / Shift+P (Default) = Pause / Shift+P (Standaard)
+Spacebar = Spatiebalk
+Caps Lock = Caps Lock

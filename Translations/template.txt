@@ -424,3 +424,7 @@ Original 2001 (None) =
 Minimum range (4 tiles) =
 Off (Original 2001) =
 On (Enhanced) =
+Tactical pause hotkey =
+Pause / Shift+P (Default) =
+Spacebar =
+Caps Lock =

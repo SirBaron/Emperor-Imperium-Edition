@@ -424,3 +424,7 @@ Original 2001 (None) = Originale 2001 (Nessuna)
 Minimum range (4 tiles) = Gittata min. (4 celle)
 Off (Original 2001) = No (Originale 2001)
 On (Enhanced) = Sì (Migliorato)
+Tactical pause hotkey = Tasto: Pausa tattica
+Pause / Shift+P (Default) = Pausa / Maiusc+P (Predef.)
+Spacebar = Barra spaziatrice
+Caps Lock = Bloc Maiusc

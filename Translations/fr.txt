@@ -424,3 +424,7 @@ Original 2001 (None) = Original 2001 (Aucune)
 Minimum range (4 tiles) = Portée min. (4 cases)
 Off (Original 2001) = Désactivé (Original 2001)
 On (Enhanced) = Activé (Amélioré)
+Tactical pause hotkey = Touche : Pause tactique
+Pause / Shift+P (Default) = Pause / Maj+P (Par défaut)
+Spacebar = Barre espace
+Caps Lock = Verr. Maj

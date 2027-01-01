@@ -424,3 +424,7 @@ Original 2001 (None) = Original 2001 (Nenhum)
 Minimum range (4 tiles) = Alcance mín. (4 células)
 Off (Original 2001) = Desligado (Original 2001)
 On (Enhanced) = Ligado (Melhorado)
+Tactical pause hotkey = Tecla: Pausa tática
+Pause / Shift+P (Default) = Pausa / Shift+P (Predef.)
+Spacebar = Barra de espaço
+Caps Lock = Caps Lock
