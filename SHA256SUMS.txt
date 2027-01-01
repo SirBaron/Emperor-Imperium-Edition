@@ -1,6 +1,6 @@
-a1b477e959a4af45228ea2d34cfa9987586107545748457bcbc54b6aafc02b17  EmperorImperium-v0.8.4-Engine-linux-x86_64.tar.gz
-68e9146ced870e3f500a9202ad984a0d41ab2a7643e81baf83f2d39a22ca4694  EmperorImperium-v0.8.4-Engine-win64.zip
-0ed3fac6d7bf2d41cd433234e818cb46093308b3bd40c0c46bb91528398f8e3c  EmperorImperium-v0.8.4-Engine-macos-arm64.zip
-cbd674bba0e22b5b44c1e05692f988dd93d5626dd8e21b8bc3b1f53aed59150d  EmperorImperium-v0.8.4-Engine-linux-riscv64.tar.gz
+df2918c0b087c83b4db3e2817a789154ef618e1aa1ccc8529193ee48d6663ff8  EmperorImperium-v0.8.5-Engine-win64.zip
+7d22053b08c8434d35486dbcd4b30cacf617e531ac8a5101263da973c8c2fba9  EmperorImperium-v0.8.5-Engine-linux-x86_64.tar.gz
+e930dc2533d3bfae8e209206cd9092a891212b3ab5d6f86f2ba77a4c5380ad71  EmperorImperium-v0.8.5-Engine-macos-arm64.zip
+f10497d6340b65e782af78835e8794c4eeef7c34c37329f181b8980c83aa0f7d  EmperorImperium-v0.8.5-Engine-linux-riscv64.tar.gz
 b93080386c5cfab0780bd19c1a5e95e046814498831b1841f3c3ae3e0f68a169  EmperorImperium-v0.8.4-HD-Pack-1-Models.zip
 71bd2944efa69e15efc12ffc12b16fc1591c7fd54becfd1c0c9bf2265a027009  EmperorImperium-v0.8.4-HD-Pack-2-Textures-Part1.zip
