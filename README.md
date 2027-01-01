@@ -218,7 +218,7 @@ Starting in **v0.7.1**, drop classic *Emperor: Battle for Dune* (2001) mods dire
 All files verified against [`SHA256SUMS.txt`](SHA256SUMS.txt). **HD Art Pack v2** remains at **`v0.8.4`** (unchanged &amp; fully compatible — existing HD Pack users only need the `v0.8.5` engine package).
 
 ### What's New in v0.8.5 (Alpha)
-- **In-Skirmish Random Map Generator (OpenRA Dune 2000 Style):**
+- **Skirmish Random Map Generator:**
   - Added a **`RANDOM`** button and modal directly inside the Skirmish lobby, powered by the same retail-parity procedural generator used by Map Editor Studio.
   - Supports **Arrakis**, **Caladan**, **Giedi Prime**, **Heighliner** (or Random), all **6 layout templates** (or Random), sizes **128–512**, **2–8 players**, **Low / Standard / Rich spice**, editable or randomizable seeds, and **Quick Slot** (`Random Skirmish`) vs **Keep in Maps** save modes.
   - Every generated skirmish map runs an automatic **`map_check.validate()` / `map_check.repair()`** pass before saving so base plateaus, ramps, and drivable connectivity are verified prior to launch.
