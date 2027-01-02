@@ -428,3 +428,7 @@ Tactical pause hotkey = Toets: Tactische pauze
 Pause / Shift+P (Default) = Pause / Shift+P (Standaard)
 Spacebar = Spatiebalk
 Caps Lock = Caps Lock
+Simplified menus = Eenvoudige menu's
+On (Low-spec) = Aan (Licht)
+Violent storms. This territory cannot be reached. = Hevige stormen. Dit gebied is onbereikbaar.
+There is a standard base here. = Hier ligt een standaardbasis.

@@ -428,3 +428,7 @@ Tactical pause hotkey =
 Pause / Shift+P (Default) =
 Spacebar =
 Caps Lock =
+Simplified menus =
+On (Low-spec) =
+Violent storms. This territory cannot be reached. =
+There is a standard base here. =

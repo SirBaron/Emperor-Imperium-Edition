@@ -428,3 +428,7 @@ Tactical pause hotkey = Tecla: Pausa tática
 Pause / Shift+P (Default) = Pausa / Shift+P (Predef.)
 Spacebar = Barra de espaço
 Caps Lock = Caps Lock
+Simplified menus = Menus simplificados
+On (Low-spec) = Sim (Leve)
+Violent storms. This territory cannot be reached. = Tempestades violentas. Este território está inacessível.
+There is a standard base here. = Há uma base padrão aqui.
