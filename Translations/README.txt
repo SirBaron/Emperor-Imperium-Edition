@@ -2,7 +2,7 @@
   EMPEROR: IMPERIUM EDITION — COMMUNITY TRANSLATIONS
 ================================================================================
 
-This folder contains loose UTF-8 translation files for all 411 menu,
+This folder contains loose UTF-8 translation files for all 425 menu,
 HUD, skirmish, campaign, LAN, and settings strings added by Imperium Edition.
 (The original 2001 game text and voice lines come from your own retail discs.)
 
